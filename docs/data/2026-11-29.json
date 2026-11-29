@@ -1,0 +1,147 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "title": "IMO Net-Zero Shipping Framework Still on the Table After Working Group Talks",
+   "headline": "Global shipping carbon framework stays alive, though adoption at next week's meeting now looks unlikely.",
+   "summary": "The IMO's Net-Zero Framework for global shipping remains on the table after this week's technical talks, according to experts following the negotiations. Adoption at the end of next week looks unlikely, but further compromise may still emerge before the meeting.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Shipping carbon rules touch EU ETS scope but profile does not name shipping",
+   "tags": [
+    "shipping",
+    "imo",
+    "carbon pricing"
+   ],
+   "published": "2026-11-27",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576277/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a384e3525db0"
+  },
+  {
+   "title": "EU Carbon Prices Post 4% Weekly Gain Despite Late Selling",
+   "headline": "EU carbon allowances rose 4.1% over the week, reaching a seven-day high before giving back most gains.",
+   "summary": "European carbon prices gained 4.1% over the week as the market rose to a seven-day high on Friday afternoon. Most of the advance was then surrendered after a bearish technical signal, while speculative traders kept adding long positions following last week's heavy selling.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Directly matches the reader's EU ETS price tracking interest",
+   "tags": [
+    "eu ets",
+    "carbon prices",
+    "euas"
+   ],
+   "published": "2026-11-27",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576113/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a74682ebe366"
+  },
+  {
+   "title": "Brussels willing to give plug-in hybrid makers more time on CO2 measurement",
+   "headline": "EU Commission plans a more realistic CO2 measurement for plug-in hybrids, but later than first intended.",
+   "summary": "The European Commission wants to replace the current estimated value for CO2 emissions of combustion-and-electric cars with a figure closer to real-world driving. The change would take effect later than originally planned, giving plug-in hybrid manufacturers more time.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Car CO2 rules are tangential to the energy and climate profile.",
+   "tags": [
+    "emissions",
+    "plug-in hybrids",
+    "eu regulation"
+   ],
+   "published": "2026-11-28",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-verkehr-eu-kommission-will-mehr-zeit-fur-plug-in-hybrid-hersteller-16339295.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "98149476d53f"
+  },
+  {
+   "title": "Uniper could be valued at up to 16 billion euros in sale",
+   "headline": "Uniper could fetch up to 16 billion euros as the German government moves toward privatising the gas trader.",
+   "summary": "The German government may be able to privatise gas trader Uniper at a profit for taxpayers, Handelsblatt reports. New and in part controversial interested parties have emerged around the remaining bidders.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas infrastructure and gas market ownership matter to the reader's profile.",
+   "tags": [
+    "uniper",
+    "gas market",
+    "privatisation"
+   ],
+   "published": "2026-11-28",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-uniper-koennte-mit-bis-zu-16-milliarden-euro-bewertet-werden/100273352.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "23e3434bd2c2"
+  },
+  {
+   "title": "Lightning risk set to roughly double in a warmer world, German study finds",
+   "headline": "A German study projects that lightning risk could roughly double by the end of the century in a warming climate.",
+   "summary": "Research from Germany finds that the risk of lightning strikes will roughly double by the end of the century in a warming climate. The increase could be considerably larger in some northern regions. The study is relevant to climate impact assessments, though it does not concern Belgian policy directly.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Climate research, but not energy or Belgian policy focused",
+   "tags": [
+    "climate",
+    "research",
+    "weather"
+   ],
+   "published": "2026-11-28",
+   "sources": [
+    {
+     "name": "Knack",
+     "url": "https://www.knack.be/nieuws/milieu/klimaat/het-zal-een-pak-meer-bliksemen-in-een-warmere-wereld/"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "10c5cecc91ce"
+  }
+ ],
+ "generated_at": "2026-11-29T05:06:32+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 7753,
+  "output_tokens": 1789,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.00167
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
