@@ -1,6 +1,6 @@
 {
  "category": "eu",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "European Parliament Legislative Observatory",
  "train_url": "https://www.europarl.europa.eu/legislative-train/",
  "files": [
@@ -22,11 +22,11 @@
    },
    "last_event": {
     "date": "2026-11-25",
-    "text": "Results of vote in Parliament"
+    "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-27",
-   "changed": "2026-11-27"
+   "checked": "2026-11-30",
+   "changed": "2026-11-30"
   },
   {
    "ref": "2025/0531(COD)",
@@ -51,7 +51,7 @@
     "text": "Final act signed"
    },
    "next": null,
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "changed": "2026-11-27"
   },
   {
@@ -75,7 +75,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "changed": "2026-11-27"
   },
   {
@@ -101,7 +101,7 @@
     "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "changed": "2026-11-27"
   },
   {
@@ -125,7 +125,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0420(COD)",
@@ -151,7 +151,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "changed": "2026-11-24"
   },
   {
@@ -171,7 +171,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2026/0211(COD)",
@@ -197,7 +197,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0396(COD)",
@@ -220,7 +220,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0395(COD)",
@@ -243,7 +243,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2026/0294(COD)",
@@ -264,7 +264,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0393(COD)",
@@ -287,7 +287,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2026/0212(COD)",
@@ -313,7 +313,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2026/0210(COD)",
@@ -339,7 +339,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2026/0203(COD)",
@@ -362,7 +362,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0399(COD)",
@@ -385,7 +385,7 @@
     "text": "Committee decision to enter into interinstitutional negotiations confirmed by plenary (Rule 72)"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0419(COD)",
@@ -408,7 +408,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0418(COD)",
@@ -431,7 +431,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2026/0169(COD)",
@@ -454,7 +454,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2026/0099(COD)",
@@ -526,7 +526,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0524(COD)",
@@ -575,7 +575,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0394(COD)",
@@ -601,7 +601,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0180(COD)",

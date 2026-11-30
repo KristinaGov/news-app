@@ -1,0 +1,435 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "title": "Oil Majors Accused of Using Carbon Credits to Prop Up Fossil Output",
+   "headline": "An environmental group says two European oil and gas majors use carbon credits to offset continued fossil fuel production.",
+   "summary": "An environmental campaign group claims that two European oil and gas majors are using carbon credits to bridge the gap between their stated climate commitments and ongoing fossil fuel production. The report is cited by Carbon Pulse, which covered the claims on 30 November 2026.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Relevant to carbon credits and fossil phase-out, but a campaign group's claims.",
+   "tags": [
+    "carbon credits",
+    "oil and gas",
+    "fossil fuels"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/575450/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "16232aa9f245"
+  },
+  {
+   "title": "Electrification Shielded Households From 2026 Fossil Fuel Price Spike",
+   "headline": "A new report finds households with electric vehicles and heat pumps were largely protected from the 2026 fossil fuel price shock.",
+   "summary": "A new report published on Monday finds that European households that switched to electric vehicles and heat pumps were largely shielded from the fossil fuel price shock caused by the 2026 Middle East conflict. The findings suggest electrification paid off for consumers during the crisis.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Directly matches heat pumps and fossil fuel phase-out interests.",
+   "tags": [
+    "heat pumps",
+    "electric vehicles",
+    "fossil fuel prices"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/575736/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "208cd72f0885"
+  },
+  {
+   "title": "Irish Presidency Proposes Flexibility on ETS Auction Revenues",
+   "headline": "Ireland's EU presidency proposes more national flexibility on carbon auction revenues and simpler free allocation in ETS reform.",
+   "summary": "Ireland, which holds the EU's rotating presidency, has proposed giving member states more flexibility over carbon auction revenues and simplifying free allocation rules. The proposal, seen by Carbon Pulse, aims to bridge divisions on the reform of the Emissions Trading System.",
+   "doc_type": "white_paper",
+   "interest": 5,
+   "interest_reason": "Core ETS1 revision topic, a top profile interest.",
+   "tags": [
+    "ets reform",
+    "auction revenues",
+    "free allocation"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576405/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "24bfcfa0623d"
+  },
+  {
+   "title": "EU Countries Near Deal on Carbon Market Overhaul",
+   "headline": "EU countries are close to agreeing an overhaul of the carbon market, though pushback on the fuel CO2 price will divide diplomats and MEPs.",
+   "summary": "EU member states are moving towards an overhaul of the carbon market before Christmas, according to Euractiv. Pushback against the EU's fuel CO2 price is expected to be divisive among both diplomats and members of the European Parliament.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly covers ETS1 revisions and the ETS2 fuel price debate.",
+   "tags": [
+    "ets reform",
+    "ets2",
+    "fuel prices"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/eu-countries-eye-deal-on-small-firms-in-carbon-market-overhaul/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "fac858ae7d22"
+  },
+  {
+   "title": "Interview on Breaking Up Power Trading Monopolies",
+   "headline": "EPEX SPOT's Lukas Gresnigt discusses the future of European electricity market coupling.",
+   "summary": "In an interview, Lukas Gresnigt of EPEX SPOT sets out his view of how European electricity market coupling could evolve, arguing for an end to power trading monopolies. The discussion focuses on the structure of wholesale power markets.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Wholesale market structure is only loosely within the profile interests.",
+   "tags": [
+    "electricity markets",
+    "market coupling"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/interview-time-to-pull-the-plug-on-power-trading-monopolies/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "5954e494eb5c"
+  },
+  {
+   "title": "El Niño Raises Costs for European Aquaculture",
+   "headline": "A failed Peruvian fishing season is pushing up costs for European aquaculture producers.",
+   "summary": "After a failed fishing season in Peru, aquaculture producers in Europe are facing higher costs, Euractiv reports. The article links the disruption to El Niño and its effect on the EU fish market.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Fish market prices fall outside the reader's energy and climate policy interests.",
+   "tags": [
+    "el nino",
+    "fish market",
+    "aquaculture"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/how-el-nino-is-heating-up-the-eu-fish-market/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9268bae26df9"
+  },
+  {
+   "title": "Neste CFO on Renewable Fuels and Hard-to-Electrify Sectors",
+   "headline": "Neste's chief financial officer says renewable fuels can cut reliance on fossil fuels in hard-to-electrify sectors.",
+   "summary": "Eeva Sipilä, chief financial officer at Neste, discusses how renewable fuels can reduce reliance on fossil fuels and support Europe's transition in hard-to-electrify sectors. The interview is published in Politico Europe's energy newsletter.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Renewable fuels relate to fossil phase-out, though it is an executive interview.",
+   "tags": [
+    "renewable fuels",
+    "fossil phase-out",
+    "industry"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/sponsored-content/building-security-into-the-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "84146210e4ab"
+  },
+  {
+   "title": "Regulatory Uncertainty Again Stalls European Hydrogen Market",
+   "headline": "Regulatory uncertainty, weak offtake mechanisms and fragmented midstream infrastructure are again stalling European hydrogen development.",
+   "summary": "An S&P Global article identifies regulatory uncertainty, weak offtake mechanisms and fragmented midstream infrastructure as key barriers to hydrogen market development in Europe. It says these issues are once again stalling progress.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches hydrogen infrastructure and storage interests closely.",
+   "tags": [
+    "hydrogen",
+    "infrastructure",
+    "regulation"
+   ],
+   "published": "2026-11-26",
+   "sources": [
+    {
+     "name": "S&P Global",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/112626-europes-hydrogen-regulatory-uncertainty-stalls-market-development-again"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "e4eafc7bd76f"
+  },
+  {
+   "title": "Network Tariffs Debate Raises Subsidiarity and Regulator Independence",
+   "headline": "EU rules on electricity network charges raise questions of subsidiarity and the independence of national regulators.",
+   "summary": "An EU News article discusses how EU rules on electricity network charges relate to subsidiarity and the independence of national energy regulators. It says network charges are to include elements tied to investment location and time of use.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid tariffs are a core profile interest.",
+   "tags": [
+    "grid tariffs",
+    "network charges",
+    "regulation"
+   ],
+   "published": "2026-11-26",
+   "sources": [
+    {
+     "name": "EU News",
+     "url": "https://www.eunews.it/en/2026/11/26/network-tariffs-the-principle-of-subsidiarity-and-the-independence-of-energy-regulatory-authorities/"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "0c1c3f197390"
+  },
+  {
+   "title": "Fraunhofer analysis: what EU proposals to loosen the combustion-engine ban mean for electric cars",
+   "headline": "Fraunhofer analysis suggests loosening the combustion-engine ban could leave far fewer electric cars on German roads.",
+   "summary": "The Fraunhofer Institute has calculated the effect of the proposals debated in Brussels to ease the EU's planned combustion-engine phase-out. Its figures suggest that considerably fewer electric cars could end up on the road than under the current rules.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Relevant to climate policy, but car-focused rather than core energy topics.",
+   "tags": [
+    "combustion engine ban",
+    "electric vehicles",
+    "eu policy"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-fraunhofer-institut-was-die-vorschlage-zum-verbrenner-aus-fur-e-autos-bedeutet-16344277.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "ba42347549c8"
+  },
+  {
+   "title": "Ember urges lower VAT on electricity",
+   "headline": "Think tank Ember argues that cutting value-added tax on electricity would ease household power costs.",
+   "summary": "Ember analysed how households with heat pumps and electric cars are shielded from rising diesel and heating oil prices. However, the think tank sees a catch in electricity costs, and it calls for a reduction in value-added tax on power.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Touches heat pumps and electricity pricing, both on your follow list.",
+   "tags": [
+    "electricity prices",
+    "heat pumps",
+    "taxation"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energiewende-denkfabrik-fordert-weniger-mehrwertsteuer-auf-strom-16344203.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "71a36178e40d"
+  },
+  {
+   "title": "Volkswagen subsidiary Elli launches vehicle-to-grid charging offer",
+   "headline": "Volkswagen subsidiary Elli is selling a bidirectional charger that lets electric cars feed power back into the grid.",
+   "summary": "Elli, the Volkswagen Group charging subsidiary, will sell a DC wallbox for about 2,000 euros for Volkswagen, Cupra and Škoda vehicles. A plug-in bonus of up to 720 euros per year is meant to lower electricity costs for owners.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Vehicle-to-grid storage is relevant, though it is a consumer offer.",
+   "tags": [
+    "vehicle-to-grid",
+    "electric vehicles",
+    "storage"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/E-Auto-als-Stromspeicher-VW-Tochter-startet-V2G-Angebot-11541776.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "058f63755a81"
+  },
+  {
+   "title": "Efforts to find climate policy with less resistance after Antalya talks fail",
+   "headline": "After the failed Antalya climate conference, the search is on for climate policy that provokes less opposition.",
+   "summary": "The Antalya climate conference has ended without success, and the debate now turns to policies that meet less resistance. The article points to some early successes already achieved in this effort.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "General climate policy debate, useful context but not a core topic.",
+   "tags": [
+    "climate policy",
+    "international climate talks"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/klimakonferenz-in-antalya-gescheitert-wie-geht-es-weiter-201716739.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7c7a988ee129"
+  },
+  {
+   "title": "Coalition dispute over biogas could jeopardise the heating law",
+   "headline": "A compromise on the renewable energy act could make biogas scarce and expensive, threatening Minister Reiche's heating law.",
+   "summary": "The compromise between the CDU/CSU and SPD parliamentary groups on the EEG renewable energy act could leave biogas in short supply and costly. Critics say this threatens the heating law of Economy Minister Katherina Reiche, while CDU and CSU are accused of slowing the heat transition with overblown biogas plans.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Heat pumps, heating law and biogas support touch several followed topics.",
+   "tags": [
+    "renewable energy act",
+    "heating law",
+    "biogas",
+    "heat transition"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/heizungsgesetz-wieder-einmal-droht-es-zu-explodieren-201727941.html"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/katherina-reiche-cdu-fraktion-torpediert-ihr-heizungsgesetz-201727585.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "40aac816b1ff"
+  },
+  {
+   "title": "Interpom in Kortrijk highlights resilience of Belgian potato sector",
+   "headline": "Potato trade fair Interpom opens in Kortrijk under a theme of resilience amid hard years.",
+   "summary": "The biennial Interpom fair for the potato sector has opened at Kortrijk XPO, with resilience as its theme. Climate change, wars in Ukraine and the Middle East, and rising competition from Asia are making life difficult for Belgian potato growers and related firms. The item is mainly agricultural and falls outside the energy and environment focus of this briefing.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Agricultural trade fair, not energy or environment policy.",
+   "tags": [
+    "agriculture",
+    "potatoes",
+    "belgium"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.WkjnxxoeZ"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "fbf25c4bed26"
+  },
+  {
+   "title": "Elia Group Q3 2026 quarterly statement",
+   "headline": "Elia reports on a West Flanders grid project that will support wind generation.",
+   "summary": "Grid operator Elia Group published its Q3 2026 quarterly statement. It says a project will strengthen the electricity grid in West Flanders and support wind generation, and that the project is scheduled to be commissioned. The candidate text gives few further details on timing or cost.",
+   "doc_type": "press_release",
+   "interest": 3,
+   "interest_reason": "Grid expansion is a followed topic, though details are thin.",
+   "tags": [
+    "elia",
+    "grid expansion",
+    "wind",
+    "west flanders"
+   ],
+   "published": "2026-11-26",
+   "sources": [
+    {
+     "name": "Elia Group",
+     "url": "https://investor.eliagroup.eu/-/media/project/elia/shared/documents/press-releases/2026/20261126_elia-group-q3-2026-press-release_en.pdf"
+    }
+   ],
+   "category": "be",
+   "via": "search",
+   "id": "bbdfbd898fec"
+  }
+ ],
+ "generated_at": "2026-11-30T05:08:21+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 22657,
+  "output_tokens": 5997,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.068363
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 2,
+   "kept": 2,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
