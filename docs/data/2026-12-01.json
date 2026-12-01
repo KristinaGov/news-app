@@ -1,0 +1,963 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "title": "Commission Seeks Views on Urban Wastewater EPR Exemptions",
+   "headline": "The Commission is consulting on which producers may qualify for extended producer responsibility exemptions under urban wastewater rules.",
+   "summary": "The Commission has launched a consultation on exceptions to extended producer responsibility (EPR) in the urban wastewater sector. The evidence gathered will shape an implementing decision that sets out who qualifies for these exemptions.",
+   "doc_type": "consultation",
+   "interest": 2,
+   "interest_reason": "Peripheral to the reader's energy and ETS focus; environmental policy only",
+   "tags": [
+    "wastewater",
+    "extended producer responsibility",
+    "environment"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-seeks-views-urban-wastewater-epr-exemptions-2026-11-30_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7d14223a0054"
+  },
+  {
+   "title": "EU Recycling Rate Climbs to 61 Percent",
+   "headline": "EU recycling rate reached 61% in 2024 as landfilling fell to 17%, according to new Eurostat figures.",
+   "summary": "Eurostat figures show the EU recycled 61% of its domestically generated waste in 2024, up from 53% in 2010. Over the same period, landfilled waste fell by 60 million tonnes.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Waste statistics fall outside the reader's energy and ETS interests",
+   "tags": [
+    "waste",
+    "recycling",
+    "eurostat"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Waste_management_indicators"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "4a97121d4ab0"
+  },
+  {
+   "title": "Scrapped Vehicle Recycling Reaches 89 Percent Across EU",
+   "headline": "Around 4.7 million scrapped cars and light vans were recycled at an 89% rate across the EU in 2024.",
+   "summary": "According to Eurostat, about 4.7 million passenger cars and light vans weighing 5.5 million tonnes were scrapped in 2024. Of these materials, 89.0% were reused or recycled and 94.0% were reused or recovered.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Vehicle recycling statistics are outside the reader's core interests",
+   "tags": [
+    "vehicles",
+    "recycling",
+    "eurostat"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=End-of-life_vehicle_statistics"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "5cf78656389d"
+  },
+  {
+   "title": "EU Backs International Nuclear Disarmament Verification Partnership",
+   "headline": "The Council adopted a decision supporting the International Partnership for Nuclear Disarmament Verification.",
+   "summary": "The Council has adopted Decision (CFSP) 2026/2661 in support of the International Partnership for Nuclear Disarmament Verification (IPNDV). The source provided no further text.",
+   "doc_type": "law",
+   "interest": 1,
+   "interest_reason": "Nuclear disarmament is unrelated to nuclear energy expansion or phase-out",
+   "tags": [
+    "nuclear disarmament",
+    "council",
+    "foreign policy"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602661"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "b5aabd03df62"
+  },
+  {
+   "title": "New Capacity Allocation System Goes Live in Central and Northern Europe",
+   "headline": "ENTSO-E has deployed Long-Term Flow-Based Allocation across Central and Northern Europe.",
+   "summary": "ENTSO-E announced the successful deployment of Long-Term Flow-Based Allocation, a new approach to allocating electricity transmission capacity across Central and Northern Europe. The approach aims to make better use of the existing grid and create more opportunities for market participants.",
+   "doc_type": "press_release",
+   "interest": 4,
+   "interest_reason": "Relevant to grid expansion and capacity markets in the reader's profile",
+   "tags": [
+    "electricity market",
+    "transmission",
+    "grid",
+    "capacity allocation"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "ENTSO-E",
+     "url": "https://www.entsoe.eu/news/2026/11/30/new-european-capacity-allocation-system-will-support-more-efficient-electricity-markets/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "d2c414c885f4"
+  },
+  {
+   "title": "Rimba Raya REDD+ Fires Could Wipe Out Half a Million Credits",
+   "headline": "Fires have burned over a quarter of the Rimba Raya REDD+ project, potentially costing more than 500,000 credits.",
+   "summary": "Over a quarter of the Rimba Raya REDD+ project area in Indonesia has been burned by recent peatland fires. A California-based climate solutions research non-profit estimates a potential loss of over 500,000 carbon credits.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Carbon credit markets are relevant, though REDD+ is less central than ETS",
+   "tags": [
+    "carbon credits",
+    "redd+",
+    "indonesia",
+    "voluntary carbon market"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576871/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "901f6c266fac"
+  },
+  {
+   "title": "Australian Certifier Consults on Low-Carbon Liquid Fuel Scheme",
+   "headline": "An Australian certifier has opened a consultation on a voluntary low-carbon liquid fuel scheme.",
+   "summary": "An Australian renewable power and gas certifier has launched a consultation on a low-carbon liquid fuel (LCLF) scheme. The scheme focuses on sustainable aviation fuel and renewable diesel, among other fuels.",
+   "doc_type": "consultation",
+   "interest": 2,
+   "interest_reason": "Australian voluntary scheme; limited relevance to EU policy focus",
+   "tags": [
+    "low-carbon fuels",
+    "sustainable aviation fuel",
+    "australia"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576864/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cf44868297f8"
+  },
+  {
+   "title": "Carbon Removal Fund Targets Personal Donations",
+   "headline": "A carbon removal philanthropy has teamed up with a personal finance app to launch a donation-based fund.",
+   "summary": "A US-based carbon removal philanthropy has partnered with a personal finance app to offer individuals a way to take part in the carbon market. Contributions are made as tax-deductible charitable donations.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Carbon removal philanthropy is peripheral to ETS and energy interests",
+   "tags": [
+    "carbon removal",
+    "philanthropy",
+    "carbon market"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576788/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "5e9d79e6d422"
+  },
+  {
+   "title": "New Zealand Auction Fails to Clear, Wiping Out a Year of Allowances",
+   "headline": "New Zealand's final government auction of the year failed, so a full year's worth of allowances will be removed.",
+   "summary": "New Zealand's final government-held auction for the year did not clear. As a result, a full year's worth of allowances will now be removed from the market.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Carbon allowance market news, though outside the EU ETS",
+   "tags": [
+    "new zealand ets",
+    "carbon allowances",
+    "auctions"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576841/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "b8474c4ab7bc"
+  },
+  {
+   "title": "Producers Build California and RGGI Positions as Speculators Diverge",
+   "headline": "Producers narrowed net short positions in California and RGGI allowances while speculators moved the other way.",
+   "summary": "According to CFTC data published on Monday, producers narrowed their net short positions for California Carbon Allowances and RGGI Allowances. Financial speculators cut their CCA net longs and extended their RGA net shorts.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Carbon price positioning is relevant to the reader's ETS price interest",
+   "tags": [
+    "carbon prices",
+    "cftc",
+    "positioning",
+    "rggi"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576724/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "bb9de02ccc02"
+  },
+  {
+   "title": "RGGI Allowances Slide to Near $40 Before Q4 Auction",
+   "headline": "RGGI allowance futures fell to around $40 ahead of Wednesday's fourth-quarter auction.",
+   "summary": "RGGI Allowance futures dropped to around the $40 mark over recent sessions ahead of Wednesday's Q4 sale. Market participants pointed to pre-auction selling and weather as bearish factors.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Allowance price movement is relevant, though RGGI is outside the EU ETS",
+   "tags": [
+    "rggi",
+    "carbon prices",
+    "auctions"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576697/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "df3bd12c8e21"
+  },
+  {
+   "title": "Debt Financing for Carbon Removal Projects Expands",
+   "headline": "Debt now funds a growing share of carbon removal projects, which still rely heavily on credit sales to repay loans.",
+   "summary": "A new report finds equity remains the main financing mode for carbon removal projects. The share of projects funded by debt rose sharply between 2024 and 2026, and industry still depends on carbon credit sales for repayment.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Carbon removal finance is peripheral to the reader's core topics",
+   "tags": [
+    "carbon removal",
+    "project finance",
+    "carbon credits"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576793/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "515542b932e9"
+  },
+  {
+   "title": "CORSIA Futures Split as Countries Advance Forest Carbon Initiatives",
+   "headline": "CORSIA futures diverged across phases while new national forestry initiatives opened carbon credit opportunities.",
+   "summary": "CORSIA futures moved in different directions across the scheme's two phases last week. At the same time, new national forestry initiatives opened potential opportunities for carbon credit generation and trading.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Aviation offsetting and forest credits are only loosely within the reader's profile",
+   "tags": [
+    "corsia",
+    "aviation",
+    "forest carbon",
+    "carbon credits"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576415/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "3313a9617c81"
+  },
+  {
+   "title": "Brussels Softens Pitch for EU Electricity Supergrid",
+   "headline": "Brussels is expected to try a softer approach after resistance to centralised planning for a European supergrid.",
+   "summary": "A call for centralised planning of an EU electricity supergrid has met resistance in key talks. Brussels appears set to pursue a softer approach instead.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid expansion is a core reader interest",
+   "tags": [
+    "supergrid",
+    "grid expansion",
+    "electricity"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/latest-eu-electricity-supergrid-gambit-faces-resistance-at-key-talks/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a6171918a652"
+  },
+  {
+   "title": "France Builds Coalition Against Extending ETS to Airline Flights",
+   "headline": "France is assembling opposition to a proposal to cover flights to neighbouring hubs under the EU ETS.",
+   "summary": "Paris is building an alliance against a proposal to include flights to neighbouring hubs in the EU emissions trading system. The coalition aims to block the extension.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly concerns the EU ETS, a top reader interest",
+   "tags": [
+    "eu ets",
+    "aviation",
+    "france",
+    "emissions trading"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/france-forges-coalition-against-extension-of-eu-carbon-pricing-for-airlines/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "12af1fa19f75"
+  },
+  {
+   "title": "Promoted Piece on EV Charging Reliability for Consumers",
+   "headline": "A sponsored article argues Europe needs EV charging that works reliably for consumers, not just more points.",
+   "summary": "A sponsored article argues that Europe's EV charging network needs to work well for consumers as electric mobility grows. It references the Alternative Fuels Infrastructure Regulation (AFIR) as a framework that has supported expansion.",
+   "doc_type": "other",
+   "interest": 1,
+   "interest_reason": "Promoted content on EV charging, outside the reader's profile",
+   "tags": [
+    "ev charging",
+    "afir",
+    "sponsored"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/opinion/europe-needs-more-than-charging-points-it-needs-charging-that-works-for-consumers/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1c33808b4bcd"
+  },
+  {
+   "title": "Ireland Plans First One Health Action Plan",
+   "headline": "Ireland will publish its first One Health national action plan in early 2027 during its EU Presidency.",
+   "summary": "Ireland is using its EU Presidency to push member states to link human, animal and environmental health data for earlier warnings of disease threats. Its first One Health national action plan is due in early 2027.",
+   "doc_type": "other",
+   "interest": 1,
+   "interest_reason": "Public health content, not energy or environment policy",
+   "tags": [
+    "one health",
+    "public health",
+    "ireland"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/ireland-to-publish-first-one-health-national-action-plan-in-early-2027/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f97cf136863e"
+  },
+  {
+   "title": "ETS Set for Council Discussion",
+   "headline": "A Euractiv newsletter flags the ETS heading to Council alongside shipping, wolves and power trading.",
+   "summary": "A daily Euractiv briefing notes that the ETS is getting ready for Council, with shipping, wolves and power trading also covered. The newsletter gives few details on the ETS item itself.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Mentions the ETS heading to Council, a core reader interest",
+   "tags": [
+    "eu ets",
+    "council",
+    "newsletter"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/voltage-ets-gets-ready-for-council/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "eb823061c515"
+  },
+  {
+   "title": "Climate and Trade Shocks in Weekly Food Briefing",
+   "headline": "A Euractiv food and agriculture newsletter covers animal transport, the EU-UK food deal and the week ahead.",
+   "summary": "This Euractiv newsletter covers animal transport, an EU-UK food deal and the week ahead. It is largely outside the reader's energy and climate focus.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Food and agriculture newsletter, outside the reader's profile",
+   "tags": [
+    "agriculture",
+    "trade",
+    "newsletter"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/harvest-climate-and-trade-shocks-arrive-at-the-checkout/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f5ae1632912b"
+  },
+  {
+   "title": "Europe Wargames Climate Disaster Scenarios, With Cold a Growing Risk",
+   "headline": "European authorities are war-gaming a climate disaster, with cold emerging as a major risk alongside extreme heat.",
+   "summary": "Politico reports that Europe is wargaming an unimaginable climate disaster scenario. The article argues cold is emerging as the biggest looming risk, not just extreme heat.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Energy security and cold-related gas demand relate to the reader's gas storage interest",
+   "tags": [
+    "climate risk",
+    "energy security",
+    "cold snap"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/europe-is-wargaming-unimaginable-climate-disaster-amoc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "07e37673dd15"
+  },
+  {
+   "title": "Made in Europe Deadlock Threatens Industrial Accelerator Act Vote",
+   "headline": "Disputes over preferential trade treatment could push talks on the Industrial Accelerator Act into 2027.",
+   "summary": "Divisions over which trading partners should qualify for preferential treatment risk delaying talks on the Industrial Accelerator Act into 2027. The deadlock threatens a key vote on the EU industry bill.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Industrial policy bill with possible energy-intensive industry relevance",
+   "tags": [
+    "industrial policy",
+    "made in europe",
+    "legislation"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/made-in-europe-deadlock-threatens-key-vote-eu-industry-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "da66b7a411a7"
+  },
+  {
+   "title": "South Africa's JETP Enters Its Next Phase for 2027–2032",
+   "headline": "A final E3G analysis sets out what South Africa's Just Energy Transition Partnership should do next.",
+   "summary": "E3G has published the final part of a three-part series on South Africa's Just Energy Transition Partnership. It outlines a pro-growth, pro-justice transition for 2027 to 2032, following a first phase focused on institutions, partnerships and policy frameworks.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Energy transition analysis, relevant to coal phase-out topics",
+   "tags": [
+    "south africa",
+    "just energy transition",
+    "coal phase out"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "E3G",
+     "url": "https://www.e3g.org/news/what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice/?utm_source=rss&utm_medium=rss&utm_campaign=what-comes-next-south-africa-just-energy-transition-partnership-pro-growth-justice"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1836922a9511"
+  },
+  {
+   "title": "Coalition agrees on EEG amendment and grid connection package",
+   "headline": "Government parties agree to keep feed-in tariffs for small rooftop solar for five years.",
+   "summary": "Chancellery coalition partners CDU/CSU and SPD have agreed on the EEG amendment and a grid connection package. Small rooftop solar systems up to 20 kilowatts keep the feed-in tariff for five years as a bridge to subsidised direct marketing. The direct marketing obligation applies only from 51 kilowatts, and the package introduces a system-serving connection capacity. The law is meant to take effect in January, provided the EU agrees.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Directly covers grid connection and renewables subsidy rules the reader follows",
+   "tags": [
+    "eeg",
+    "solar",
+    "grid connection",
+    "subsidies"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/11/30/regierungsfraktionen-einig-bei-eeg-novelle-und-netzanschlusspaket/"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energie-union-und-spd-verkunden-einigung-bei-energiereformen-16350242.html"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energie-berichte-forderung-fur-kleine-solaranlagen-soll-weitergehen-16349414.html"
+    },
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/gerade-noch-rechtzeitig-einigung-der-koalition-bei-eeg-novelle-und-netzpaket-16349387.html"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eeg-reform-friendly-fire-in-der-energiepolitik-201732141.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b87de4ecf7b4"
+  },
+  {
+   "title": "Electricity tax cut would matter less than fossil price gap, study finds",
+   "headline": "A study finds a planned electricity tax cut gives heat pumps and EVs only a small advantage.",
+   "summary": "A study reported by heise finds that electricity is much cheaper than fossil energy for consumers, while the planned cut of the electricity tax to the EU minimum in 2027 offers only a small advantage. Heat pumps and electric cars would benefit only slightly compared with fossil fuel prices.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Relevant to heat pumps and tax-driven electricity price questions",
+   "tags": [
+    "electricity tax",
+    "heat pumps",
+    "energy costs"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Studie-Strom-senkt-Energiekosten-stark-eine-Stromsteuersenkung-ein-bisschen-11542180.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "74efa4438a66"
+  },
+  {
+   "title": "Construction starts on 400 MW battery storage in Stadorf",
+   "headline": "Elements Green has broken ground on a 400-megawatt battery storage project in Stadorf.",
+   "summary": "Developer Elements Green held the groundbreaking for its first project in Germany, about two weeks after signing the grid connection agreement. The storage facility will have a capacity of 1,600 megawatt hours and is due to start operation in 2028.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Large storage build-out fits grid and infrastructure interests",
+   "tags": [
+    "battery storage",
+    "grid",
+    "construction"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/11/30/spatenstich-fuer-400-megawatt-batteriespeicher-in-stadorf/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6f2f26a65e39"
+  },
+  {
+   "title": "Environmental groups take CO2 storage dispute to Constitutional Court",
+   "headline": "Environmental campaigners file a constitutional complaint against carbon storage rules.",
+   "summary": "Environmental groups have taken their challenge to underground storage of carbon dioxide to the Federal Constitutional Court. The case matters for Brandenburg, where storage sites are to be examined. The complaint targets carbon storage policy in the country.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Carbon storage and gas infrastructure policy, moderately relevant",
+   "tags": [
+    "co2 storage",
+    "court",
+    "climate policy"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/potsdam/brandenburg/dpa-umweltschutzer-ziehen-vor-das-bundesverfassungsgericht-16347190.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9a0b99bcdf56"
+  },
+  {
+   "title": "Constitutional complaint against three coalition climate laws",
+   "headline": "The BUND and other plaintiffs take new action against three laws passed by the coalition.",
+   "summary": "The Federal Environment and Nature Conservation Association and other plaintiffs have filed a constitutional complaint in Karlsruhe, building on their 2021 climate ruling. The complaint concerns three laws of the current CDU/CSU-SPD government.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Climate law litigation is of general policy interest",
+   "tags": [
+    "climate law",
+    "court",
+    "constitutional complaint"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/dpa-verfassungsbeschwerde-klimaschutzer-klagen-in-karlsruhe-gegen-schwarz-rote-politik-16346432.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "35c3eb5031fd"
+  },
+  {
+   "title": "German companies invest more in climate protection, but SMEs cut back",
+   "headline": "German firms raised climate investment in 2025, but medium-sized companies are reducing spending.",
+   "summary": "According to a KfW study, German companies spent more on climate protection again in 2025. Large companies increased their spending while the Mittelstand cut back, and the study points to several bottlenecks.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Climate investment trends, peripheral to the core topics",
+   "tags": [
+    "climate investment",
+    "kfw",
+    "industry"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-kfw-studie-klimaschutzinvestitionen-steigen-aber-mittelstand-spart-16350505.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "56ee910d59b2"
+  },
+  {
+   "title": "Blindleister monetises reactive power from renewable plants",
+   "headline": "Berlin start-up Blindleister sells reactive power from renewable plants in grid tenders.",
+   "summary": "Berlin start-up Blindleister markets reactive power from renewable installations on behalf of plant operators in grid operators' tenders. Its software uses digital twins to calculate how much reactive power each plant can provide alongside active power and at what cost.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Grid services and storage revenues are a mild interest",
+   "tags": [
+    "reactive power",
+    "grid services",
+    "start-up"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/11/30/start-up-des-monats-blindleister-erschliesst-zusaetzliche-erloese-fuer-photovoltaik-windkraft-und-batterie-anlagen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4a272a0ab483"
+  },
+  {
+   "title": "Suena reports storage revenue benchmark for PV plus storage",
+   "headline": "Hamburg firm Suena reports additional revenue for battery storage in its green power portfolio.",
+   "summary": "Hamburg company Suena analysed actual marketing revenues from its green power portfolio of about one gigawatt of PV and 330 megawatts of battery storage. Between May and October 2026 it recorded an average additional annualised revenue of 124,200 euros per megawatt of storage capacity.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Storage market revenues relate to the reader's storage interest",
+   "tags": [
+    "battery storage",
+    "revenue",
+    "solar"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/11/30/suena-energy-liefert-gruenstrom-benchmark-fuer-photovoltaikspeicher-anlagen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "95fd75a861af"
+  },
+  {
+   "title": "Retrofitting PV plants with batteries lags despite incentives",
+   "headline": "Few large solar plants are retrofitting batteries, despite analyses favouring co-location.",
+   "summary": "Several analyses make the case for retrofitting large PV plants with batteries, especially those built around 2023 onwards. Nevertheless, there is no rush to add retrofit storage so far.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Co-location and storage relate to the reader's interests",
+   "tags": [
+    "co-location",
+    "battery storage",
+    "solar"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/11/30/photovoltaik-und-batteriespeicher-in-co-location-der-retrofit-boom-laesst-auf-sich-warten/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d75e0db95ba3"
+  },
+  {
+   "title": "Agri-PV must move beyond the EEG subsidy safety net",
+   "headline": "Farmers face the question of whether agri-PV can work economically with less subsidy.",
+   "summary": "The decision on the EEG 2027 is taking time in Berlin, while farms are already asking how agri-photovoltaic projects can remain viable with less support.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Solar subsidy changes touch the EEG topics the reader follows",
+   "tags": [
+    "agri-pv",
+    "eeg",
+    "solar"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/11/30/agri-photovoltaik-muss-raus-aus-der-eeg-haengematte/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b22450d8a4f4"
+  },
+  {
+   "title": "Oil prices may be turning as oversupply looms",
+   "headline": "Analysts see a possible turn in oil prices after months of high risk premiums.",
+   "summary": "High oil prices of recent months burdened consumers and industry, although crude was not actually scarce, with risk premiums driving prices. The article asks whether the worst is over as an oversupply is expected.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Fuel price background, only loosely within the profile",
+   "tags": [
+    "oil prices",
+    "markets"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energie-trendwende-bei-den-olpreisen-uberangebot-erwartet-16344581.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8e0ca6254351"
+  },
+  {
+   "title": "Total reportedly interested in insolvent solar park operator Enerparc",
+   "headline": "French energy group Total is reportedly interested in buying insolvent Enerparc.",
+   "summary": "According to a report, French energy company Total has shown interest in the Hamburg solar park operator Enerparc, which has become insolvent. Total is apparently not the only bidder.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Solar market consolidation, a minor interest",
+   "tags": [
+    "enerparc",
+    "solar",
+    "insolvency"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/strom-total-koennte-insolventen-solarpark-betreiber-enerparc-kaufen/100273895.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1bb184e46e4c"
+  },
+  {
+   "title": "Tidal kite T-Dragon designed for shallow waters",
+   "headline": "Minesto has improved its underwater tidal kite so it can operate in shallow water.",
+   "summary": "Minesto has upgraded its underwater tidal kites, and the new T-Dragon is designed to generate electricity in shallow waters as well.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Marine renewable research, a niche interest",
+   "tags": [
+    "tidal energy",
+    "research",
+    "marine"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Unterwasser-Gezeiten-Drache-T-Dragon-soll-Strom-in-flachen-Gewaessern-erzeugen-11542070.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "811c0346cf54"
+  },
+  {
+   "title": "Green electricity supplier Grüüün ceases business",
+   "headline": "Green power supplier Grüüün is giving up after less than two years, leaving 200,000 customers affected.",
+   "summary": "Energy entrepreneur Mario Münch promised customers cheap green electricity for ten years. His company Grüüün has abruptly ceased operations after less than two years, affecting around 200,000 customers.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Retail electricity market failure, relevant to energy market stability",
+   "tags": [
+    "electricity retail",
+    "green power",
+    "market exit"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/grueueuen-200.000-kunden-als-kollateralschaden-mario-muenchs-waghalsige-plaene/100273736.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "77d717926094"
+  },
+  {
+   "title": "Elia seeks 1.6 billion euros in new capital for 39 billion investment plan",
+   "headline": "Belgian grid operator Elia launches a capital increase of about 1.625 billion euros to fund its investment plan.",
+   "summary": "Elia Group, the high-voltage grid operator, is launching a new capital increase of about 1.625 billion euros through an accelerated bookbuilding. The company says the funds will support its new 39 billion euro investment plan for the coming five years, covering 2027 to 2031. The raise is aimed at backing the group's growth phase and its grid investment programme.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid expansion and investment matter directly to the reader's grid interest.",
+   "tags": [
+    "grid expansion",
+    "elia",
+    "investment",
+    "belgium"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10707639"
+    },
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10707646"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "acb73e704aeb"
+  },
+  {
+   "title": "Ground movement puts a tenth of Belgium's essential infrastructure at risk",
+   "headline": "Study finds 10.3 percent of Belgian essential infrastructure lies in areas prone to ground subsidence or uplift.",
+   "summary": "A study by the climate risk centre CERAC and the Royal Belgian Institute of Natural Sciences (KBIN) found that 10.3 percent of essential infrastructure in Belgium, including hospitals, schools and emergency services, lies in an area particularly vulnerable to ground subsidence or uplift. The report includes a regional breakdown showing where these facilities are located.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Climate-related infrastructure risk in Belgium is neutral relevance to the profile.",
+   "tags": [
+    "climate risk",
+    "infrastructure",
+    "belgium",
+    "subsidence"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.JN4Q47j7a"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "761918571a29"
+  },
+  {
+   "title": "Belgian consumers weigh energy contract choices before month-end",
+   "headline": "Belgian households face a difficult choice between energy contracts as November ends.",
+   "summary": "Two RTBF reports on the last day of November ask whether consumers should switch gas and electricity contracts before midnight, before suppliers change their terms. The pieces describe the choice facing households as one between expensive and very expensive options, and note that the period is not favourable for saving money.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Consumer contract advice is low relevance compared with the reader's core topics.",
+   "tags": [
+    "energy contracts",
+    "consumers",
+    "belgium",
+    "energy prices"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "RTBF Info",
+     "url": "https://www.rtbf.be/article/gaz-et-electricite-faut-il-vraiment-changer-de-contrat-avant-ce-soir-minuit-11823196"
+    },
+    {
+     "name": "RTBF Info",
+     "url": "https://www.rtbf.be/article/contrats-d-energie-le-choix-entre-cher-et-tres-cher-11822186"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "60afc110cdae"
+  }
+ ],
+ "generated_at": "2026-12-01T05:10:08+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 14082,
+  "output_tokens": 10092,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.006454
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [
+  "ACER: <urlopen error timed out>"
+ ],
+ "profile_set": true
+}
