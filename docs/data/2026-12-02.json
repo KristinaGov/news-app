@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "title": "EIB lends EnBW up to €1 billion for SuedLink power line",
+   "headline": "The European Investment Bank will lend German utility EnBW up to €1 billion for the SuedLink transmission line.",
+   "summary": "The European Investment Bank (EIB) is providing EnBW with a long-term loan of up to €1 billion to finance a section of the SuedLink line. The project expands Germany's electricity transmission grid.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid expansion is a followed topic, and this is concrete financing.",
+   "tags": [
+    "grid expansion",
+    "financing",
+    "germany"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "25e9b07179b9"
+  },
+  {
+   "title": "Solar PV and farming combined: where Europe benefits most",
+   "headline": "New Joint Research Centre research identifies where European farmers could gain most from agrivoltaics.",
+   "summary": "The Joint Research Centre has published research on where European farmers could benefit most from combining solar photovoltaic panels with farming. The study frames agrivoltaics as a win-win for energy and food.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Relevant to energy and land use, but not a core followed topic.",
+   "tags": [
+    "solar",
+    "agriculture",
+    "research"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "EC Joint Research Centre",
+     "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/combining-solar-pv-and-farming-can-be-win-win-energy-and-food-2026-12-01_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "b98e6119e872"
+  },
+  {
+   "title": "Washington Q4 carbon auction expected to clear below secondary prices",
+   "headline": "Traders expect Washington's Q4 cap-and-invest auction to clear below secondary market prices ahead of linkage plans.",
+   "summary": "Traders and analysts polled by Carbon Pulse expect Washington's Q4 carbon auction on Wednesday to clear below secondary market prices. The state is considering linkage with the California-Quebec market by next year.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "US carbon market, outside the EU ETS focus.",
+   "tags": [
+    "carbon markets",
+    "us",
+    "auctions"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/577062/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "33bcbf2f0bc4"
+  },
+  {
+   "title": "Lawsuit challenges German CO2 storage law",
+   "headline": "German environmental campaigners have sued over the country's CO2 storage law, arguing it breaches the constitutional climate duty.",
+   "summary": "German environmental groups have filed a lawsuit against the country's CO2 storage law. They argue the legislature breached its constitutional duty on climate change by passing a bill that allows fossil fuel use to continue.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Touches fossil fuel phase-out and carbon storage policy.",
+   "tags": [
+    "ccs",
+    "germany",
+    "legal challenge"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/577301/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "601d05aaa1d4"
+  },
+  {
+   "title": "Australia-EU free trade agreement set to pass with Greens support",
+   "headline": "Australia's Greens back a free trade agreement with the EU that commits both parties to the Paris Agreement.",
+   "summary": "Australia is set to sign a free trade agreement with the EU after years of negotiation. The Greens party has announced its support, and the deal binds both parties to upholding the Paris Agreement.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Trade deal with limited direct energy or ETS relevance.",
+   "tags": [
+    "trade",
+    "australia",
+    "paris agreement"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/577292/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f7216e00d55f"
+  },
+  {
+   "title": "RGGI Q4 auction preview points to discount to secondary prices",
+   "headline": "Traders expect the Q4 RGGI carbon auction to clear at a discount, with settlement above the previous record high.",
+   "summary": "Traders polled by Carbon Pulse expect the Q4 RGGI carbon auction on Wednesday to clear at a discount to secondary prices. Analysts agreed the settlement would be above the previous quarter's all-time high.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "US regional carbon market, outside the EU ETS focus.",
+   "tags": [
+    "carbon markets",
+    "us",
+    "auctions"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/577096/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "98574830a0a8"
+  },
+  {
+   "title": "Council and Parliament deal to strengthen CBAM",
+   "headline": "Council and Parliament have reached a provisional deal to strengthen the EU's carbon border adjustment mechanism.",
+   "summary": "The Council and European Parliament reached a provisional political agreement on strengthening the carbon border adjustment mechanism (CBAM). The tool is designed to prevent carbon leakage and promote global decarbonisation.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "CBAM is closely tied to the EU ETS, a core followed topic.",
+   "tags": [
+    "cbam",
+    "eu ets",
+    "carbon leakage"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/eu-makes-carbon-tariff-suspension-last-resort-option/"
+    },
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "53ff2261c027"
+  },
+  {
+   "title": "Provisional deal on EU grids package",
+   "headline": "Council and Parliament have provisionally agreed revised rules to future-proof cross-border energy grids.",
+   "summary": "The Council and European Parliament reached a provisional agreement on revised rules for cross-border grids. The aim is to ensure energy security and support climate neutrality.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Grid expansion is a core followed topic, and this is a major legislative step.",
+   "tags": [
+    "grids",
+    "cross-border",
+    "energy security"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/voltage-grids-package-faces-its-final-hurdle/"
+    },
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "59ff0ec736f1"
+  },
+  {
+   "title": "Commission to scrap gas storage mandate amid cold snap",
+   "headline": "Brussels plans to scrap the gas storage filling mandate as EU stockpiles sit near two-thirds full.",
+   "summary": "The European Commission is set to scrap the gas storage mandate, with Europe's stockpiles barely two-thirds full during a cold snap. The overhaul changes the rules for filling storage sites.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Gas storage is a followed topic, and the mandate change is significant.",
+   "tags": [
+    "gas storage",
+    "security of supply",
+    "regulation"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-eyes-scrapping-gas-storage-mandate-amid-cold-snap/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "178fe606cce4"
+  },
+  {
+   "title": "MEPs move to roll back industrial pollution safeguards",
+   "headline": "MEPs propose that best available techniques may no longer set industrial emissions limits.",
+   "summary": "Members of the European Parliament are moving to weaken industrial pollution rules. Under the proposal, best available techniques may no longer be the yardstick for setting emissions limits.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Industrial emissions rules matter, but are outside core followed topics.",
+   "tags": [
+    "industrial emissions",
+    "regulation",
+    "parliament"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/meps-move-to-roll-back-industrial-pollution-safeguards/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "0069d82f1ab6"
+  },
+  {
+   "title": "Energiekonzepte Deutschland enters insolvency, ceases operations",
+   "headline": "Solar developer Energiekonzepte Deutschland must halt operations after insolvency proceedings open.",
+   "summary": "The insolvency administrator said business operations at Energiekonzepte Deutschland (EKD) must stop once the insolvency proceedings are formally opened. About 300 photovoltaic projects were completed before the opening, and talks with an investor over taking over existing customers are ongoing.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Solar sector insolvency; relevant to renewables market but not a core reader topic",
+   "tags": [
+    "solar",
+    "insolvency",
+    "photovoltaic"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/01/insolvenzverwalter-keine-fortfuehrung-von-energiekonzepte-deutschland-moeglich/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d64294ba2228"
+  },
+  {
+   "title": "Feed-in tariff set at 7.0 cents until 2029 under coalition deal",
+   "headline": "Coalition parties agree on a 7.0 cent feed-in tariff for solar until 2029 and a direct marketing bonus.",
+   "summary": "The governing coalition factions have agreed to keep the feed-in tariff for solar at 7.0 cents per kilowatt-hour until 2029. The deal also raises the subsidised size limit for ground-mounted solar to 50 megawatts and to 150 megawatts for other structures, and plans a modified redispatch reservation within the grid connection package.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Grid connection and redispatch rules touch grid expansion interests",
+   "tags": [
+    "solar",
+    "feed-in tariff",
+    "grid connection"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/01/einspeiseverguetung-soll-bis-2029-bei-70-cent-pro-kilowattstunde-liegen-direktvermarktungsbonus-vorgesehen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b8baa079977d"
+  },
+  {
+   "title": "Varta Storage's home battery business taken over",
+   "headline": "A Kontron and Banner consortium takes over Varta Storage's stationary battery business, cutting a third of staff.",
+   "summary": "The ESS unit of Varta Storage, which makes stationary energy storage systems for private and commercial customers, is being taken over by a consortium of technology company Kontron and battery specialist Banner. The Nördlingen site will continue, but a third of the employees are being laid off.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Battery storage sector news, moderately relevant to storage interests",
+   "tags": [
+    "battery storage",
+    "industry",
+    "jobs"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/01/batteriespeicher-bereich-von-varta-storage-wird-uebernommen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0d9a536519b4"
+  },
+  {
+   "title": "First grid connection awards go to 54 projects",
+   "headline": "Transmission operators award 54 grid connections, mostly to large batteries and data centres.",
+   "summary": "In the first maturity procedure, transmission system operators awarded 54 grid connections, 35 of them to large battery storage and 12 to data centres. Battery storage projects receiving offers total 12.4 gigawatts, while nearly 350 connection requests were filed, and operators are calling for quotas by plant type for remaining capacity.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches grid expansion and connection interests",
+   "tags": [
+    "grid connection",
+    "batteries",
+    "data centres"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/01/54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/"
+    },
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-netzbetreiber-vergeben-dutzende-neue-stromzugaenge/100273255.html"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/uebertragungsnetzbetreiber-vergeben-erste-plaetze-nach-reifegradverfahren-201732026.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "34a1f4e4f009"
+  },
+  {
+   "title": "Enerparc insolvency proceedings opened in Hamburg",
+   "headline": "Hamburg court opens Enerparc insolvency, with investor talks entering a final phase this month.",
+   "summary": "The Hamburg local court opened insolvency proceedings against solar park operator Enerparc last week. The administrator wants to complete the second phase of the investor process, with a few bidders in negotiations, ideally by the end of this month.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Solar market consolidation; peripheral to reader's core topics",
+   "tags": [
+    "solar",
+    "insolvency"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/01/insolvenzverfahren-von-enerparc-eroeffnet-verhandlungen-mit-einigen-wenigen-bietern-laufen-auf-hochtouren/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "da6a890f4f00"
+  },
+  {
+   "title": "Coalition dispute over solar and biogas support draws criticism",
+   "headline": "A FAZ commentary says the coalition's handling of solar and biogas policy has become a disaster.",
+   "summary": "A commentary in FAZ criticises the governing coalition for a series of setbacks in energy policy, including the EEG renewables act. It argues that the Union should back energy minister Katherina Reiche rather than leave her exposed.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Commentary on renewable support policy and coalition dispute affecting energy law",
+   "tags": [
+    "renewables policy",
+    "coalition",
+    "eeg"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/reiche-gratscht-rein-wie-die-koalition-die-zentrale-einigung-zur-energiewende-verstolperte-16351219.html"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/trauerspiel-in-der-energiepolitik-union-laesst-katherina-reiche-im-regen-stehen-201734075.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "71f820b2377f"
+  },
+  {
+   "title": "Solar roof systems and grid expansion debate",
+   "headline": "A pv magazine piece examines whether rooftop solar helps or burdens power grids.",
+   "summary": "Opinions are sharply divided on whether private rooftop photovoltaic systems are good for the grid, since generation and consumption happen nearby, or whether they force grid expansion. The article asks which view is correct.",
+   "doc_type": "other",
+   "interest": 3,
+   "interest_reason": "Relevant to grid expansion debate, but an opinion explainer",
+   "tags": [
+    "grid expansion",
+    "rooftop solar"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/01/photovoltaik-dachanlagen-und-netzausbau/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "af096c784e34"
+  },
+  {
+   "title": "EnergyVision withdraws from the Brussels market",
+   "headline": "Ghent-based EnergyVision is pulling out of the Brussels-Capital Region and will make no new investments there.",
+   "summary": "Ghent-based charging and energy company EnergyVision is withdrawing from the Brussels-Capital Region, citing the market as too complex and too expensive. It will keep supporting existing customers and charging points, but no new investments will be made there.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Brussels EV charging market development; relevant to infrastructure, but a company-level story.",
+   "tags": [
+    "ev charging",
+    "brussels",
+    "energy market"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10707771"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "ee4c075a351b"
+  },
+  {
+   "title": "CE+T bids for Enterprise of the Year with electrification growth strategy",
+   "headline": "Liège electrical firm CE+T is a candidate for Enterprise of the Year 2026, targeting €150 million in revenue by 2030.",
+   "summary": "Liège-based electrical specialist CE+T, which covers power supply, conversion and storage, is a candidate for the 2026 Enterprise of the Year title. The group is serving more sectors as electrification grows and aims for €150 million in turnover in 2030.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Company profile in electrification; limited policy relevance to the reader's topics.",
+   "tags": [
+    "electrification",
+    "industry",
+    "belgium"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10707677"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "a80aeface41a"
+  },
+  {
+   "title": "Softer EU pesticide rules draw criticism from scientists",
+   "headline": "Three Belgian experts argue that proposed looser EU pesticide rules pending in the European Parliament are harmful to children.",
+   "summary": "A child doctor, an environmental toxicologist and a neurologist have written an open letter, framed as a letter to Sinterklaas, opposing the looser pesticide rules currently before the European Parliament. They argue that pesticides mainly cause problems for children.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "EU environmental regulation, but outside the reader's listed energy topics.",
+   "tags": [
+    "pesticides",
+    "eu regulation",
+    "environment"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Knack",
+     "url": "https://www.knack.be/nieuws/wereld/europa/soepelere-regels-rond-pesticiden-een-vergiftigd-sinterklaasgeschenk/"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "4a6092cf3826"
+  }
+ ],
+ "generated_at": "2026-12-02T05:08:57+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 12741,
+  "output_tokens": 5153,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.00385
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
