@@ -1,0 +1,718 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "title": "Provisional Deal Reached on Revised TEN-E Energy Infrastructure Rules",
+   "headline": "The Parliament and Council have provisionally agreed a revised framework for cross-border energy infrastructure planning.",
+   "summary": "The European Commission welcomed a provisional political agreement between the European Parliament and the Council of the EU on a revised framework for cross-border energy infrastructure planning and development under the TEN-E regulation. ENTSO-E, the European network of transmission system operators for electricity, called the deal an important step toward building the electricity system the economy and clean-energy goals require, with a focus on moving from planning to delivery.",
+   "doc_type": "press_release",
+   "interest": 4,
+   "interest_reason": "Grid expansion is a followed topic in the reader profile.",
+   "tags": [
+    "grids",
+    "infrastructure",
+    "ten-e"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614"
+    },
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2662"
+    },
+    {
+     "name": "ENTSO-E",
+     "url": "https://www.entsoe.eu/news/2026/12/02/eu-grids-package-entso-e-statement-on-ten-e-provisional-agreement/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a6baae3b029c"
+  },
+  {
+   "title": "Commission Presents First EU Strategy for Fusion Energy",
+   "headline": "The Commission has unveiled its first EU strategy to speed up fusion energy and prepare the first fusion power plants.",
+   "summary": "The European Commission presented its first-ever EU strategy to speed up the development of fusion energy and pave the way for the construction of the first fusion power plants in the Union. Euractiv reports the strategy offers developers distinct regulation and key enabling facilities rather than new funding.",
+   "doc_type": "white_paper",
+   "interest": 3,
+   "interest_reason": "Neutral; fusion is outside the profile but relates to nuclear energy.",
+   "tags": [
+    "fusion",
+    "nuclear",
+    "research"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599"
+    },
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2600"
+    },
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-bids-to-catch-up-in-nuclear-fusion-race/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "c76ede61f67c"
+  },
+  {
+   "title": "Commission Proposes Energy Security Overhaul for Gas, Power and Liquid Fuels",
+   "headline": "The Commission proposes revisions to strengthen EU energy security across gas, electricity and liquid fuels.",
+   "summary": "The Commission presented proposals to strengthen the European Union's energy security across gas, electricity and liquid fuels. Politico reports that it would abandon winter gas storage rules, as falling gas demand and higher LNG import capacity make domestic storage targets outdated. Euractiv adds that electricity grid equipment would be stockpiled amid growing fears of sabotage and external attacks.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Gas storage and grid resilience match the reader's followed topics.",
+   "tags": [
+    "energy security",
+    "gas storage",
+    "grids"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2596"
+    },
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-presents-sweeping-energy-security-overhaul/"
+    },
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1ff349faa900"
+  },
+  {
+   "title": "Commission Launches First Carbon Removal Offtake Coalition",
+   "headline": "Corporate buyers have committed over €120 million to 13 carbon removal projects across Europe.",
+   "summary": "The European Commission announced the first wave of signed and planned offtake agreements by corporate buyers under the CRCF Buyers' Club, the coalition built under the EU Carbon Removals and Carbon Farming framework. The agreements involve investment of over €120 million in 13 carbon removal projects across Europe.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Carbon removal is outside the profile's listed topics.",
+   "tags": [
+    "carbon removal",
+    "carbon farming",
+    "climate policy"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "EC DG Climate Action",
+     "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ca514ec6886b"
+  },
+  {
+   "title": "Commissioner Jørgensen to Visit Belgium on Energy Affordability",
+   "headline": "Energy Commissioner Dan Jørgensen will visit Belgium to discuss affordable energy and housing with officials.",
+   "summary": "Commissioner for Energy and Housing Dan Jørgensen will carry out a country visit to Belgium to discuss how to make energy and housing more affordable. He will meet federal, regional and local authorities and stakeholders, and the visit's agenda touches on solar energy and hydrogen.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Solar and hydrogen touch the profile, but this is a visit announcement.",
+   "tags": [
+    "solar",
+    "hydrogen",
+    "affordability"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/commissioner-jorgensen-discusses-solar-energy-hydrogen-and-homelessness-belgian-authorities-and-2026-12-02_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "6be1ab521ea9"
+  },
+  {
+   "title": "Hoekstra Meets Heat Pump Industry on Affordability and Uptake",
+   "headline": "Commissioner Hoekstra met heat pump industry representatives to explore cutting costs and boosting uptake.",
+   "summary": "Commissioner for Climate, Net-Zero and Clean Growth Wopke Hoekstra met representatives of the European heat pump industry. The discussion focused on ways to make heat pumps more affordable and to expand their uptake.",
+   "doc_type": "press_release",
+   "interest": 4,
+   "interest_reason": "Heat pumps in the residential and industrial sectors are followed topics.",
+   "tags": [
+    "heat pumps",
+    "affordability",
+    "climate policy"
+   ],
+   "published": "2026-12-01",
+   "sources": [
+    {
+     "name": "EC DG Climate Action",
+     "url": "https://climate.ec.europa.eu/news-other-reads/news/commissioner-hoekstra-and-industry-representatives-look-boost-heat-pump-affordability-and-unlock-2026-12-02_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "3e2ffa7302e5"
+  },
+  {
+   "title": "Europe Weighs Whole-System Picture in Heat Pump Push",
+   "headline": "Politico asks whether Europe's push for heat pumps considers the full picture of heating choices.",
+   "summary": "Europe wants more heat pumps, but Politico questions whether policymakers are looking at the whole picture when making heating choices. The piece frames the heat pump push as a question of making the right choices.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Heat pumps match the profile, though the piece is a brief opinion framing.",
+   "tags": [
+    "heat pumps",
+    "heating",
+    "residential"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/sponsored-content/how-to-make-the-right-choices-for-heating/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "54e762ebdcf5"
+  },
+  {
+   "title": "Centrist MEPs Strike Deal on ETS Reform",
+   "headline": "Centrist MEPs have agreed an ETS reform that backs faster industrial decarbonisation than the Commission proposed.",
+   "summary": "EPP, S&D and other centrist MEPs clinched a deal on reform of the EU Emissions Trading System. Their position backs a faster pace of industrial decarbonisation than the one proposed by the European Commission.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "EU ETS reform is a top followed topic in the profile.",
+   "tags": [
+    "eu ets",
+    "industry",
+    "decarbonisation"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/centrist-meps-clinch-deal-on-ets-reform/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1ecfd74ab6e2"
+  },
+  {
+   "title": "ETS Review Should Protect Households and Industry",
+   "headline": "A Politico commentary argues the EU ETS review must shield households and keep industrial power affordable.",
+   "summary": "Politico argues that the EU ETS review should protect households from rising heating bills and keep electricity affordable for industry. It also calls for predictable funding for investment in cleaner energy.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "ETS review and affordability are central to the reader's profile.",
+   "tags": [
+    "eu ets",
+    "affordability",
+    "energy prices"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/sponsored-content/make-the-eu-ets-work-for-affordable-energy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e9a435a8bdd2"
+  },
+  {
+   "title": "Sponsored Piece Urges Regulatory Stability on Chemically Bound CO2",
+   "headline": "A promoted article warns that reopening newly implemented ETS rules on chemically bound CO2 would deter investment.",
+   "summary": "A promoted piece argues that Europe's climate ambitions depend on regulatory credibility. It warns that reopening newly implemented EU ETS rules on chemically bound CO2 would deter investment and weaken industrial competitiveness.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "ETS-related, but promoted content with an advocacy angle.",
+   "tags": [
+    "eu ets",
+    "carbon capture",
+    "regulation"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/opinion/europes-climate-transition-needs-something-rarely-discussed-regulatory-stability/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "94f419da01c9"
+  },
+  {
+   "title": "Nordic Region Introduces Flow-Based Allocation for Long-Term Capacity",
+   "headline": "Flow-based allocation of long-term cross-border capacity is being introduced across the Nordic region.",
+   "summary": "Flow-based allocation of long-term capacity is being introduced in the Nordic region, according to Energin. The changes could help reduce costs.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Cross-border grid capacity is loosely relevant to grid topics in the profile.",
+   "tags": [
+    "nordic",
+    "grids",
+    "capacity"
+   ],
+   "published": "2026-11-30",
+   "sources": [
+    {
+     "name": "Energin",
+     "url": "https://energin.se/flodesbaserad-tilldelning-av-langsiktig-kapacitet-infors-i-norden/"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "4fa86a3e8de0"
+  },
+  {
+   "title": "Total Energies takes over insolvent Enerparc",
+   "headline": "French group Total Energies takes over large parts of insolvent solar operator Enerparc.",
+   "summary": "Total Energies will take over two gigawatts of operating photovoltaic plants, five gigawatts of projects in development and Enerparc's trading business. It also holds an exclusive right to buy the remaining three gigawatts of plants and projects from the Hamburg company.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Solar market consolidation, though not a core profile topic.",
+   "tags": [
+    "solar",
+    "insolvency",
+    "acquisitions"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/02/total-energies-uebernimmt-enerparc/"
+    },
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-total-energies-kauft-insolventen-solarparkbetreiber-enerparc/100274399.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0cc071d0f238"
+  },
+  {
+   "title": "Europe's LNG imports shift to US gas after Russian ban",
+   "headline": "EU gas imports are rising sharply as Europe prepares to stop buying Russian liquefied natural gas from January.",
+   "summary": "Europe plans to stop importing Russian liquefied natural gas from January. Data show the EU will have to replace the missing volumes almost entirely with US gas, as there are few alternatives.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Relevant to gas infrastructure and gas supply in the profile.",
+   "tags": [
+    "gas imports",
+    "lng",
+    "energy security"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-gasabhaengigkeit-von-den-usa-steigt-zum-jahreswechsel-erheblich/100272123.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c21211cf1a2f"
+  },
+  {
+   "title": "EU plans to drop fixed gas storage filling targets",
+   "headline": "The European Commission wants to move away from fixed gas storage filling targets and improve crisis preparedness.",
+   "summary": "The EU Commission proposes ending fixed filling targets for gas storage, which currently set how full storage must be before winter. It also wants to better prepare member states for crises.",
+   "doc_type": "white_paper",
+   "interest": 4,
+   "interest_reason": "Matches the gas storage topic in the reader profile.",
+   "tags": [
+    "gas storage",
+    "eu policy",
+    "security of supply"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energiesicherheit-eu-kommission-will-weg-von-festen-fullzielen-fur-gasspeicher-16357750.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9a4110d64a6b"
+  },
+  {
+   "title": "EU energy security rules for future power crises",
+   "headline": "The EU is drafting a new regulation on who gets electricity during a future energy crisis.",
+   "summary": "A new EU regulation on energy security would set rules for how electricity supply is allocated in a crisis. The Frankfurter Allgemeine also reports ambitious plans for nuclear fusion.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Security of supply is relevant, though details are sparse.",
+   "tags": [
+    "energy security",
+    "eu regulation",
+    "fusion"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/wie-die-eu-der-naechsten-energiekrise-vorbeugen-will-201737501.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4550ccf14f67"
+  },
+  {
+   "title": "European Parliament agrees looser industrial climate rules",
+   "headline": "European Parliament agrees to let energy-intensive industry emit more CO2 for free.",
+   "summary": "Following the failed Antalya climate conference, the European Parliament has agreed to ease requirements on energy-intensive companies. They would be allowed to emit significantly more CO2 free of charge.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Directly concerns EU ETS free allocation, a core profile topic.",
+   "tags": [
+    "eu ets",
+    "industry",
+    "co2 allowances"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eu-parlament-einigt-sich-auf-weniger-klimavorgaben-fuer-die-industrie-201733664.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "e4c42f0bb146"
+  },
+  {
+   "title": "Germany eases handback of offshore wind projects",
+   "headline": "The German government wants to make it easier for offshore wind operators to hand back projects.",
+   "summary": "Offshore wind farms are becoming ever more expensive to build. The CDU/CSU and SPD coalition now wants to offer individual operators a way out of the crisis.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Offshore wind cost pressure is relevant to the energy policy focus.",
+   "tags": [
+    "offshore wind",
+    "policy",
+    "germany"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesregierung-will-rueckgabe-von-windprojekten-erleichtern-201738019.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1a01cba08bc6"
+  },
+  {
+   "title": "Fuel price cap to extend to motorway petrol stations",
+   "headline": "Fuel price cap will apply at motorway petrol stations from the new year, under a deal by two ministers.",
+   "summary": "Finance Minister Klingbeil and Economy Minister Reiche agreed on a fuel price cap for the new year. Compared with Reiche's earlier draft, the burden on drivers is lower, according to the Frankfurter Allgemeine.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Fuel pricing is outside the profile's energy infrastructure focus.",
+   "tags": [
+    "fuel prices",
+    "germany",
+    "policy"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/spritpreisdeckel-diese-wichtigen-aenderungen-gelten-ab-januar-2027-accg-201736568.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "877584fe3940"
+  },
+  {
+   "title": "Heating energy use rose in 2025 due to colder winter",
+   "headline": "Households used more heating energy in 2025 as a colder winter pushed up costs.",
+   "summary": "A colder winter raised heating costs and energy consumption for households last year. For many people in Germany, heating has become a financial problem.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Household heating demand is loosely related to heat pump interests.",
+   "tags": [
+    "heating",
+    "households",
+    "consumption"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "bae226a6f941"
+  },
+  {
+   "title": "Vaillant aims to stay market leader as heat pumps rebound",
+   "headline": "Vaillant wants to remain the market leader as heat pump sales pick up again in Germany.",
+   "summary": "Heat pumps are booming again, according to reporting on Vaillant's market position. The article describes the renewed heat-pump trend in Germany.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Heat pumps in the residential sector are a followed topic.",
+   "tags": [
+    "heat pumps",
+    "residential",
+    "germany"
+   ],
+   "published": "2026-11-29",
+   "sources": [
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/finanzen/energie/id_101549654/vaillant-will-marktfuehrer-bleiben-waermepumpen-boomen-wieder.html"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "8f508d95907c"
+  },
+  {
+   "title": "Battery storage projects advance in Germany",
+   "headline": "Several large battery storage projects and tools advance in Germany, including a 146.5 MW plant in Husum.",
+   "summary": "Kyon Energy plans to connect a 146.5 megawatt storage system with 296 megawatt-hours capacity in Husum by the end of 2027, with foundation work complete. Re-Twin Energy, backed by EnBW, raised 4.5 million euros to expand its battery profitability forecasting.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Storage is related to grid topics, but not a core profile focus.",
+   "tags": [
+    "battery storage",
+    "grid",
+    "investment"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/02/finanzierungsrunde-fuer-re-twin-energy-unter-fuehrung-von-enbw/"
+    },
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/02/kyon-energy-will-1465-megawatt-speicher-in-husum-bis-ende-2027-ans-netz-bringen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c4b4ad3657c5"
+  },
+  {
+   "title": "Grid fee exemption for new batteries depends on proof",
+   "headline": "Draft AgNes rules make grid fee exemption for new batteries depend on proof of investment decision.",
+   "summary": "Under the AgNes draft, the grid fee exemption for new battery storage depends on a timely final investment decision being made and documented. The form of proof remains open, and an auditor's expert opinion could help.",
+   "doc_type": "consultation",
+   "interest": 4,
+   "interest_reason": "Grid tariffs and grid fees are core profile topics.",
+   "tags": [
+    "grid fees",
+    "battery storage",
+    "regulation"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/02/agnes-und-batteriespeicher-wie-laesst-sich-die-investitionsentscheidung-nachweisen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "eb662731a2bf"
+  },
+  {
+   "title": "Global temperatures pass 2 degrees threshold for first time",
+   "headline": "Global warming has exceeded two degrees for the first time, putting the Paris 1.5 degree goal further away.",
+   "summary": "November recorded the largest temperature deviation of any month measured so far. The 2015 Paris goal aimed to keep warming preferably at 1.5 degrees.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Climate context, though outside the profile's core topics.",
+   "tags": [
+    "climate",
+    "temperature",
+    "paris agreement"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/wissen/pariser-klimaziel-ruckt-in-die-ferne-erderwarmung-uberschreitet-erstmals-schwelle-von-zwei-grad-16358417.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4958fc0b18de"
+  },
+  {
+   "title": "Oil prices fall again; what it means for consumers",
+   "headline": "Oil prices have fallen again after rising earlier this year because of the Iran war.",
+   "summary": "The Iran war pushed oil prices up this year, but the situation has eased recently. Consumers are asking whether petrol and heating oil will get cheaper next year.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Oil price moves are peripheral to the profile.",
+   "tags": [
+    "oil prices",
+    "consumers",
+    "iran"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-werden-sprit-und-heizol-jetzt-gunstiger-16355047.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "5ff50de68b0e"
+  },
+  {
+   "title": "Electricity prices hit highest level since 2022 as cold snap bites",
+   "headline": "Cold weather and weak renewable output push Belgian electricity prices to their highest level in over four years.",
+   "summary": "Electricity prices for Thursday delivery rise sharply because of cold weather and little contribution from renewable energy, according to De Tijd Energie. The price reaches its highest level in more than four years, and little improvement is expected in the coming days.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Electricity market prices are a core interest in the profile.",
+   "tags": [
+    "electricity prices",
+    "markets",
+    "renewables"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10707944"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "acd27099d9de"
+  },
+  {
+   "title": "Eight Flemish zones shortlisted for new small nuclear reactors",
+   "headline": "A Flemish study has shortlisted eight provisional zones, from the Albert Canal to Zulte-Waregem, for small nuclear reactors.",
+   "summary": "A Flemish study has drawn up a list of eight provisional zones that will be examined further as possible sites for small modular nuclear reactors. The reactors are intended to give industry access to reliable and affordable energy in the future.",
+   "doc_type": "study",
+   "interest": 5,
+   "interest_reason": "Nuclear expansion is a top-priority topic in the reader profile.",
+   "tags": [
+    "nuclear",
+    "small modular reactors",
+    "flanders",
+    "industry"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10707956"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "7591f5b804ee"
+  },
+  {
+   "title": "Government considers hedging against energy price swings",
+   "headline": "The Belgian government is considering energy derivatives to shield the state from price swings after extending two nuclear reactors.",
+   "summary": "L'Echo reports that the state is heavily exposed to energy price fluctuations following the extension of the Doel 4 and Tihange 3 nuclear reactors. The government is considering using derivative products to hedge that exposure.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Links nuclear life extensions with energy markets, both in the profile.",
+   "tags": [
+    "nuclear",
+    "energy prices",
+    "hedging",
+    "federal government"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10707920"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "2871e52c31b2"
+  }
+ ],
+ "generated_at": "2026-12-03T05:09:27+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 32956,
+  "output_tokens": 8943,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.070492
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 2,
+   "kept": 2,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}

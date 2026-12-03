@@ -1,9 +1,89 @@
 {
  "category": "eu",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "European Parliament Legislative Observatory",
  "train_url": "https://www.europarl.europa.eu/legislative-train/",
  "files": [
+  {
+   "ref": "2025/0397(COD)",
+   "added": "2026-11-18",
+   "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0397(COD)",
+   "committees": [
+    "Environment, Climate and Food Safety"
+   ],
+   "rapporteurs": [
+    "SOLÍS PÉREZ Susana (EPP)"
+   ],
+   "stage": "Awaiting committee decision",
+   "first_event": {
+    "date": "2025-12-10",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-01",
+    "text": "Vote in committee, 1st reading"
+   },
+   "next": {
+    "date": "2026-12-14",
+    "text": "Indicative plenary sitting date, 1st reading"
+   },
+   "checked": "2026-12-03",
+   "changed": "2026-12-03"
+  },
+  {
+   "ref": "2025/0394(COD)",
+   "added": "2026-11-18",
+   "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0394(COD)",
+   "committees": [
+    "Environment, Climate and Food Safety"
+   ],
+   "rapporteurs": [
+    "SOLÍS PÉREZ Susana (EPP)"
+   ],
+   "stage": "Awaiting committee decision",
+   "first_event": {
+    "date": "2025-12-10",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-01",
+    "text": "Vote in committee, 1st reading"
+   },
+   "next": {
+    "date": "2026-12-14",
+    "text": "Indicative plenary sitting date, 1st reading"
+   },
+   "checked": "2026-12-03",
+   "changed": "2026-12-03"
+  },
+  {
+   "ref": "2026/0325(COD)",
+   "added": "2026-11-18",
+   "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0325(COD)",
+   "committees": [
+    "Environment, Climate and Food Safety",
+    "Industry, Research and Energy"
+   ],
+   "rapporteurs": [
+    "BUDKA Borys (EPP)",
+    "TSIODRAS Dimitris (EPP)"
+   ],
+   "stage": "Awaiting Council's 1st reading position",
+   "first_event": {
+    "date": "2026-10-14",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-11-26",
+    "text": "Decision by Parliament, 1st reading"
+   },
+   "next": null,
+   "checked": "2026-12-03",
+   "changed": "2026-12-03"
+  },
   {
    "ref": "2025/0391(COD)",
    "added": "2026-11-18",
@@ -25,7 +105,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "changed": "2026-11-30"
   },
   {
@@ -41,7 +121,7 @@
     "TSIODRAS Dimitris (EPP)",
     "MÜLLER Piotr (ECR)"
    ],
-   "stage": "Awaiting Council's 1st reading position",
+   "stage": "Procedure completed, awaiting publication in Official Journal",
    "first_event": {
     "date": "2025-07-08",
     "text": "Legislative proposal published"
@@ -51,8 +131,8 @@
     "text": "Final act signed"
    },
    "next": null,
-   "checked": "2026-11-30",
-   "changed": "2026-11-27"
+   "checked": "2026-12-03",
+   "changed": "2026-12-03"
   },
   {
    "ref": "2026/0085(COD)",
@@ -75,34 +155,35 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "changed": "2026-11-27"
   },
   {
-   "ref": "2026/0325(COD)",
+   "ref": "2025/0420(COD)",
    "added": "2026-11-18",
-   "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
-   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0325(COD)",
+   "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)",
    "committees": [
-    "Environment, Climate and Food Safety",
-    "Industry, Research and Energy"
+    "Environment, Climate and Food Safety"
    ],
    "rapporteurs": [
-    "BUDKA Borys (EPP)",
-    "TSIODRAS Dimitris (EPP)"
+    "SALINI Massimiliano (EPP)"
    ],
    "stage": "Awaiting Parliament's position in 1st reading",
    "first_event": {
-    "date": "2026-10-14",
+    "date": "2025-12-16",
     "text": "Legislative proposal published"
    },
    "last_event": {
     "date": "2026-11-23",
-    "text": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations"
+    "text": "Committee report tabled for plenary, 1st reading"
    },
-   "next": null,
-   "checked": "2026-11-30",
-   "changed": "2026-11-27"
+   "next": {
+    "date": "2026-12-14",
+    "text": "Indicative plenary sitting date, 1st reading"
+   },
+   "checked": "2026-12-03",
+   "changed": "2026-12-03"
   },
   {
    "ref": "2025/0207(COD)",
@@ -125,34 +206,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-11-30"
-  },
-  {
-   "ref": "2025/0420(COD)",
-   "added": "2026-11-18",
-   "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
-   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)",
-   "committees": [
-    "Environment, Climate and Food Safety"
-   ],
-   "rapporteurs": [
-    "SALINI Massimiliano (EPP)"
-   ],
-   "stage": "Awaiting Parliament's position in 1st reading",
-   "first_event": {
-    "date": "2025-12-16",
-    "text": "Legislative proposal published"
-   },
-   "last_event": {
-    "date": "2026-11-04",
-    "text": "Vote in committee, 1st reading"
-   },
-   "next": {
-    "date": "2026-12-14",
-    "text": "Indicative plenary sitting date, 1st reading"
-   },
-   "checked": "2026-11-30",
-   "changed": "2026-11-24"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0336(COD)",
@@ -171,7 +225,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0211(COD)",
@@ -197,7 +251,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2025/0396(COD)",
@@ -220,7 +274,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2025/0395(COD)",
@@ -243,7 +297,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0294(COD)",
@@ -253,7 +307,9 @@
    "committees": [
     "Environment, Climate and Food Safety"
    ],
-   "rapporteurs": [],
+   "rapporteurs": [
+    "MARAN Pierfrancesco (S&D)"
+   ],
    "stage": "Awaiting committee decision",
    "first_event": {
     "date": "2026-10-01",
@@ -264,7 +320,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2025/0393(COD)",
@@ -287,7 +343,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0212(COD)",
@@ -313,7 +369,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0210(COD)",
@@ -339,7 +395,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0203(COD)",
@@ -362,7 +418,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2025/0399(COD)",
@@ -385,7 +441,7 @@
     "text": "Committee decision to enter into interinstitutional negotiations confirmed by plenary (Rule 72)"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2025/0419(COD)",
@@ -408,7 +464,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2025/0418(COD)",
@@ -431,7 +487,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0169(COD)",
@@ -454,7 +510,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2026/0099(COD)",
@@ -526,7 +582,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-11-30"
+   "checked": "2026-12-03"
   },
   {
    "ref": "2025/0524(COD)",
@@ -550,58 +606,6 @@
    },
    "next": null,
    "checked": "2026-11-18"
-  },
-  {
-   "ref": "2025/0397(COD)",
-   "added": "2026-11-18",
-   "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
-   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0397(COD)",
-   "committees": [
-    "Environment, Climate and Food Safety"
-   ],
-   "rapporteurs": [
-    "SOLÍS PÉREZ Susana (EPP)"
-   ],
-   "stage": "Awaiting committee decision",
-   "first_event": {
-    "date": "2025-12-10",
-    "text": "Legislative proposal published"
-   },
-   "last_event": {
-    "date": "2026-02-09",
-    "text": "Committee referral announced in Parliament, 1st reading"
-   },
-   "next": {
-    "date": "2026-12-14",
-    "text": "Indicative plenary sitting date, 1st reading"
-   },
-   "checked": "2026-11-30"
-  },
-  {
-   "ref": "2025/0394(COD)",
-   "added": "2026-11-18",
-   "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
-   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0394(COD)",
-   "committees": [
-    "Environment, Climate and Food Safety"
-   ],
-   "rapporteurs": [
-    "SOLÍS PÉREZ Susana (EPP)"
-   ],
-   "stage": "Awaiting committee decision",
-   "first_event": {
-    "date": "2025-12-10",
-    "text": "Legislative proposal published"
-   },
-   "last_event": {
-    "date": "2026-02-09",
-    "text": "Committee referral announced in Parliament, 1st reading"
-   },
-   "next": {
-    "date": "2026-12-14",
-    "text": "Indicative plenary sitting date, 1st reading"
-   },
-   "checked": "2026-11-30"
   },
   {
    "ref": "2025/0180(COD)",
