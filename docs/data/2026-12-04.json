@@ -1,0 +1,379 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "title": "EU Extends Anti-Tax Fraud Safeguards for Carbon Market to 2030",
+   "headline": "The EU has extended its anti-tax fraud carbon market safeguards by four years, to 2030, before ETS2 launches.",
+   "summary": "The EU has extended by four years the anti-tax fraud measures introduced more than a decade ago after a multi-billion euro scandal in the Emissions Trading System. The extension keeps the safeguards in place as the bloc prepares to launch its second carbon market, ETS2.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Directly matches the EU ETS and ETS2 rollout interests in the profile.",
+   "tags": [
+    "eu ets",
+    "ets2",
+    "carbon market",
+    "tax fraud"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578312/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1cd302226b23"
+  },
+  {
+   "title": "Lithuania Presses Brussels for Russian Oil Ban Proposal",
+   "headline": "Lithuania urges the Commission to propose the overdue Russian oil ban during its Council presidency.",
+   "summary": "Deputy energy minister Karolina Štelmokaitė said Lithuania is urging Brussels to propose the overdue ban on Russian oil. She added that Lithuania is ready for negotiations during its six-month Council presidency.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relates to fossil fuel phase-out, a followed topic, but is a political statement.",
+   "tags": [
+    "russian oil",
+    "sanctions",
+    "council presidency",
+    "fossil fuels"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/vilnius-urges-brussels-to-propose-overdue-russian-oil-ban/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "113896b3da37"
+  },
+  {
+   "title": "ENTSO-E Welcomes Stronger EU Energy Security Framework",
+   "headline": "The grid operators' association ENTSO-E welcomes a stronger EU energy security framework built into planning.",
+   "summary": "ENTSO-E, the association of European electricity transmission system operators, welcomed the stronger EU Energy Security Framework. It argues that Europe's electricity system faces geopolitical, physical, cyber and climate-related risks, so resilience must be built into planning and operation.",
+   "doc_type": "press_release",
+   "interest": 3,
+   "interest_reason": "Touches grid resilience and outages, which the profile follows, but is a general statement.",
+   "tags": [
+    "energy security",
+    "grid resilience",
+    "electricity"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "ENTSO-E",
+     "url": "https://www.entsoe.eu/news/2026/12/03/from-preparedness-to-resilience-entso-e-welcomes-stronger-eu-energy-security-framework/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "6a70d9637935"
+  },
+  {
+   "title": "EU Joint Research Centre Maps Global Fusion Energy Race",
+   "headline": "A JRC study finds the EU leads in fusion research, while China drives innovation and the US tops investment.",
+   "summary": "A new study from the European Commission's Joint Research Centre analyses the global fusion energy landscape. It also assesses the EU's position within that landscape.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Fusion is outside the profile's listed topics, so it is of modest interest.",
+   "tags": [
+    "fusion energy",
+    "research",
+    "jrc"
+   ],
+   "published": "2026-12-02",
+   "sources": [
+    {
+     "name": "EC Joint Research Centre",
+     "url": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/fusion-energy-eu-leads-research-china-drives-innovation-us-tops-investments-2026-12-03_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f2c04e35e64d"
+  },
+  {
+   "title": "Dunkelflaute pushes German wholesale power to highest level in years",
+   "headline": "German wholesale power prices spike near 1,000 euros per megawatt-hour during a dark, windless spell.",
+   "summary": "On Thursday, electricity prices on the exchange peaked at 786.69 euros per megawatt-hour in the peak hours, according to Montel, the highest since the German-Luxembourg bidding zone was created. The day-ahead average reached 558.05 euros per megawatt-hour, the highest daily level since autumn 2022. Dynamic tariff customers are hit hardest, and little improvement is expected in the coming days.",
+   "doc_type": "data",
+   "interest": 5,
+   "interest_reason": "Directly matches profile interest in markets and gas-driven price spikes.",
+   "tags": [
+    "electricity prices",
+    "wholesale market",
+    "dunkelflaute"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/03/dunkelflaute-laesst-strompreis-auf-hoechstwert-von-99419-euro-pro-megawattstunde-steigen/"
+    },
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/afp-wegen-schlechten-wetters-und-hoher-gaspreise-neuer-rekordhochststand-an-der-strompreisborse-erwartet-16361822.html"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-strommarkt-dunkelflaute-und-teures-gas-treiben-strompreise-in-die-hohe-16365089.html"
+    },
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-strompreis-erreicht-am-donnerstag-aussergewoehnliche-spitze/100274585.html"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/dunkelflaute-treibt-strompreis-auf-hoechsten-wert-seit-jahren-accg-201740433.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "37a4f40a6f4b"
+  },
+  {
+   "title": "German gas storage falls to half full, earliest drop in at least 15 years",
+   "headline": "German gas storage levels have fallen to around half full, the lowest this early in the year in 15 years.",
+   "summary": "Germany's gas storage facilities were emptied to this level earlier than at any point in at least 15 years. Experts see reason for vigilance as the winter progresses.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Matches profile interest in gas storage and gas infrastructure.",
+   "tags": [
+    "gas storage",
+    "gas supply",
+    "winter"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "58757239166a"
+  },
+  {
+   "title": "Coalition dispute threatens renewables and grid package",
+   "headline": "Disagreement within the Union puts the coalition's energy law package at risk before final votes.",
+   "summary": "The coalition's energy package, covering the EEG renewables law and a grid package, risks failing at the last stage after the Union questioned a compromise just agreed with the SPD. Some in the Union want to reverse the changes entirely. The industry associations BEE and BDEW are urging quick passage, as the Economics Ministry may delay the drafts further.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Relevant to grid expansion and grid connection policy in the profile.",
+   "tags": [
+    "eeg",
+    "grid package",
+    "coalition"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/03/bee-und-bdew-dringen-auf-schnelle-verabschiedung-von-eeg-novelle-und-netzpaket/"
+    },
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/soziales/streit-ueber-eeg-und-netzpaket-energie-chaostage-in-der-union-a-e612175e-f632-4634-a9b6-60ddb4c6dc4f#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "096081cf8159"
+  },
+  {
+   "title": "Large battery storage connections led by Mitnetz in 2026",
+   "headline": "Mitnetz has connected the most large-scale batteries to its grid in 2026 so far, according to Voltpark.",
+   "summary": "Voltpark assigned newly built large batteries of at least one megawatt to individual grid operators. Mitnetz leads the ranking with 750 megawatts. LEW Verteilnetz has the best ratio of storage to renewable generation capacity, at 10.9 percent.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Relevant to grid expansion and storage infrastructure interests.",
+   "tags": [
+    "battery storage",
+    "grid connection",
+    "grid operators"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/03/mitnetz-schliesst-2026-bisher-die-meisten-grossspeicher-ans-netz-an/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "2fe5b672df24"
+  },
+  {
+   "title": "First energy sharing projects go live in Germany",
+   "headline": "Three solar projects have become the first in Germany to implement energy sharing under Section 42c.",
+   "summary": "Three photovoltaic projects, one spanning multiple distribution grids, have implemented energy sharing under Paragraph 42c of the Energy Industry Act for the first time. They use the virtual balancing area offered by Decarbon1ze rather than the service model preferred by the Federal Network Agency.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Peripheral to profile topics, touching on grid and renewables rules.",
+   "tags": [
+    "energy sharing",
+    "solar",
+    "grid regulation"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/03/erste-energy-sharing-projekte-in-deutschland-umgesetzt/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "5163501a4b5f"
+  },
+  {
+   "title": "EnBW reports low utilisation of public charging points",
+   "headline": "EnBW says public charging points are only 13 percent utilised despite more fast-charging sessions.",
+   "summary": "Energy company EnBW reports that public charging points run at 13 percent utilisation, despite more battery-electric cars and more fast charging. The company wants greater everyday practicality and considers some criticism outdated.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Electric mobility is outside the profile's focus areas.",
+   "tags": [
+    "charging infrastructure",
+    "electric mobility"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-elektromobilitat-enbw-offentliche-ladepunkte-nur-zu-13-prozent-ausgelastet-16361479.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "a270e8cbaaf3"
+  },
+  {
+   "title": "UN report warns of missing disposal of old batteries",
+   "headline": "A first global UN report finds no proof of whereabouts for much of the world's old batteries.",
+   "summary": "A first global report by the United Nations shows that for a large share of old batteries there is no evidence of where they end up. The batteries contain raw materials worth around 28 billion euros.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Circular economy topic, loosely related to the profile.",
+   "tags": [
+    "batteries",
+    "recycling",
+    "circular economy"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wissenschaft/kreislaufwirtschaft-uno-bericht-warnt-vor-fehlender-entsorgung-von-altbatterien-a-c4dbe4fa-b5a9-4756-9a7f-ad864eb941f0#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "cfee865c9227"
+  },
+  {
+   "title": "Europe's gas storage falls below worst-case winter scenario",
+   "headline": "European gas reserves are being drawn down fast and have dropped below the sector's worst-case winter scenario.",
+   "summary": "Europe's already limited gas stocks are being heavily used in recent days and weeks, pushing storage fill levels below the sector's worst-case winter scenario. According to the report, prices will stay structurally high even though the situation in the Middle East looks somewhat better.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas storage is a followed topic and bears on winter price risk.",
+   "tags": [
+    "gas storage",
+    "gas supply",
+    "prices"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708024"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "47a55f2f2935"
+  },
+  {
+   "title": "Belgium among Europe's leaders in circular economy",
+   "headline": "A VBO study finds Belgium ranks among Europe's frontrunners in circular economy, but the shift is far from complete.",
+   "summary": "More than 22 percent of materials in new products in Belgium are recycled, placing the country among Europe's leaders in the circular economy. The study, presented by the employers' federation VBO, concludes that the transition to circularity is still far from finished.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Environmental research with some relevance to resource policy, but not a core topic.",
+   "tags": [
+    "circular economy",
+    "recycling",
+    "belgium"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10707960"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "3e8dbf33b839"
+  },
+  {
+   "title": "Renovation of Maximiliaan Park in Brussels Noordwijk begins",
+   "headline": "Works to redevelop Maximiliaan Park in Brussels' Noordwijk district have started, adding play areas and gardens.",
+   "summary": "The renovation of Maximiliaan Park in the Brussels district of Noordwijk has begun. Brussels state secretary for Environment and Climate Ans Persoons and Brussels alderman Anaïs Maes announced the start of the works, which include a playground, vegetable gardens and outdoor fitness equipment.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Local park works, outside the reader's energy and climate focus.",
+   "tags": [
+    "brussels",
+    "urban green",
+    "public space"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.0Yp6waNyQ"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "bdd484bf30de"
+  }
+ ],
+ "generated_at": "2026-12-04T05:07:13+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 12258,
+  "output_tokens": 4758,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.003604
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
