@@ -1,0 +1,924 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "title": "Commission and Netherlands commit to stronger EU water law implementation",
+   "headline": "The Commission and the Netherlands agreed to strengthen implementation of EU water legislation.",
+   "summary": "The European Commission and the Netherlands have committed to stronger implementation of EU water laws. The Netherlands is the third country to conclude a structured dialogue process, which the Commission started in November 2025.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Water policy is outside the reader's energy and ETS focus.",
+   "tags": [
+    "water",
+    "eu policy",
+    "implementation"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-netherlands-commit-stronger-eu-water-laws-implementation-2026-12-04_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "c8b7f4f7feda"
+  },
+  {
+   "title": "Proposal on strengthening energy security in electricity and gas sectors",
+   "headline": "The Commission has proposed a regulation to strengthen energy security in electricity and gas markets.",
+   "summary": "The Commission published a proposal for a regulation on strengthening energy security in the electricity and gas sectors. It amends Regulations (EU) 2019/942 and (EU) 2024/1789 and repeals Regulations (EU) 2017/1938 and (EU) 2019/941. The source text was not available, so the full content of the proposal is not summarised here.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Touches gas infrastructure, storage and grid topics the reader follows.",
+   "tags": [
+    "energy security",
+    "gas",
+    "electricity",
+    "regulation"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "EUR-Lex Commission proposals",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026PC1150"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "0a7bc833df78"
+  },
+  {
+   "title": "ENTSO-E study on system inertia and resilience",
+   "headline": "ENTSO-E has published a study on strengthening grid resilience as system inertia changes.",
+   "summary": "The European Network of Transmission System Operators for Electricity (ENTSO-E) published the conclusion report of Project Inertia Phase II. The study examines power system frequency stability in long-term scenarios of potential system split. It offers a common direction for TSOs to mitigate the consequences of large disturbances while enabling more renewables.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Grid failures and resilience match the reader's grid interests.",
+   "tags": [
+    "grid",
+    "resilience",
+    "inertia",
+    "entso-e"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "ENTSO-E",
+     "url": "https://www.entsoe.eu/news/2026/12/04/new-study-identifies-solutions-to-strengthen-resilience-as-system-inertia-evolves/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "4ad80d90ecf0"
+  },
+  {
+   "title": "California offset usage stays below 3% in 2025",
+   "headline": "California offset use toward the 2025 interim deadline remained below 3 percent of the cap.",
+   "summary": "Compliance offset retirements in California towards the 2025 interim cap-and-invest deadline stayed under 3%, below the allowed limit. Energy producers and heavy industry were the top users of offsets, according to official data published Friday.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Non-EU carbon market; only loosely related to the reader's ETS focus.",
+   "tags": [
+    "california",
+    "offsets",
+    "carbon market"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578727/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "fa3a0b34e185"
+  },
+  {
+   "title": "CFTC data shows producers reducing net shorts in CCA and RGA",
+   "headline": "Regulated entities reduced net short positions in California and RGGI allowances, CFTC data shows.",
+   "summary": "Regulated entities changed their California Carbon Allowance and RGGI Allowance holdings to shrink their net shorts. The changes are shown in the latest report from the US Commodity Futures Trading Commission.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "US carbon positioning, outside the EU ETS focus.",
+   "tags": [
+    "cftc",
+    "positions",
+    "carbon market"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578631/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9504dc2f9922"
+  },
+  {
+   "title": "FSC opens consultation on forest carbon credit rules",
+   "headline": "The Forest Stewardship Council has opened a public consultation on draft forest carbon credit rules.",
+   "summary": "The Forest Stewardship Council (FSC) opened a public consultation on draft rules for forest carbon credits. The consultation was launched on Friday.",
+   "doc_type": "consultation",
+   "interest": 2,
+   "interest_reason": "Forest carbon credits are peripheral to the reader's topics.",
+   "tags": [
+    "forest carbon",
+    "consultation",
+    "credits"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578650/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "8464e16ab101"
+  },
+  {
+   "title": "Analysts forecast EU carbon at €90 in 2027-28",
+   "headline": "An investment bank expects EU carbon near €90 per tonne in 2027-28, then a return to surplus.",
+   "summary": "EU carbon prices are forecast to trade around €90 per tonne in 2027-28 before easing to €85 over the following two years, according to an investment bank. The market is expected to return to surplus for the first time since 2020. Delays to ETS reforms could revive the threat of bearish policy intervention.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's focus on ETS prices and reform timing.",
+   "tags": [
+    "ets",
+    "carbon prices",
+    "forecast"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578709/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "0b4bb3c5bc00"
+  },
+  {
+   "title": "Brazil moves to integrate carbon market with financial infrastructure",
+   "headline": "Brazil's Finance Ministry signed agreements with B3 and the securities regulator CVM on carbon trading.",
+   "summary": "Brazil's Ministry of Finance signed cooperation agreements with the stock exchange B3 and the Brazilian Securities and Exchange Commission (CVM). They aim to develop infrastructure and regulation for trading assets under the Brazilian Emissions Trading System (SBCE).",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Non-EU emissions trading, peripheral to the EU ETS focus.",
+   "tags": [
+    "brazil",
+    "carbon market",
+    "trading"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578674/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "fc889afeb14f"
+  },
+  {
+   "title": "EU carbon prices ease into weekend with 0.7% weekly loss",
+   "headline": "EU carbon allowances fell 0.7% over the week as steady selling and weaker energy prices weighed.",
+   "summary": "European carbon posted a 0.7% weekly loss, as EUA prices dropped 1.6% on Friday. Modest but steady selling and general weakness across the energy complex drove the move, with forecasts for slightly milder temperatures also cited.",
+   "doc_type": "data",
+   "interest": 5,
+   "interest_reason": "Core reader interest: daily and weekly EU ETS price moves.",
+   "tags": [
+    "ets",
+    "eua prices",
+    "markets"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578395/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "24420e1d0729"
+  },
+  {
+   "title": "Parliament's draft ETS deal would bring EU closer to 2040 target",
+   "headline": "Compromise amendments to the ETS revision would move the EU closer to its 2040 climate target.",
+   "summary": "Compromise amendments to the revised EU Emissions Trading System, presented on Wednesday by political groups in the European Parliament, would bring the EU closer to its 2040 climate target than the Commission's initial proposal. Analysts said so in comments reported by Carbon Pulse.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly on ETS1 revisions, a core reader topic.",
+   "tags": [
+    "ets reform",
+    "european parliament",
+    "2040 target"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578623/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "fd209f123f1f"
+  },
+  {
+   "title": "EU opens €5.2 billion ETS-funded calls for industrial decarbonisation",
+   "headline": "The Commission has opened five calls worth €5.2 billion for industrial decarbonisation funded by ETS revenues.",
+   "summary": "The European Commission opened five funding calls worth a combined €5.2 billion, financed through ETS revenues. The calls support clean technology manufacturing and decarbonisation across industry, including new schemes for small businesses and the maritime sector.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "ETS revenue use and industrial decarbonisation match reader interests.",
+   "tags": [
+    "ets revenues",
+    "industrial decarbonisation",
+    "funding"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578608/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a82842418a2b"
+  },
+  {
+   "title": "China's flip averts UN climate science shutdown",
+   "headline": "A reversal by China has averted a shutdown of UN climate science work, though IPCC timelines remain open.",
+   "summary": "A flip by China has averted a UN climate science shutdown. The timeline for publication of key IPCC reports remains undecided.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Climate science governance is broadly relevant but outside the reader's topics.",
+   "tags": [
+    "ipcc",
+    "climate science",
+    "un"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/flip-by-china-averts-un-climate-science-shutdown/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "4a4f6b6df380"
+  },
+  {
+   "title": "Fire at Russian nuclear centre caused by munitions blast",
+   "headline": "Authorities say a munitions blast caused the fire at a Russian nuclear centre that killed five people.",
+   "summary": "Emergency services said five people had been killed in a fire at a Russian nuclear centre. Authorities said the fire was caused by a munitions blast.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Nuclear safety is relevant, though this incident is not policy.",
+   "tags": [
+    "nuclear",
+    "russia",
+    "safety"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/fire-at-russian-nuclear-centre-caused-by-munitions-blast-authorities/"
+    },
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "c6ea3fd71f23"
+  },
+  {
+   "title": "US intervention sinks deal to cut global shipping emissions",
+   "headline": "US intervention has ended the provisional net-zero shipping deal reached last year.",
+   "summary": "Talks in London ended with last year's provisional net-zero deal for global shipping emissions effectively dead, after US intervention. The outcome sets back efforts to slash shipping emissions.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Global shipping climate policy is outside the reader's topics.",
+   "tags": [
+    "shipping",
+    "emissions",
+    "imo"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/us-intervention-sinks-deal-to-slash-global-shipping-emissions/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9940924c4d36"
+  },
+  {
+   "title": "Carbon pricing reform in chaos as conservatives squabble",
+   "headline": "Renew's negotiator departure adds uncertainty to EU emissions trading reform.",
+   "summary": "The departure of the liberal Renew group's negotiator adds to uncertainty over the EU emissions trading system reform. Conservatives are squabbling over the file.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Direct news on ETS1 revision negotiations, a core reader topic.",
+   "tags": [
+    "ets reform",
+    "european parliament",
+    "negotiations"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/carbon-pricing-reform-in-chaos-as-conservatives-squabble/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cd212cd6bb24"
+  },
+  {
+   "title": "Sponsored piece warns ETS reforms could undermine investment",
+   "headline": "A promoted article argues proposed ETS reforms could discourage the investment Europe needs.",
+   "summary": "A sponsored article argues that conditioning carbon-leakage protection on investment could weaken competitiveness and increase uncertainty. It warns the proposed ETS reforms risk undermining industrial decarbonisation.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Sponsored content; the ETS topic is relevant but the source is promotional.",
+   "tags": [
+    "ets reform",
+    "carbon leakage",
+    "investment"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/opinion/the-ets-paradox-how-europes-push-for-investment-risks-undermining-it/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e95aacc4c695"
+  },
+  {
+   "title": "EIB and partners to unveil two new defence funds",
+   "headline": "The EIB and partners will unveil two new defence funds, according to a newsletter.",
+   "summary": "A newsletter reports that the European Investment Bank and partners will unveil two new defence funds. Topics in the same edition include cyber defence, the MFF and energy infrastructure.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Defence funding is off-topic for the reader's energy profile.",
+   "tags": [
+    "eib",
+    "defence",
+    "funding"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/firepower-eib-partners-to-unveil-two-new-defence-funds/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "c3c7ecb4cdd9"
+  },
+  {
+   "title": "EU considers Russian oil ban and Made in Europe rules",
+   "headline": "A newsletter covers the Russian oil ban, energy security and the Made in Europe debate.",
+   "summary": "A newsletter edition covers a Russian oil ban, energy security and the Made in Europe debate, under the heading of a ketchup trade dispute. Few details are given in the source.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Brief newsletter mention; limited substance on energy topics.",
+   "tags": [
+    "russian oil",
+    "energy security",
+    "trade"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/voltage-the-ketchup-war-is-back-on/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "49e61ac44e68"
+  },
+  {
+   "title": "Kremlin says situation under control after five deaths at nuclear site",
+   "headline": "The Kremlin says everything is under control after five died at a Russian nuclear research site.",
+   "summary": "The Kremlin said everything is under control after five people died at a major Russian nuclear facility. Authorities said the incident took place at a non-nuclear production site within the atomic research centre.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Nuclear incident relevant to nuclear interests, though not policy.",
+   "tags": [
+    "nuclear",
+    "russia",
+    "safety"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a19ea7e18c04"
+  },
+  {
+   "title": "EU to restrict exports of critical minerals and scrap metal",
+   "headline": "The EU plans to restrict exports of valuable waste and scrap under its Circular Economy Act.",
+   "summary": "The EU wants to restrict exports of valuable waste materials, including critical minerals and scrap metal, under its Circular Economy Act. The aim is to secure supplies for European industry and reduce dependence on China.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Circular economy trade policy, somewhat neutral to the reader's topics.",
+   "tags": [
+    "critical minerals",
+    "circular economy",
+    "export controls"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ee9c44245535"
+  },
+  {
+   "title": "COP31 shows transition planning agenda is maturing",
+   "headline": "E3G says COP31 highlighted growing links between finance and private sector transition planning.",
+   "summary": "E3G says COP31 highlighted three areas connecting finance mobilisation to private sector transition planning. These are roadmaps to move away from fossil fuels, the role of central banks and supervisors, and links between national policy and sector plans.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Fossil fuel phase-out roadmaps are relevant, but the piece is general.",
+   "tags": [
+    "cop31",
+    "transition planning",
+    "fossil fuel phase out"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "E3G",
+     "url": "https://www.e3g.org/news/how-cop31-showed-the-transition-planning-agenda-is-maturing/?utm_source=rss&utm_medium=rss&utm_campaign=how-cop31-showed-the-transition-planning-agenda-is-maturing"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a44ebcb5e362"
+  },
+  {
+   "title": "UK energy prices to surge in January 2027",
+   "headline": "E3G says UK energy prices will be over a quarter higher in January 2027 than a year earlier.",
+   "summary": "E3G says UK energy prices in the first quarter of January 2027 will be over a quarter higher than in January 2026. The analysis ranks English constituencies by their exposure to the price shock.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "UK energy costs fall outside the EU focus of the reader.",
+   "tags": [
+    "uk",
+    "energy prices",
+    "households"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "E3G",
+     "url": "https://www.e3g.org/news/english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit/?utm_source=rss&utm_medium=rss&utm_campaign=english-constituencies-will-suffer-britain-s-surging-energy-costs-in-january-2027-with-labour-mps-hardest-hit"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cda665947dc0"
+  },
+  {
+   "title": "Ultranet north-south power line enters operation",
+   "headline": "Germany's first north-south power highway, Ultranet, has been symbolically put into operation.",
+   "summary": "Grid operator Amprion has symbolically commissioned the 340-kilometre Ultranet line, which will carry power from North Rhine-Westphalia to Baden-Württemberg and later wind power from the coast. Handelsblatt reports the project costs 2.4 billion euros and is expected to lower the costs of grid intervention measures. Amprion's chief executive Christoph Müller is quoted on the project and energy policy.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Grid expansion is a core followed topic in the profile",
+   "tags": [
+    "grid expansion",
+    "transmission",
+    "amprion"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html"
+    },
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/background-energie-und-klima/amprion-christoph-mueller-ich-war-immer-fan-des-baukostenzuschusses/100275095.html"
+    },
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energiewende-windstrom-fuer-den-sueden-ultranet-in-betrieb-genommen/100275109.html"
+    },
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "38cd3ff06a76"
+  },
+  {
+   "title": "RWE starts building Weisweiler gas power plant",
+   "headline": "RWE has broken ground on an 800-megawatt gas plant at the Weisweiler site four weeks after winning a tender.",
+   "summary": "RWE held a groundbreaking ceremony for a gas power plant at Weisweiler, a former coal site that was among the winners of the first tender for long-term capacity. The 800-megawatt plant is being built quickly because extensive preparatory work had already been carried out. FAZ reports the plant is meant to protect supply during periods of low wind and solar output, while the energy sector criticises a coal-related arrangement.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Capacity markets and gas infrastructure are followed topics",
+   "tags": [
+    "capacity market",
+    "gas power plant",
+    "rwe"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/04/vier-wochen-nach-ausschreibungszuschlag-rwe-feiert-spatenstich-fuer-gaskraftwerk-weisweiler/"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rwe-baut-ein-kraftwerk-das-uns-vor-dunkelflauten-schuetzen-soll-accg-201739078.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "e426fc4a29da"
+  },
+  {
+   "title": "Germany's gas storage at record low ahead of winter",
+   "headline": "German gas storage is at its emptiest ever, raising questions about supply and prices this winter.",
+   "summary": "Tagesspiegel reports that Germany's gas storage facilities are as empty as they have ever been as the country faces a difficult winter. Experts see risks while authorities remain relaxed about the situation. The article examines what the situation could mean for consumers.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Gas storage is a directly followed topic in the profile",
+   "tags": [
+    "gas storage",
+    "gas supply",
+    "winter"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/wissen/deutschlands-gasspeicher-so-leer-wie-nie-wird-gas-fur-uns-im-winter-knapp-und-teuer-16362088.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6bc0ccac944b"
+  },
+  {
+   "title": "Renewables reach record share of electricity in third quarter",
+   "headline": "Renewables supplied a record share of German electricity in the third quarter of 2026, while coal also gained.",
+   "summary": "Wind and solar plants fed more electricity into the grid in the summer quarter of 2026 than ever before, reaching 65.4 percent of fed-in power according to heise. Coal-fired plants also delivered more power in the same period. Tagesspiegel reports that almost two thirds of electricity came from renewables.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Relevant energy market data, though not a core followed topic",
+   "tags": [
+    "renewables",
+    "electricity mix",
+    "coal"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-drittes-quartal-fast-zwei-drittel-des-stroms-aus-erneuerbarer-energie-16368065.html"
+    },
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c95e85d94300"
+  },
+  {
+   "title": "Renewable share of power set to reach 59 percent in 2026",
+   "headline": "The Federal Environment Agency expects renewables to supply 59 percent of gross electricity in 2026.",
+   "summary": "The Umweltbundesamt, based on preliminary AGEE-Stat calculations, expects 314.5 terawatt-hours of renewable electricity in 2026, up from about 55 percent in 2025. Photovoltaic additions for the full year are estimated at 18.5 gigawatts. The agency says more green power is essential for electrifying heat and transport.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Renewable power data is relevant to energy policy coverage",
+   "tags": [
+    "renewables",
+    "photovoltaics",
+    "statistics"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/04/umweltbundesamt-erwartet-fuer-2026-erneuerbaren-anteil-von-59-prozent-an-der-bruttostromerzeugung/"
+    },
+    {
+     "name": "Umweltbundesamt",
+     "url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/mehr-gruener-strom-fuer-die-elektrifizierung"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7d6300bd6e1f"
+  },
+  {
+   "title": "Energy reform bills delayed in Bundestag",
+   "headline": "The coalition's energy reform timetable is wobbling, and the SPD is criticising minister Reiche.",
+   "summary": "Energy reforms that were due to be debated in the Bundestag next week now face delay, according to Tagesspiegel. The SPD has attacked Economy Minister Katherina Reiche over the schedule. The EEG amendment and grid connection package are still in parliamentary procedure.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid connection and renewable law changes are followed policy issues",
+   "tags": [
+    "energy policy",
+    "eeg",
+    "grid connection"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-koalition-verzogerung-bei-energiereformen-spd-greift-reiche-an-16372210.html"
+    },
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/04/nina-scheer-gewaltenteilung-muss-im-einigungsprozess-der-energiegesetze-gewahrt-bleiben/"
+    },
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/carsten-schneider-zum-energiepaket-im-bundestag-und-zur-aktuellen-jahresbilanz-des-umweltbundeamtes-zur-erneuerbaren-energieerzeugung-2026"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0b800f74d2e5"
+  },
+  {
+   "title": "Grid connection package draws Aurora analysis",
+   "headline": "Aurora Energy Research expects about a third fewer capacity-constrained grid areas under the new rules.",
+   "summary": "Aurora Energy Research says the revised grid connection rules would reduce capacity-constrained grid areas by almost a third compared with the draft. Grid operators would be able to designate such areas but face stricter rules and new transparency duties. The changes make the rules tougher for network operators than the draft envisaged.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Grid connection rules and grid congestion are followed topics",
+   "tags": [
+    "grid connection",
+    "grid congestion",
+    "regulation"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/04/aurora-energy-research-fast-ein-drittel-weniger-kapazitaetslimitierte-netzgebiete-nach-der-neuen-regelung/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "05ca9a606ccc"
+  },
+  {
+   "title": "BP refuses to return offshore wind licences",
+   "headline": "BP says the federal government's offer to return unused offshore wind licences is too unattractive.",
+   "summary": "The German government has offered energy companies the option to return offshore wind licences that have not been used. BP considers the conditions too poor and does not intend to hand back its licences. Handelsblatt reports the dispute over the terms continues.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Offshore wind licensing is adjacent to followed energy topics",
+   "tags": [
+    "offshore wind",
+    "licences",
+    "bp"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/windenergie-bp-will-teure-offshore-lizenzen-nicht-zurueckgeben/100275065.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "06195215fbc7"
+  },
+  {
+   "title": "Feed-in tariff for small solar stays for now",
+   "headline": "The feed-in tariff for private solar systems will remain for the time being after an earlier plan to scrap it.",
+   "summary": "Spiegel reports that the feed-in tariff for private photovoltaic systems, first set to be abolished, will now stay in place for the time being. A solar retailer explains how consumers can cope with such reversals. The article focuses on what the decision means for household solar owners.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Solar support is peripheral to the followed profile topics",
+   "tags": [
+    "feed-in tariff",
+    "photovoltaics",
+    "subsidies"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "087d9b7342b2"
+  },
+  {
+   "title": "Russian nuclear research centre accident kills five",
+   "headline": "An incident at Russia's Sarov nuclear research centre has killed five staff, with Germany not at risk.",
+   "summary": "A serious incident occurred on 3 December 2026 at the non-nuclear area of the Sarov nuclear research centre in the Nizhny Novgorod region, according to the German environment ministry. Civil protection reports five employees died in a fire that broke out in an area without nuclear material. The German government says there is currently no danger to Germany.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Nuclear safety is related to followed nuclear topics but abroad",
+   "tags": [
+    "nuclear safety",
+    "russia",
+    "accident"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/nukleare-sicherheit-in-russland-zwischenfall-in-russischem-atomforschungszentrum"
+    },
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Fuenf-Tote-bei-Zwischenfall-in-russischem-Atomforschungszentrum-Sarow-11549373.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b2a070d8f349"
+  },
+  {
+   "title": "Pay-as-injected hybrid PPA for solar and storage",
+   "headline": "Maxsolar and Incommodities have signed a seven-year hybrid power purchase agreement starting in early 2028.",
+   "summary": "Maxsolar and Incommodities have agreed a seven-year pay-as-injected hybrid PPA starting in early 2028. It covers a 69-megawatt solar plant and a 30-megawatt, 60-megawatt-hour battery storage system at the same site. The deal combines generation and storage in one contract.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Battery storage markets are loosely related to followed topics",
+   "tags": [
+    "ppa",
+    "battery storage",
+    "solar"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/04/maxsolar-und-incommodities-schliessen-7-jahres-hybrid-ppa-ab/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9998f9e572d0"
+  },
+  {
+   "title": "Energiebauern commissions 80.5 MWh grey-power storage",
+   "headline": "Energiebauern has connected an 80.5-megawatt-hour battery storage system and plans further investment.",
+   "summary": "The medium-sized group Energiebauern has connected an 80.5-megawatt-hour battery storage system, bringing its large battery storage portfolio above 640 megawatt-hours. The company plans further investments over the next two years.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Battery storage is only loosely connected to followed topics",
+   "tags": [
+    "battery storage",
+    "energy storage"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/04/familienunternehmen-bringt-805-megawattstunden-graustromspeicher-ans-netz/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "79ed124f19e8"
+  },
+  {
+   "title": "Nationalising Belgium's nuclear fleet: UGent professor prefers extending Doel 4 and Tihange 3",
+   "headline": "UGent professor Johan Albrecht says extending Doel 4 and Tihange 3 beats buying the whole nuclear fleet.",
+   "summary": "In an interview with L'Echo, UGent professor Johan Albrecht argues that the state would do better to negotiate a new extension of reactors Doel 4 and Tihange 3 than to buy back the entire nuclear fleet. He presents this as a better option than nationalisation.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the nuclear expansion and phase-out interest in the profile.",
+   "tags": [
+    "nuclear",
+    "belgium policy",
+    "nationalisation"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10708121"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "e6d1fb93090a"
+  },
+  {
+   "title": "Will the boom in electric cars overwhelm charging infrastructure?",
+   "headline": "Rapid growth in electric car sales raises questions about the future of charging networks in Belgium.",
+   "summary": "L'Echo examines whether the surge in electric car sales threatens the charging sector, which faces challenges around access to power capacity, predictability, sales and legislation. The sector nonetheless looks ten years ahead and expects to keep expanding its network of charging points.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Grid capacity and infrastructure are relevant, but EV charging is not a core profile topic.",
+   "tags": [
+    "electric vehicles",
+    "charging infrastructure",
+    "grid"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10708250"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "4c7dcc2479a6"
+  },
+  {
+   "title": "European data centres could add 120 million tonnes of emissions",
+   "headline": "Planned European data centres could add 120 million tonnes of greenhouse gases, more than all of Belgium emits.",
+   "summary": "Research by Investigate Europe and its media partners finds that the data centres Europe plans to build in the coming years could lead to an additional 120 million tonnes of greenhouse gas emissions. Knack reports that this would be more than the total emissions of Belgium.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Climate and energy-demand impact is relevant, though it is an EU-wide study rather than Belgian policy.",
+   "tags": [
+    "data centres",
+    "emissions",
+    "climate"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Knack",
+     "url": "https://www.knack.be/nieuws/milieu/meer-uitstoot-dan-heel-belgie-nieuwe-europese-datacenters-zullen-leiden-tot-een-enorme-toename-van-de-uitstoot-van-broeikasgassen/"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "198c6c108348"
+  }
+ ],
+ "generated_at": "2026-12-05T05:06:40+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 14991,
+  "output_tokens": 9271,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.006135
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
