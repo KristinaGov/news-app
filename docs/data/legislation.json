@@ -1,6 +1,6 @@
 {
  "category": "eu",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "source": "European Parliament Legislative Observatory",
  "train_url": "https://www.europarl.europa.eu/legislative-train/",
  "files": [
@@ -15,21 +15,21 @@
    "rapporteurs": [
     "SOLÍS PÉREZ Susana (EPP)"
    ],
-   "stage": "Awaiting committee decision",
+   "stage": "Awaiting Parliament's position in 1st reading",
    "first_event": {
     "date": "2025-12-10",
     "text": "Legislative proposal published"
    },
    "last_event": {
-    "date": "2026-12-01",
-    "text": "Vote in committee, 1st reading"
+    "date": "2026-12-04",
+    "text": "Committee report tabled for plenary, 1st reading"
    },
    "next": {
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-12-03",
-   "changed": "2026-12-03"
+   "checked": "2026-12-06",
+   "changed": "2026-12-06"
   },
   {
    "ref": "2025/0394(COD)",
@@ -55,7 +55,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-12-03",
+   "checked": "2026-12-06",
    "changed": "2026-12-03"
   },
   {
@@ -81,7 +81,7 @@
     "text": "Decision by Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-12-03",
+   "checked": "2026-12-06",
    "changed": "2026-12-03"
   },
   {
@@ -105,7 +105,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-12-03",
+   "checked": "2026-12-06",
    "changed": "2026-11-30"
   },
   {
@@ -155,7 +155,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-12-03",
+   "checked": "2026-12-06",
    "changed": "2026-11-27"
   },
   {
@@ -182,7 +182,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-12-03",
+   "checked": "2026-12-06",
    "changed": "2026-12-03"
   },
   {
@@ -206,7 +206,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0336(COD)",
@@ -225,7 +225,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0211(COD)",
@@ -251,7 +251,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2025/0396(COD)",
@@ -274,7 +274,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2025/0395(COD)",
@@ -297,7 +297,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0294(COD)",
@@ -320,7 +320,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2025/0393(COD)",
@@ -343,7 +343,7 @@
     "text": "Results of vote in Parliament"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0212(COD)",
@@ -369,7 +369,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0210(COD)",
@@ -395,7 +395,7 @@
     "date": "2026-12-14",
     "text": "Indicative plenary sitting date, 1st reading"
    },
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0203(COD)",
@@ -418,7 +418,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2025/0399(COD)",
@@ -441,7 +441,7 @@
     "text": "Committee decision to enter into interinstitutional negotiations confirmed by plenary (Rule 72)"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2025/0419(COD)",
@@ -464,7 +464,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2025/0418(COD)",
@@ -487,7 +487,7 @@
     "text": "Matter referred back to the committee responsible for interinstitutional negotiations"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0169(COD)",
@@ -510,7 +510,7 @@
     "text": "Committee referral announced in Parliament, 1st reading"
    },
    "next": null,
-   "checked": "2026-12-03"
+   "checked": "2026-12-06"
   },
   {
    "ref": "2026/0099(COD)",
@@ -578,11 +578,8 @@
     "date": "2026-04-30",
     "text": "Committee referral announced in Parliament, 1st reading"
    },
-   "next": {
-    "date": "2026-12-14",
-    "text": "Indicative plenary sitting date, 1st reading"
-   },
-   "checked": "2026-12-03"
+   "next": null,
+   "checked": "2026-12-06"
   },
   {
    "ref": "2025/0524(COD)",

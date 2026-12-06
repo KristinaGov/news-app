@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "title": "EU Proposes Regulation on Security of Supply of Liquid Fuels",
+   "headline": "The Commission has proposed a new regulation on securing supplies of liquid fuels across the EU.",
+   "summary": "The European Commission published a proposal for a regulation of the European Parliament and Council on the security of supply of liquid fuels, which would repeal Council Directive 2009/119/EC. The candidate contains only the title and reference, so little more is known about its contents.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Relevant to energy security but only the title is available.",
+   "tags": [
+    "liquid fuels",
+    "energy security",
+    "eu regulation"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "EUR-Lex Commission proposals",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026PC1160"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "60ecb6befcca"
+  },
+  {
+   "title": "EU Draft Widens Low-Carbon Steel and Cement Rules to Partner Countries",
+   "headline": "The Irish Presidency proposes counting non-EU partner-origin steel and cement toward low-carbon rules.",
+   "summary": "The Irish EU Presidency proposed letting steel and cement from non-EU partner origin countries count towards the low-carbon and EU-origin requirements of the Industrial Accelerator Act. The draft also extends car CO2 super credits to all EU-made electric vehicles, with both files due for approval on Wednesday.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Industrial decarbonisation matters, but the profile does not cover steel or cars.",
+   "tags": [
+    "industrial accelerator act",
+    "low-carbon steel",
+    "cement"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578760/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "98dd10504716"
+  },
+  {
+   "title": "Greece Starts Seismic Surveys for Landmark Gas Project",
+   "headline": "Greece has begun seismic surveys for a major gas project as it seeks to become a regional hub.",
+   "summary": "Athens has started seismic surveys for a landmark gas project, aiming to position Greece as a regional gas hub. The move comes as wars in Iran and Ukraine disrupt global energy supplies.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the gas infrastructure interest in the profile.",
+   "tags": [
+    "gas infrastructure",
+    "greece",
+    "energy supply"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/greece-starts-seismic-surveys-into-landmark-gas-project/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "77d4693febfa"
+  },
+  {
+   "title": "EU Considers Requiring Oil Majors to Store Carbon",
+   "headline": "The EU is weighing a rule that would make storing carbon a condition for oil companies to keep selling fossil fuels.",
+   "summary": "The EU is considering forcing Big Oil to store carbon as a condition for continuing to sell fossil fuels. Politico reports that such rules could channel money towards carbon capture technology, which is seen as vital for tackling climate change.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Links fossil fuel phase-out and carbon storage, both in the profile.",
+   "tags": [
+    "carbon storage",
+    "fossil fuels",
+    "oil industry"
+   ],
+   "published": "2026-12-04",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "113274a0d1b8"
+  },
+  {
+   "title": "Webinar Introduces Heat Pump Basics for Homeowners",
+   "headline": "A c't webinar offers independent basics on whether a heat pump suits a building.",
+   "summary": "Heise's c't magazine is offering a webinar on heat pump fundamentals, aimed at people unsure whether a heat pump fits their property. The session is described as vendor-independent and is meant to convey the core knowledge needed to judge suitability.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Heat pumps in residential sector is followed, but this is a promotional event.",
+   "tags": [
+    "heat pumps",
+    "residential heating",
+    "training"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/c-t-Webinar-Waermepumpen-Grundlagen-11547772.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "381834800cfa"
+  },
+  {
+   "title": "Warmest November on record pushes world past 2-degree threshold",
+   "headline": "November was the first full month to exceed the Paris Agreement's 2-degree warming limit.",
+   "summary": "Last month the world averaged 2.05 degrees Celsius above pre-industrial levels, according to the report. It is the first full month above the 2-degree limit set by the Paris climate agreement. The source attributes this to climate change combined with the El Niño weather phenomenon.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Global climate news rather than Belgian energy or environment policy.",
+   "tags": [
+    "climate",
+    "el nino",
+    "global temperature"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.aDe1WvERl"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "554c1afdb7dc"
+  },
+  {
+   "title": "Doel 4 and Tihange 3 may bring 850 million euros to the Belgian state",
+   "headline": "Nuclear reactors Doel 4 and Tihange 3 could earn the Belgian state 850 million euros this winter.",
+   "summary": "The two reactors, back in service since November, are expected to generate about 850 million euros for the Belgian government this winter, according to calculations by VRT. About 200 million euros came in during November alone, and a further 650 million euros is expected by the end of March. The windfall stems from very high electricity prices, which make the reactors far more profitable.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's interest in nuclear expansion and phase-out.",
+   "tags": [
+    "nuclear",
+    "electricity prices",
+    "state revenue",
+    "belgium"
+   ],
+   "published": "2026-12-05",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.BlYPjpWy9"
+    },
+    {
+     "name": "RTBF Info",
+     "url": "https://www.rtbf.be/article/de-nouveau-en-service-depuis-novembre-doel-4-et-tihange-3-pourraient-avoir-rapporte-850-millions-d-euros-a-l-etat-belge-11825803"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "751b4f406bba"
+  }
+ ],
+ "generated_at": "2026-12-06T05:06:27+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 7994,
+  "output_tokens": 2274,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.001936
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
