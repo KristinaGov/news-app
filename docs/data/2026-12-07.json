@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "title": "Major European Airline Group Seeks CORSIA Units for All Carriers",
+   "headline": "A major European airline group is seeking CORSIA eligible units for all its carriers.",
+   "summary": "A major European airline group is looking for CORSIA Eligible Emissions Units to help all of its carriers meet Phase 1 obligations. Carbon Pulse reports that the group has closed a tender for 500,000 units.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Aviation offsetting is peripheral to the profile's ETS and energy focus.",
+   "tags": [
+    "aviation",
+    "corsia",
+    "carbon offsets"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578783/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "33ee24d110c4"
+  },
+  {
+   "title": "Australia's Fossil Fuel Export Demand Could Fall Before 2040",
+   "headline": "A report warns Australia's coal and gas export demand could dry up before 2040 as Asian partners electrify.",
+   "summary": "Australia's major trading partners are cutting their exposure to fossil fuels through electrification, according to a report published on Monday. The report warns that demand for the country's coal and gas exports could dry up before 2040.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Fossil fuel phase-out and gas demand are relevant, though it is not EU-focused.",
+   "tags": [
+    "fossil fuels",
+    "gas",
+    "asia",
+    "electrification"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/578770/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "b08e2b96845e"
+  },
+  {
+   "title": "Spanish Election Signals Possible Nuclear Revival",
+   "headline": "A shift to the right in Spain could slow renewable development and open the door to nuclear power.",
+   "summary": "Spain's swing to the right could put a brake on renewable energy development, Euractiv reports. The article links the election result to a possible revival of nuclear power in the country.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the reader's interest in nuclear expansion and phase-out debates.",
+   "tags": [
+    "spain",
+    "nuclear",
+    "renewables",
+    "elections"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/spanish-election-signals-possible-nuclear-revival/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "d48664d9adde"
+  },
+  {
+   "title": "Interview: Europe's Power Grid Spending Called Vastly Unnecessary",
+   "headline": "Greg Jackson argues Europe's planned €1.4 trillion grid investment is vastly unnecessary.",
+   "summary": "In an Euractiv interview, Greg Jackson, who has been likened to a British Elon Musk, says there is something structurally wrong with Europe's electricity system. He argues that the planned €1.4 trillion spending on the power grid is vastly unnecessary.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly covers grid expansion and grid tariffs, both core profile topics.",
+   "tags": [
+    "grid expansion",
+    "grid investment",
+    "electricity system"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/interview-europes-e1-4-trillion-power-grid-splurge-vastly-unnecessary/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e8cdb1262dd6"
+  },
+  {
+   "title": "Companies Urge Caution on EU's Anti-China Diversification Push",
+   "headline": "Industry groups warn against the EU's push to diversify away from China amid high energy prices.",
+   "summary": "Companies have urged caution on the EU's drive to diversify supply chains away from China. The warnings come as European industries grapple with high energy prices and US tariffs.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Trade and supply chain policy is only loosely connected to the profile.",
+   "tags": [
+    "trade",
+    "china",
+    "industry",
+    "supply chains"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/companies-urge-caution-on-eus-anti-china-diversification-push/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "29abeeb93ce9"
+  },
+  {
+   "title": "EU Launches €1 Billion Auction to Electrify Industrial Heat",
+   "headline": "Europe opens a new €1 billion auction to electrify industrial heat, with €100 million for heat specifically.",
+   "summary": "Europa Press reports that the EU has launched a new €1 billion auction to support the electrification of industrial heat. The call is divided into three funding lines, including €100 million for heat.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the profile's interest in high temperature industrial heat and electrification.",
+   "tags": [
+    "industrial heat",
+    "electrification",
+    "funding"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "Europa Press",
+     "url": "https://www.europapress.es/economia/energia-00341/noticia-europa-lanza-nueva-subasta-1000-millones-electrificar-calor-industrial-20261203091450.html"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "f0384114f73a"
+  },
+  {
+   "title": "Germany's hydrogen and storage push: a new energy era?",
+   "headline": "Germany is turning wind-powered hydrogen, former gas caverns and old nuclear sites into new storage.",
+   "summary": "A tagesschau feature describes hydrogen produced from wind power in northern Germany and stored in former gas caverns. It also reports that new power storage is being built on the grounds of former nuclear power plants, and asks whether Germany is entering a new energy era.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches hydrogen storage and nuclear phase-out interests in the profile.",
+   "tags": [
+    "hydrogen storage",
+    "energy transition",
+    "battery storage"
+   ],
+   "published": "2026-12-06",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "77da31bf48b3"
+  },
+  {
+   "title": "Old batteries are going missing from German recycling",
+   "headline": "Used batteries often end up in household waste or the countryside, and the scale of the problem is becoming clear.",
+   "summary": "A FAZ article reports that used batteries frequently land in household rubbish or in the landscape. This harms the environment and causes raw materials to be lost. The article says the extent of the problem is now becoming clear.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Battery waste is peripheral to the profile's energy market and grid topics.",
+   "tags": [
+    "batteries",
+    "recycling",
+    "waste"
+   ],
+   "published": "2026-12-06",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wissen/erde-klima/altbatterien-sondermuell-und-rohstoffe-accg-201736837.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "3c8f2af274c7"
+  },
+  {
+   "title": "Draft amendment to the Combined Heat and Power Act",
+   "headline": "The economy ministry has published a draft bill amending the Combined Heat and Power Act and other energy laws.",
+   "summary": "The Federal Ministry for Economic Affairs and Energy published a draft bill to amend the Combined Heat and Power Act (KWKG) and other energy-law provisions. The draft has not yet been finally coordinated within the federal government.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "New German energy legislation falls squarely within the reader's energy policy interests.",
+   "tags": [
+    "chp",
+    "energy law",
+    "germany"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "BMWE",
+     "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261203-kwkg.html"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "26646aa64f98"
+  },
+  {
+   "title": "Court rejects environmental groups' second appeal against Tenneco permit in Sint-Truiden",
+   "headline": "Belgian permit court rejects environmental groups' appeal against Tenneco's new environmental permit in Sint-Truiden.",
+   "summary": "The Council for Permit Disputes (Raad voor Vergunningsbetwistingen) has rejected an appeal by three environmental associations against the new environmental permit for Tenneco's shock absorber plant in Sint-Truiden, Limburg. The groups had already lost an earlier appeal and are now considering a final cassation appeal before the Council of State. The report was based on coverage by Het Belang van Limburg.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Permit regulation for industrial sites is relevant, but a local Flemish case.",
+   "tags": [
+    "permits",
+    "industry",
+    "environment",
+    "flanders"
+   ],
+   "published": "2026-12-06",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.Yb56vVj4X"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "5f79451096f4"
+  }
+ ],
+ "generated_at": "2026-12-07T05:07:58+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 21875,
+  "output_tokens": 3700,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.067138
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 11
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
