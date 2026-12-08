@@ -1,6 +1,6 @@
 {
  "category": "eu",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "European Parliament Legislative Observatory",
  "train_url": "https://www.europarl.europa.eu/legislative-train/",
  "files": [
@@ -30,6 +30,44 @@
    },
    "checked": "2026-12-06",
    "changed": "2026-12-06"
+  },
+  {
+   "ref": "2026/0374(COD)",
+   "added": "2026-12-08",
+   "title": "Strengthening energy security in the electricity and gas sectors",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0374(COD)",
+   "committees": [],
+   "rapporteurs": [],
+   "stage": "Preparatory phase in Parliament",
+   "first_event": {
+    "date": "2026-12-02",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-02",
+    "text": "Legislative proposal published"
+   },
+   "next": null,
+   "checked": "2026-12-08"
+  },
+  {
+   "ref": "2026/0373(COD)",
+   "added": "2026-12-08",
+   "title": "Security of supply of liquid fuels",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0373(COD)",
+   "committees": [],
+   "rapporteurs": [],
+   "stage": "Preparatory phase in Parliament",
+   "first_event": {
+    "date": "2026-12-02",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-02",
+    "text": "Legislative proposal published"
+   },
+   "next": null,
+   "checked": "2026-12-08"
   },
   {
    "ref": "2025/0394(COD)",

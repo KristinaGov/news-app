@@ -1,0 +1,569 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "title": "Hydrogen pipeline fire shuts down Rotterdam",
+   "headline": "A hydrogen pipeline leak and fire has shut down Europe's busiest port, ahead of the EU hydrogen strategy overhaul.",
+   "summary": "A leak in a hydrogen pipeline in Rotterdam caused a fire that shut down Europe's busiest port. The incident comes ahead of the planned overhaul of the EU hydrogen strategy.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Hydrogen infrastructure is a core followed topic.",
+   "tags": [
+    "hydrogen",
+    "infrastructure",
+    "safety"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/hydrogen-pipeline-fire-shuts-down-europes-busiest-port/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f8b51e3168b6"
+  },
+  {
+   "title": "Costa floats dropping ETS tax from new EU budget",
+   "headline": "Costa floats dropping the ETS levy from the new EU budget, a move Poland and Italy oppose.",
+   "summary": "Costa is considering removing the controversial carbon emissions tax from the new EU budget, according to an exclusive report. The proposal is opposed by countries including Poland and Italy.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "ETS prices and reform are top-priority followed topics.",
+   "tags": [
+    "ets",
+    "eu budget",
+    "carbon pricing"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/exclusive-costa-floats-dropping-ets-tax-from-new-eu-budget/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "85c98c0810e2"
+  },
+  {
+   "title": "Greece wants EU regional funds to subsidise energy bills",
+   "headline": "Athens plans to propose redirecting unclaimed cohesion funds to subsidise household energy bills.",
+   "summary": "Athens will propose that unclaimed cohesion funding be redirected to subsidise energy bills. The move would tap EU regional funds to cover energy costs.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Energy affordability is adjacent to followed gas and grid topics.",
+   "tags": [
+    "energy bills",
+    "cohesion funds",
+    "greece"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/greece-wants-to-tap-eu-regional-funds-to-subsidise-energy-bills/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ea5d803de389"
+  },
+  {
+   "title": "Norway expands Arctic drilling ban zone",
+   "headline": "Norway moves the boundary of its Barents Sea oil and gas drilling ban further south.",
+   "summary": "The ban on oil and gas activities in the Barents Sea will be extended, with its boundary moved further south. The change widens the protected zone in Arctic waters.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Fossil fuel phase-out relevance, but Arctic drilling is peripheral.",
+   "tags": [
+    "norway",
+    "arctic",
+    "oil and gas"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/norway-expands-zone-of-arctic-drilling-ban/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ed7c5f400d0b"
+  },
+  {
+   "title": "EU progress on 2030 zero-pollution targets and falling air pollution",
+   "headline": "Commission and EEA say EU is on track for 2030 air pollution health targets but need more action.",
+   "summary": "The European Commission and the European Environment Agency published the third Zero Pollution Monitoring and Outlook report, plus the fifth Clean Air Outlook. Both show coordinated EU policies have cut air pollution, though more action is needed for cleaner air for all Europeans.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Environment monitoring, outside the energy and ETS focus.",
+   "tags": [
+    "air pollution",
+    "zero pollution",
+    "eu environment"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/eu-air-pollution-continues-fall-further-action-needed-2026-12-07_en"
+    },
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688"
+    },
+    {
+     "name": "European Environment Agency",
+     "url": "https://www.eea.europa.eu/en/newsroom/news/progressing-towards-2030-zero-pollution-targets"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9a29cfa7adc6"
+  },
+  {
+   "title": "Europe set to miss 2030 microplastics pollution target",
+   "headline": "The EEA warns Europe is likely to miss its 2030 microplastics pollution target.",
+   "summary": "The European Environment Agency warns that the gradual onset of restrictions may come too late for the 2030 microplastics pollution target.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Environment policy, but not an energy or ETS topic.",
+   "tags": [
+    "microplastics",
+    "eea",
+    "pollution"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/europe-set-to-miss-2030-microplastics-pollution-target/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "074219355d56"
+  },
+  {
+   "title": "Commission publishes updated drought management guidance",
+   "headline": "Updated Commission guidance shifts drought response from emergency action to long-term preparedness.",
+   "summary": "The revised guidance helps authorities move from reactive emergency response to long-term drought preparedness. It sets out clearer planning for managing drought.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Environmental guidance, peripheral to followed energy topics.",
+   "tags": [
+    "drought",
+    "water",
+    "climate adaptation"
+   ],
+   "published": "2026-12-06",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-publishes-updated-guidance-drought-management-2026-12-07_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "78c236a6cced"
+  },
+  {
+   "title": "EU steps up global water action ahead of UN conference",
+   "headline": "The EU pushes global water action as 2.1 billion people still lack safe drinking water.",
+   "summary": "Worldwide, 2.1 billion people still lack access to safe drinking water, and the EU says progress must accelerate. The Commission sets out its steps ahead of a UN water conference.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Global water policy, peripheral to followed topics.",
+   "tags": [
+    "water",
+    "global",
+    "un"
+   ],
+   "published": "2026-12-06",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/eu-steps-global-action-water-ahead-un-conference-2026-12-07_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2cd5dd5d11a3"
+  },
+  {
+   "title": "Singapore and Norwegian firms explore industrial carbon capture in Europe",
+   "headline": "A Singapore offshore infrastructure provider and a Norwegian carbon capture developer sign an MoU for Europe.",
+   "summary": "The two companies will explore industrial carbon capture services in Europe under the agreement. The Singapore-based partner is an offshore energy infrastructure provider, and the Norway-based partner is a carbon capture company.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Industrial carbon capture relates to followed ETS and industry topics.",
+   "tags": [
+    "carbon capture",
+    "industry decarbonisation",
+    "norway"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/579248/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "06a96cd202fb"
+  },
+  {
+   "title": "Council previews December energy and environment ministerial meetings",
+   "headline": "Press briefing previews the Energy Council on 10 December and Environment Council on 11 December.",
+   "summary": "The Council of the EU will hold its Energy Council on 10 December and its Environment Council on 11 December. A press briefing ahead of both takes place on 8 December.",
+   "doc_type": "other",
+   "interest": 3,
+   "interest_reason": "Upcoming energy ministers' meeting may bear on followed policies.",
+   "tags": [
+    "council of the eu",
+    "energy policy",
+    "environment policy"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/press-briefing-transport-telecommunications-and-energy-council-energy-of-10-december-and-environment-council-of-11-december-2026/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7cd27c13f340"
+  },
+  {
+   "title": "Council and Parliament agree to simplify spatial data environmental rules",
+   "headline": "Council and Parliament reach a deal to streamline the INSPIRE directive on spatial information.",
+   "summary": "The two institutions agreed to modernise the directive on infrastructure for spatial information as part of the simplification agenda. The deal covers environmental spatial data rules.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Environmental data rules, peripheral to followed topics.",
+   "tags": [
+    "simplification",
+    "spatial data",
+    "eu law"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "333813c09bb8"
+  },
+  {
+   "title": "China's coal fleet may face low utilisation as it backs up renewables",
+   "headline": "A new report says China's coal plants face low utilisation rates as they back up wind and solar.",
+   "summary": "Many coal plants are entering a period of low utilisation to back up wind and solar. The report also cites technical, economic and environmental challenges from overcapacity and limited downward flexibility.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Fossil phase-out and grid flexibility are relevant, though not EU.",
+   "tags": [
+    "coal",
+    "china",
+    "power system flexibility"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/576453/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a3e6d601904e"
+  },
+  {
+   "title": "New Zealand's emissions gap to third budget set to widen",
+   "headline": "New Zealand's emissions gap to its third budget grows, and net zero by 2050 will be missed.",
+   "summary": "Government data shows New Zealand reaching net zero, excluding biogenic methane, by 2043 before emissions rise again. The gap to the third emissions budget for 2031-35 is forecast to grow.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Climate targets outside the EU, only loosely connected to followed topics.",
+   "tags": [
+    "new zealand",
+    "emissions",
+    "net zero"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/579215/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "01b7172fb38a"
+  },
+  {
+   "title": "Enervis analysis: how the AgNes reform will change grid fees for battery storage",
+   "headline": "Enervis analysts explain how AgNes grid fee reform will affect battery storage projects that miss investment deadlines.",
+   "summary": "Battery storage developers are trying to reach final investment decisions by the end of the year. Henriette Weser and Xenia Ritzkowsky of Enervis explain which grid fees regular projects will face under the AgNes reform. They also compare the economics of projects that miss that deadline.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Grid tariffs and storage economics match the reader's profile closely.",
+   "tags": [
+    "grid tariffs",
+    "battery storage",
+    "agnes"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/wenn-die-fid-frist-verstreicht-und-die-unsicherheit-bleibt/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4aa67fd9c158"
+  },
+  {
+   "title": "Leag and Sungrow plan 4,000 MWh battery storage at Boxberg",
+   "headline": "Leag Clean Power and Sungrow plan a 4,000 MWh battery storage facility at Boxberg, due online in October 2028.",
+   "summary": "Leag Clean Power and Sungrow are realising the \"GigaBattery Boxberg 1000\" storage project at Boxberg. Construction is scheduled to start in August 2027. The four-hour storage system is planned to enter operation in October 2028.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Large German storage build-out relevant to grid and capacity interests.",
+   "tags": [
+    "battery storage",
+    "leag",
+    "boxberg"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/leag-clean-power-und-sungrow-realisieren-4000-megawattstunden-speicher-in-boxberg/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "04962e40c675"
+  },
+  {
+   "title": "Grid connection points emerge as key asset for solar-plus-storage projects",
+   "headline": "Approved grid connection points at existing solar parks are becoming a valuable asset for battery storage projects.",
+   "summary": "Questions about battery storage at solar parks quickly turn to what funding law allows. The article argues that the biggest hurdle is often grid access rather than funding. It highlights the already approved grid connection point of an existing generation park as an undervalued asset.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid access and connection capacity are core topics in the reader's profile.",
+   "tags": [
+    "grid connection",
+    "solar",
+    "battery storage"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/durchs-nadeloehr-ins-netz/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7b5b6c0325cf"
+  },
+  {
+   "title": "Study finds proven technologies are the best route to Europe's energy transition",
+   "headline": "A study for the European Commission finds proven technologies such as solar and wind offer the surest path to climate neutrality.",
+   "summary": "A study prepared for the European Commission compares proven technologies such as photovoltaics and wind power with disruptive technologies. It finds that disruptive options, though often in the spotlight and sometimes with high potential, are not the main route. The path to climate neutrality, according to the study, runs through established building blocks.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Broad EU energy transition study, only partly tied to Germany.",
+   "tags": [
+    "energy transition",
+    "climate neutrality",
+    "eu policy"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/energiewende-am-besten-mit-bewaehrten-technologien-umsetzbar/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "f457c78b3bb5"
+  },
+  {
+   "title": "LG Energy Solution partly resumes battery production after cyberattack",
+   "headline": "LG Energy Solution has partly restarted battery production after a cyberattack that halted 15 plants worldwide.",
+   "summary": "South Korean battery maker LG Energy Solution detected the cyberattack on Sunday. It temporarily shut down 15 production sites worldwide. The company has now partly resumed battery production.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Battery supply news with little direct German energy relevance.",
+   "tags": [
+    "batteries",
+    "cyberattack",
+    "supply chain"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/lg-energy-solution-nimmt-die-batterieproduktion-nach-cyberangriff-teilweise-wieder-auf/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "26c5b8667af9"
+  },
+  {
+   "title": "SUCCESSOR project aims for lithium manganese iron phosphate batteries with higher energy density",
+   "headline": "A research consortium led by Austria's AIT aims to develop lithium manganese iron phosphate batteries with 550 Wh per litre.",
+   "summary": "The SUCCESSOR research project is led by the Austrian Institute of Technology (AIT). Fourteen partners from science and industry will work across the battery value chain. They plan to develop new materials, manufacturing processes and optimised cell technology, targeting an energy density of 550 watt-hours per litre.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Battery research with some storage relevance but no German focus.",
+   "tags": [
+    "battery research",
+    "lithium",
+    "energy density"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/forschungsprojekt-successor-will-lithium-mangan-eisenphosphat-batterien-mit-energiedichte-von-550-wattstunden-pro-liter-entwickeln/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b46b71736396"
+  },
+  {
+   "title": "JA offers back-contact modules up to 25.5 percent efficiency in Europe",
+   "headline": "JA Solar is offering back-contact solar modules with efficiency up to 25.5 percent in Europe from early 2027.",
+   "summary": "JA offers two new module variants with different hail resistance classes and an option for low-glare glass. The modules reach up to 510 watts and are to be delivered from early 2027. The product launch targets the European market.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Solar module product launch, low relevance to the profile.",
+   "tags": [
+    "solar modules",
+    "photovoltaics",
+    "product launch"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/ja-bietet-rueckkontaktmodule-mit-bis-zu-255-prozent-wirkungsgrad-in-europa-an/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "273264d4b701"
+  },
+  {
+   "title": "Trinasolar brings 500-watt NEG10R modules for rooftop solar to Europe",
+   "headline": "Trinasolar is bringing its NEG10R rooftop solar module series, reaching up to 510 watts, to the European market.",
+   "summary": "The NEG10R series is the third generation of Trinasolar's Vertex S+ modules. It achieves efficiency of up to 24.4 percent and output of up to 510 watts. The modules are aimed at photovoltaic rooftop systems in Europe.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Solar module product news, low relevance to the profile.",
+   "tags": [
+    "solar modules",
+    "rooftop solar",
+    "product launch"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/07/trinasolar-bringt-neue-500-watt-module-fuer-photovoltaik-dachanlagen-nach-europa/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8c14753b420b"
+  },
+  {
+   "title": "Elia pays exceptionally high price to balance grid on cold, windless evening",
+   "headline": "Belgian grid operator Elia paid an exceptionally high price to keep the electricity network in balance on Monday evening.",
+   "summary": "Transmission system operator Elia had to pay an exceptionally high price on Monday evening to keep the electricity grid in balance. Shortly after 17:00, consumption was well above forecast, and the imbalance remained large for the rest of the evening. The episode came amid little wind and sun and cold weather.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid stress and balancing costs match your grid failures and grid expansion interests.",
+   "tags": [
+    "grid",
+    "electricity balancing",
+    "elia"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708538"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "e11bd1a8fdd5"
+  },
+  {
+   "title": "Factcheck: how many Flemish homes are ready for a heat pump?",
+   "headline": "A factcheck finds only about half of Flemish homes are ready for a fully electric heat pump, not 70 percent.",
+   "summary": "Flemish housing minister Melissa Depraetere said on De Zevende Dag that 70 percent of homes in Flanders are ready for a heat pump. Knack's factcheck finds this holds only when hybrid heat pumps are counted. Fewer than half of homes are ready for a fully electric heat pump.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Heat pump readiness in homes matches your residential heat pump interest.",
+   "tags": [
+    "heat pumps",
+    "housing",
+    "flanders"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Knack",
+     "url": "https://www.knack.be/factcheck/factcheck-is-70-procent-van-de-woningen-in-vlaanderen-klaar-voor-een-warmtepomp-zoals-melissa-depraetere-beweert/"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "358b27ac689a"
+  }
+ ],
+ "generated_at": "2026-12-08T05:06:59+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 11909,
+  "output_tokens": 10683,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.006532
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
