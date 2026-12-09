@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "title": "Analysts and traders watch EU carbon prices slide to 10-day low",
+   "headline": "EU carbon prices fell to a 10-day low on options-related selling ahead of the December expiry.",
+   "summary": "European carbon prices gave up their post-auction gains and dropped by the most in nearly three weeks on Tuesday, hitting a 10-day low. Options-related selling drove the decline. The session set up a potentially volatile final trading day before December options expired on Wednesday afternoon.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Matches the profile's interest in EU ETS prices.",
+   "tags": [
+    "eu ets",
+    "carbon prices",
+    "eua"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/579321/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "932061862f86"
+  },
+  {
+   "title": "Chemicals giant warns ETS vote threatens European manufacturing",
+   "headline": "A major European chemicals producer says tougher free-allowance rules could cost it 43% of allocation.",
+   "summary": "One of Europe's largest chemical producers urged EU governments and the full European Parliament to remove investment conditions from free carbon allowances for industry. It warned that the tougher rules backed by lawmakers on Monday could cost manufacturers 43% of their allocation in the 2030s.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly on ETS1 revisions and free allocation, core profile topics.",
+   "tags": [
+    "eu ets",
+    "free allocation",
+    "industry"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/579489/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "67aec763dce0"
+  },
+  {
+   "title": "Brussels proposes export subsidies to bolster CBAM",
+   "headline": "The Commission proposes an export subsidy scheme to ease the carbon price gap, running through 2040.",
+   "summary": "The scheme would bolster the Carbon Border Adjustment Mechanism (CBAM) by providing export subsidies to address the gap between EU and foreign carbon prices. It would run through 2040, and EU envoys have pushed back against it.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Links CBAM and carbon pricing, relevant to the ETS and industry focus.",
+   "tags": [
+    "cbam",
+    "carbon pricing",
+    "export subsidies"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-moves-to-bridge-carbon-price-divide-with-new-export-subsidies/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "373be2ecadbe"
+  },
+  {
+   "title": "ENVI rapporteur's stakeholder dialogue followed by successful committee vote",
+   "headline": "A Parliament ENVI committee vote on ETS compromise amendments cleared on 7 December.",
+   "summary": "Sandbag took part in a stakeholder dialogue hosted by MEP Peter Liese on 4 December before the ENVI committee vote on compromise amendments. The vote was successfully cleared on 7 December. The post also notes the dialogue preceded the vote.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Follows ETS1 revision progress in Parliament, a core profile topic.",
+   "tags": [
+    "eu ets",
+    "parliament",
+    "envi"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Sandbag",
+     "url": "https://sandbag.be/2026/12/08/rapporteurs-stakeholder-dialogue-followed-by-successful-vote/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "80adc92a2f7f"
+  },
+  {
+   "title": "Joint letter urges EU to keep BECCS credits out of the ETS",
+   "headline": "A joint letter asks the EU to exclude BECCS carbon credits from the Emissions Trading System.",
+   "summary": "Sandbag and partners have published a joint letter calling for BECCS carbon credits to be kept out of the EU ETS. The letter follows a COP31 side event on the petrochemical industry and carbon barriers, which Sandbag attended on 19 November.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Concerns ETS scope and credit rules, relevant to the ETS profile topic.",
+   "tags": [
+    "eu ets",
+    "beccs",
+    "carbon credits"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Sandbag",
+     "url": "https://sandbag.be/2026/12/08/joint-letter-keep-beccs-carbon-credits-out-of-the-eu-ets/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "92d1a95a45a4"
+  },
+  {
+   "title": "France plans more nuclear reactors after provisional EU state aid deal",
+   "headline": "France and the Commission reach a provisional state aid agreement for six new reactors.",
+   "summary": "Paris and Brussels have reached a provisional agreement on state support for the first six new nuclear reactors France plans to build. The deal would clear the way for more nuclear plants after an EU state aid review.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Matches the profile's interest in nuclear expansion.",
+   "tags": [
+    "nuclear",
+    "state aid",
+    "france"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/france-plans-more-nuclear-plants-after-eu-state-aid-deal/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cdc3423a0689"
+  },
+  {
+   "title": "ACER to consult on Central Europe day-ahead capacity calculation amendments",
+   "headline": "EU energy regulator ACER will consult on amendments to Central Europe's day-ahead capacity calculation.",
+   "summary": "Transmission system operators in the Central Europe capacity calculation region proposed amendments to the day-ahead capacity calculation methodology. National regulators could not agree, so they referred the proposal to ACER, which will now consult on it.",
+   "doc_type": "consultation",
+   "interest": 3,
+   "interest_reason": "Grid and market rules, relevant to grid and capacity topics in the profile.",
+   "tags": [
+    "electricity market",
+    "capacity calculation",
+    "acer"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "ACER",
+     "url": "https://www.acer.europa.eu/%3Ca%20href%3D%22/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe%22%20hreflang%3D%22en%22%3EACER%20to%20consult%20on%20amendments%20to%20the%20electricity%20day-ahead%20capacity%20calculation%20methodology%20for%20Central%20Europe%3C/a%3E"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9a388d796040"
+  },
+  {
+   "title": "Commission's first fusion strategy faces funding and competitiveness gap",
+   "headline": "The Commission's first fusion strategy sets an industrial roadmap but depends on member-state backing.",
+   "summary": "The EU's first fusion energy strategy sets out an industrial roadmap. Its success depends on whether member states back the proposed facilities and close the gap with US and Chinese competitors. The piece is partner content.",
+   "doc_type": "white_paper",
+   "interest": 3,
+   "interest_reason": "Energy research policy, neutral relevance to the profile's topics.",
+   "tags": [
+    "fusion",
+    "energy research",
+    "eu strategy"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/strong-on-research-short-on-money-eus-fusion-energy-gap-with-us-and-china/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "33ca6ba9d77b"
+  },
+  {
+   "title": "Coalition agrees compromise on EEG and grid connection package",
+   "headline": "Coalition leaders reach a compromise on the energy package, with a Bundestag vote planned this week.",
+   "summary": "SPD and Union leaders reportedly found a compromise on the energy reform package, including the EEG 2027 renewables law and the grid connection package, after weeks of dispute. The Union parliamentary group still had to approve the deal, and the bills were not yet on the agenda of the economic committee or the Bundestag. Reports say the laws could be passed by the Bundestag this week, as time is running short.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly covers EEG reform and grid connection rules, core profile topics.",
+   "tags": [
+    "eeg",
+    "grid connection",
+    "bundestag",
+    "renewables policy"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/ende-der-chaostage-in-sicht-einigung-bei-eeg-und-netzpaket-scheint-greifbar/"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-koalition-koalition-erzielt-einigung-bei-energiereformen-16380630.html"
+    },
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu-a-70a26180-9f28-4763-81bd-133388d293c9#ref=rss"
+    },
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/soziales/eeg-und-netzpaket-neuer-kompromiss-fuer-energiepaket-a-cae5d432-2e3d-470a-b0c2-bd4dc5cad3df#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "e9ac0a5c4795"
+  },
+  {
+   "title": "Intraday electricity prices hit the 15,000 euro cap",
+   "headline": "Balancing energy prices reached their maximum level as French solar output fell short of forecasts.",
+   "summary": "Balancing energy prices rose to the maximum of 15,000 euros per hour, while intraday prices in Germany and Belgium briefly hit the technical limit of 9,999 euros per megawatt hour. Analysts at Montel said the trigger was French photovoltaic output about four gigawatts lower than expected.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Market price spikes and grid stress are relevant to the reader's energy market interests.",
+   "tags": [
+    "electricity prices",
+    "intraday market",
+    "balancing energy",
+    "france"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/preise-fuer-ausgleichsenergie-stiegen-auf-das-maximum-von-15-000-euro-pro-stunde/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "012b498468f4"
+  },
+  {
+   "title": "Monthly energy market update points to tighter winter supply",
+   "headline": "Electricity spot prices are rising as low gas storage and weak winds tighten the winter outlook.",
+   "summary": "European energy markets remain tight, pushing electricity spot prices higher despite falling gas, coal and emissions prices. Low gas storage levels, weak wind conditions and weather risks keep uncertainty high for winter trading, according to Andy Sommer of energy supplier Axpo.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Gas storage and winter supply risks match profile interests in gas storage.",
+   "tags": [
+    "gas storage",
+    "spot prices",
+    "winter supply"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/monatliches-energiemarkt-update-die-angespannte-lage-im-winter-laesst-die-strom-spotpreise-steigen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "091db74a6697"
+  },
+  {
+   "title": "Renewables set record share of German electricity",
+   "headline": "Renewable generators are expected to cover close to 60 percent of German power consumption this year.",
+   "summary": "Renewable power producers are expected to supply nearly 60 percent of electricity consumption in Germany this year, a new record. The report also looks at the roles of wind and solar and the grid expansion tasks ahead.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Record renewables share is relevant, though largely repeats earlier coverage.",
+   "tags": [
+    "renewables",
+    "electricity mix",
+    "grid expansion"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energie-okostrom-anteil-bricht-rekord-16384022.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "93373df353c2"
+  },
+  {
+   "title": "Emissions from buildings and transport stagnate, gap to targets widens",
+   "headline": "The Environment Agency says building and transport emissions stalled in 2025, widening the target gap.",
+   "summary": "The Federal Environment Agency reports that emissions in buildings and transport stagnated, with total emissions in 2025 at just under 294 million tonnes. The national emissions trading system, in place since 2021, prices CO2 in these sectors and funds climate programmes, but the target gap is growing.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Relates to emissions trading and heating sector, moderately relevant to profile.",
+   "tags": [
+    "emissions",
+    "national ets",
+    "buildings",
+    "transport"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Umweltbundesamt",
+     "url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/emissionen-bei-gebaeuden-verkehr-stagnieren"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "742d19121bde"
+  },
+  {
+   "title": "Maxsolar and Bayernwerk commission grid-supporting battery in Bavaria",
+   "headline": "A 25 MWh battery storage system in Bavaria has entered operation as a grid-supporting unit.",
+   "summary": "Maxsolar and Bayernwerk put a 5 MW battery storage system with 25 MWh capacity into operation after six months of construction. The companies say it is the first grid-supporting large-scale storage unit in the German distribution grid.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Battery storage in grids is related to grid topics but not a core profile item.",
+   "tags": [
+    "battery storage",
+    "distribution grid",
+    "bavaria"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/netzdienlicher-5-stunden-speicher-in-bayern-am-netz/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "fb30c3da3cbd"
+  },
+  {
+   "title": "Kyon Energy plans 203 MWh battery in Rhineland-Palatinate",
+   "headline": "Kyon Energy will build a two-hour battery storage project connected to Amprion's high-voltage grid by 2028.",
+   "summary": "Kyon Energy is developing a 203 MWh two-hour battery storage system in Rhineland-Palatinate, scheduled to be online by 2028. The site will connect to Amprion's high-voltage network near an existing substation.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Battery storage project, only loosely within the reader's profile topics.",
+   "tags": [
+    "battery storage",
+    "grid connection",
+    "rhineland-palatinate"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/kyon-energy-realisiert-weiteren-203-megawattstunden-speicher-in-deutschland/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "62439381376e"
+  },
+  {
+   "title": "China sets binding grid connection deadlines for renewables",
+   "headline": "China introduces stricter grid access rules with binding connection deadlines for renewable and storage projects.",
+   "summary": "China has issued stricter rules for grid access of renewable energy and energy storage projects, setting binding connection deadlines and tougher enforcement. The regulations take effect on 1 January 2027, and grid operators must also prepare connection infrastructure.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Foreign grid rules, not German, so only marginally relevant.",
+   "tags": [
+    "china",
+    "grid connection",
+    "renewables regulation"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/china-fuehrt-strengere-fristen-fuer-den-netzanschluss-von-erneuerbaren-anlagen-ein/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "2f9a24c029a0"
+  },
+  {
+   "title": "Chemical industry warns of EU emissions trading reform",
+   "headline": "BASF chief Markus Kamieth warns that the EU ETS reform could deal a fatal blow to European chemicals.",
+   "summary": "BASF chief executive Markus Kamieth is calling for relief for energy-intensive chemicals as the EU reforms its emissions trading system. He sharply criticised the reform plans, warning they could be a death blow for chemicals in Europe.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "EU ETS revisions are a core profile topic.",
+   "tags": [
+    "eu ets",
+    "chemicals",
+    "industry",
+    "emissions trading"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-reform-des-emissionshandels-basf-chef-warnt-vor-sargnagel-fur-chemie-in-europa-16380802.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b7e92699d252"
+  },
+  {
+   "title": "Siemens Energy renames Berlin turbine business",
+   "headline": "The Berlin turbine maker Siemens Energy is ending its Moabit business name in a change that is largely corporate.",
+   "summary": "A Tagesspiegel feature describes the Berlin turbine production in Moabit, which has grown with AI demand and renewables. The company name Siemens Energy is no longer used in that context, according to the article.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Corporate profile piece with little energy policy substance.",
+   "tags": [
+    "siemens energy",
+    "turbines",
+    "berlin"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/berlin/berliner-wirtschaft/produktion-bis-2030-ausgebucht-berliner-100-milliarden-euro-firma-profitiert-von-der-ki-revolution-16364882.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "09c02065cb48"
+  },
+  {
+   "title": "Pv magazine reports on OPES Solar Mobility insolvency",
+   "headline": "Leipzig solar module maker OPES Solar Mobility has entered preliminary insolvency proceedings.",
+   "summary": "The Leipzig court opened preliminary insolvency proceedings for OPES Solar Mobility at the end of November and appointed Björn Fritsche as provisional administrator. The manufacturer makes vehicle-integrated solar modules.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Solar manufacturer insolvency, peripheral to the reader's profile.",
+   "tags": [
+    "solar industry",
+    "insolvency",
+    "leipzig"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/opes-solar-mobility-im-vorlaeufigen-insolvenzverfahren/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "f48210df53d1"
+  },
+  {
+   "title": "Viessmann sees rise in private solar installations",
+   "headline": "Viessmann data suggests a 57 percent rise in private solar installations in autumn compared with last year.",
+   "summary": "Viessmann analysed registrations in the Marktstammdatenregister for September and October and compared them with previous years. The company aimed to test whether uncertainty over the EEG and the feed-in tariff triggered a rush on private installations, finding 57 percent more systems than last year.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Private solar data, but feed-in tariff link is only marginal to profile.",
+   "tags": [
+    "rooftop solar",
+    "feed-in tariff",
+    "market data"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/08/viessmann-ermittelt-fuer-die-herbstmonate-57-prozent-mehr-private-photovoltaik-anlagen-als-im-vorjahr/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d66abc299440"
+  },
+  {
+   "title": "French forecasting error strains European power grid",
+   "headline": "A badly wrong French electricity demand forecast, plus low wind and solar, strained grids across Belgium and neighbours.",
+   "summary": "Low wind and solar output, combined with a seriously wrong estimate of electricity consumption in France, put the Belgian grid and those of neighbouring countries under heavy pressure on Monday evening. The episode has made grid operators nervous about the rest of the winter.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid failures and outages are on the reader's profile",
+   "tags": [
+    "grid",
+    "electricity",
+    "winter supply"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708663"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "6b366cc2c31e"
+  },
+  {
+   "title": "Belgian electricity imports from neighbours hit record level",
+   "headline": "Belgium's electricity imports this year are nearly 40 percent above 2025, reaching a record level.",
+   "summary": "Electricity imported from neighbouring countries is almost 40 percent higher this year than in 2025, driven mainly by the loss of nuclear output. The volume has reached a record level. In a tight European market, the growing reliance on imports brings added risks.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Nuclear phase-out and grid supply risks match the profile",
+   "tags": [
+    "electricity imports",
+    "nuclear",
+    "security of supply"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708619"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "59a7dd9cc3ec"
+  },
+  {
+   "title": "EU committee approves loosening of carbon emissions trading for industry",
+   "headline": "A European Parliament environment committee has approved reforms easing the EU emissions trading system for industry.",
+   "summary": "The EU environment committee has approved a reform of the emissions trading system, often called the carbon tax, to accommodate industry. The proposal will soon go to the European Parliament, where it could still face a difficult debate.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "EU ETS revisions are a core topic in the reader's profile",
+   "tags": [
+    "eu ets",
+    "emissions trading",
+    "industry"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.43pNPnoBY"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "8c89d98cda22"
+  },
+  {
+   "title": "Offshore wind tender for new Belgian North Sea park opens",
+   "headline": "Energy Minister Mathieu Bihet has launched a multi-billion-euro concession auction for a new North Sea wind farm.",
+   "summary": "Energy Minister Mathieu Bihet has opened the concession auction for a new wind farm off the Belgian coast. Construction of the park is expected to be finished by 2033.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant Belgian energy policy, though not a listed profile topic",
+   "tags": [
+    "offshore wind",
+    "north sea",
+    "auction"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708631"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "e9522352634d"
+  },
+  {
+   "title": "Dutch government likely to pick Terneuzen for new nuclear plants",
+   "headline": "The Dutch government is likely to choose Terneuzen, close to the Belgian border, for one or more new nuclear reactors.",
+   "summary": "The Dutch government will probably designate Terneuzen, about 10 kilometres from the Belgian border, as the site for one or more new nuclear power plants, according to government sources speaking to news agency ANP. Feasibility studies have long pointed to Zeeland for such plants.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Nuclear expansion is a top profile topic with cross-border relevance",
+   "tags": [
+    "nuclear expansion",
+    "netherlands",
+    "zeeland"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.93pXq9bKZ"
+    },
+    {
+     "name": "RTBF Info",
+     "url": "https://www.rtbf.be/article/les-pays-bas-devraient-designer-terneuzen-pour-y-construire-de-nouvelles-centrales-nucleaires-11827242"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "44d5029298b2"
+  },
+  {
+   "title": "Last Russian LNG tankers head for Zeebrugge",
+   "headline": "The last Russian LNG tankers are on their way to the Zeebrugge terminal, with three still scheduled for December.",
+   "summary": "Three Russian tankers carrying liquefied natural gas are still scheduled to call at the Zeebrugge LNG terminal in December. They are reported to be among the last Russian cargoes heading to the Belgian terminal, against the backdrop of the war in Ukraine.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas infrastructure and LNG supply are on the reader's profile",
+   "tags": [
+    "lng",
+    "zeebrugge",
+    "gas supply"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "RTBF Info",
+     "url": "https://www.rtbf.be/article/guerre-en-ukraine-les-derniers-methaniers-russes-transportant-du-gaz-naturel-liquefie-gnl-sont-en-route-vers-zeebrugge-11827226"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "4c9208b714ce"
+  },
+  {
+   "title": "Fronnt expands into Wallonia and Luxembourg through acquisitions",
+   "headline": "Heating and air-conditioning installer Fronnt is expanding into Wallonia and Luxembourg through three takeovers.",
+   "summary": "Fronnt, a company specialising in the installation of heating and air conditioning, is making three acquisitions. The group is thereby extending its activities into Wallonia and the Grand Duchy of Luxembourg.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Heat pump installers are loosely related to the profile",
+   "tags": [
+    "heating",
+    "installers",
+    "market"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708642"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "d26a42a2df17"
+  }
+ ],
+ "generated_at": "2026-12-09T05:08:34+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 13103,
+  "output_tokens": 7838,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.005229
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
