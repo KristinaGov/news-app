@@ -1,0 +1,841 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "title": "Commission Issues Opinions on National Electricity Risk-Preparedness Plans",
+   "headline": "The Commission has published its opinions on EU countries' electricity risk-preparedness plans.",
+   "summary": "The European Commission published its opinions today on the risk-preparedness plans that EU countries submitted for the electricity sector. The candidate text gives no further detail on the assessments.",
+   "doc_type": "other",
+   "interest": 3,
+   "interest_reason": "Grid security relates to grid failures and outages in the profile",
+   "tags": [
+    "electricity",
+    "security of supply",
+    "risk preparedness"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "111adb30272a"
+  },
+  {
+   "title": "EU Bans Battery Black Mass Exports to Non-OECD Countries",
+   "headline": "The EU will ban exports of battery black mass to non-OECD countries.",
+   "summary": "The European Commission has banned exports of battery black mass to non-OECD countries. The measure follows a 5 March 2025 update to the EU List of Waste, which classified black mass as hazardous waste.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Environmental regulation, but outside the profile's core energy topics",
+   "tags": [
+    "waste",
+    "batteries",
+    "export ban"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/eu-bans-battery-black-mass-exports-non-oecd-countries-2026-12-09_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e29edb4f9a4c"
+  },
+  {
+   "title": "Brussels Denied More Sway Over Electricity Taxes and Grid Fees",
+   "headline": "Energy ministers are set to trim the proposed future-proof bills law, limiting Brussels' powers over taxes and grid fees.",
+   "summary": "A proposed 'future-proof bills' law is about to be cut back by energy ministers. The changes would deny Brussels more influence over electricity taxes and grid fees.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the profile's grid tariffs and grid expansion interests",
+   "tags": [
+    "grid tariffs",
+    "electricity taxes",
+    "energy bills"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-denied-more-sway-over-electricity-taxes-and-grid-fees/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2be1bc72d7c6"
+  },
+  {
+   "title": "Carbon Market Reform Delayed as MEP Deal Falters",
+   "headline": "Finalising the EU ETS reform by March now looks impossible, according to reporting on the stalled Parliament deal.",
+   "summary": "Finalising the EU emissions trading system reform by March, as planned, now appears impossible. The delay follows a faltering deal among MEPs on the reform.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Core EU ETS revision topic the reader follows closely",
+   "tags": [
+    "eu ets",
+    "ets reform",
+    "european parliament"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/carbon-market-reform-delayed-as-mep-agreement-collapses/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "aaf363a326c1"
+  },
+  {
+   "title": "France Pushes to Replace EU Renewables Target With Clean Energy Goal",
+   "headline": "France and pro-nuclear allies want a catch-all clean energy target for 2040 in place of the renewables target.",
+   "summary": "France and several pro-nuclear allies are pushing for a catch-all clean energy target for 2040 that would replace the EU renewables target. The proposal forms part of the debate over the energy reform.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Touches on nuclear expansion and the EU energy reform the reader follows",
+   "tags": [
+    "renewables target",
+    "nuclear",
+    "2040 targets"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/paris-seeks-to-abolish-eu-renewables-target/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "d037d2844ff5"
+  },
+  {
+   "title": "Nine Countries Reject Tougher Biomass Rules in EU Energy Reform",
+   "headline": "Nine countries oppose stricter biomass sustainability criteria in the Renewable Energy Directive revision.",
+   "summary": "Nine countries, including Europe's forestry powers, have rejected tougher biomass rules in the EU energy reform. They fear stricter sustainability criteria in the Renewable Energy Directive.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant energy policy, but biomass is not a listed profile topic",
+   "tags": [
+    "biomass",
+    "renewable energy directive",
+    "sustainability"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/nine-countries-reject-tougher-biomass-rules-in-eu-energy-reform/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "352d1205f887"
+  },
+  {
+   "title": "Brussels to Simplify Rules on Clean Jet Fuel Uptake",
+   "headline": "Brussels may ease the requirement for airlines to tank up in Europe, while sustainable aviation fuel targets stay.",
+   "summary": "The EU may simplify rules on uptake of clean jet fuel, easing the requirement to tank up in Europe. An EU official said the targets for sustainable aviation fuels are here to stay.",
+   "doc_type": "white_paper",
+   "interest": 3,
+   "interest_reason": "Energy policy with an aviation focus, outside the profile's core topics",
+   "tags": [
+    "sustainable aviation fuel",
+    "aviation",
+    "fuel rules"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-to-simplify-rules-on-uptake-of-clean-jet-fuel/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "6b382e8160f8"
+  },
+  {
+   "title": "Council Previews Energy Ministers' Meeting on 10 December",
+   "headline": "The Council has published a media advisory for the Energy Council meeting on 10 December 2026.",
+   "summary": "The Council of the EU has issued a media advisory for the Transport, Telecommunications and Energy Council (Energy) on 10 December 2026. It sets out the main agenda items, approximate timing, public sessions and press opportunities.",
+   "doc_type": "other",
+   "interest": 3,
+   "interest_reason": "Upcoming ministerial meeting relevant to the energy policy the reader tracks",
+   "tags": [
+    "energy council",
+    "ministers",
+    "agenda"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/media-advisory-transport-telecommunications-and-energy-council-energy-of-10-december-2026/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "921de6bf0240"
+  },
+  {
+   "title": "Capacity Markets Expand Across Europe as TSOs Prepare",
+   "headline": "European capacity markets are growing, and an auction drew almost 12 GW of bids for 4.5 GW of capacity.",
+   "summary": "An article examines the expansion of European capacity markets and whether transmission system operators are ready. An auction targeting 4.5 GW of de-rated capacity drew almost 12 GW of bids and awarded 5.16 GW.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the profile's capacity markets interest",
+   "tags": [
+    "capacity markets",
+    "tsos",
+    "electricity"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "Energy Live News",
+     "url": "https://www.energylivenews.com/2026/12/08/europes-capacity-markets-are-expanding-are-tsos-ready/"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "5f07e9ff605e"
+  },
+  {
+   "title": "France Gives Green Light to Six New Reactors and Names Sites for 14 More",
+   "headline": "France has approved six new reactors and President Macron has announced sites for a further 14.",
+   "summary": "France signalled approval for six new reactors, while President Emmanuel Macron announced sites for a further 14. The council asked EDF to begin planning work for six EPR2 reactors at Belleville, Golfech and Tricastin.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the profile's nuclear expansion interest",
+   "tags": [
+    "nuclear",
+    "epr2",
+    "france"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "S&P Global",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/120826-france-signals-green-light-for-6-new-reactors-macron-announces-sites-for-next-14"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "7e32f412bdb4"
+  },
+  {
+   "title": "Heat Pump Map Logs 590 Large-Scale Projects Across Europe",
+   "headline": "The European Heat Pump Association has mapped 590 large-scale heat pump facilities across Europe.",
+   "summary": "The European Heat Pump Association's map identifies 590 large-scale heat pump facilities across Europe. The association also used a preliminary meta-analysis of large-scale heat pumps.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Heat pumps in industry are a profile topic",
+   "tags": [
+    "heat pumps",
+    "large-scale heating",
+    "industry"
+   ],
+   "published": "2026-12-07",
+   "sources": [
+    {
+     "name": "Heating and Ventilation News",
+     "url": "https://www.hvnplus.co.uk/news/ehpa-maps-large-scale-heat-pump-adoption-projects-across-europe-07-12-2026/"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "4a63cace7ea7"
+  },
+  {
+   "title": "Global Warming Breaches 2C for First Time in Monthly Record",
+   "headline": "Last month was the hottest November by a wide margin, according to EU scientists.",
+   "summary": "EU scientists found that last month was the hottest November by a wide margin. The reporting says global warming breached 2C for the first time in a monthly record.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Climate context only, with no direct profile match",
+   "tags": [
+    "climate",
+    "global warming",
+    "record temperatures"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "710f913e8eed"
+  },
+  {
+   "title": "Solar market value in Germany rises above 22 cents per kWh in November",
+   "headline": "Solar market value climbs above 22 cents per kilowatt-hour as negative prices disappear for a month.",
+   "summary": "The solar market value in Germany rose above 22 cents per kilowatt-hour in November, more than double the previous years' levels and above the 18.3 cents recorded in 2021. It was the first month this year without negative exchange electricity prices. The surplus on the EEG account grew to more than two billion euros in November.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Relevant to EEG costs and market prices, which the reader follows closely.",
+   "tags": [
+    "solar",
+    "electricity prices",
+    "eeg account"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/09/marktwert-solar-steigt-im-november-auf-mehr-als-22-cent-pro-kilowattstunde/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4ba39cc4bb24"
+  },
+  {
+   "title": "Grey-power battery storage with solar earns almost the same as standalone storage",
+   "headline": "A Suena study finds co-located solar-plus-storage batteries earn nearly as much as standalone systems.",
+   "summary": "A study by Suena finds that the revenue gap between battery storage co-located with photovoltaics and standalone systems has narrowed further, now standing at just under four percent. Circumventing the clear-sky requirement brings a major advantage, although absolute revenues have fallen.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Covers battery storage economics and grid-related revenue, matching the storage interest.",
+   "tags": [
+    "battery storage",
+    "solar",
+    "revenues"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/09/suena-studie-graustrom-batteriespeicher-mit-photovoltaik-erzielen-fast-gleich-hohe-erloese-wie-stand-alone/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "30cbad41e947"
+  },
+  {
+   "title": "Changes to EEG and grid connection package in detail",
+   "headline": "Coalition amendments to the EEG and grid connection package are now public ahead of a Bundestag vote.",
+   "summary": "A draft of amendments from the governing coalition factions to the original EEG and grid connection bills is now available. Union and SPD have made some concessions to Economy Minister Katherina Reiche. The Bundestag will vote on Thursday, and the feed-in tariff for private rooftop systems is to be temporarily changed.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Directly covers EEG and grid connection rules, core topics in the profile.",
+   "tags": [
+    "eeg",
+    "grid connection",
+    "legislation"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/09/aenderungen-im-eeg-und-netzanschlusspaket-im-detail/"
+    },
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/09/eeg-und-netzpaket-am-donnerstag-im-bundestag/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1251e622e2dc"
+  },
+  {
+   "title": "Bundestag committee clears EEG and grid package for vote",
+   "headline": "The Bundestag economic committee has cleared the way for final passage of the EEG and grid package.",
+   "summary": "The economic committee of the Bundestag has discussed the planned changes to the government drafts on the EEG and the grid connection package. This clears the path for the Bundestag to pass the legislation, scheduled for Thursday.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Imminent passage of EEG and grid connection law is central to the reader's interests.",
+   "tags": [
+    "eeg",
+    "grid connection",
+    "bundestag"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/09/eeg-und-netzpaket-am-donnerstag-im-bundestag/"
+    },
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/09/aenderungen-im-eeg-und-netzanschlusspaket-im-detail/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "368c422b54aa"
+  },
+  {
+   "title": "Renewables supply record share of German electricity",
+   "headline": "Renewables are set to cover about 59 percent of German electricity consumption this year.",
+   "summary": "Preliminary calculations show renewables will cover around 59 percent of electricity consumption in Germany this year, a rise of three percentage points. ZSW and BDEW's preliminary figures show gross power generation up 5.2 percent and renewable generation up 6.2 percent, driven mainly by wind and solar.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "General renewables statistics, useful background but not a core profile topic.",
+   "tags": [
+    "renewables",
+    "electricity generation",
+    "statistics"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/09/bruttostromerzeugung-steigt-um-52-prozent-erzeugung-aus-erneuerbaren-um-62-prozent/"
+    },
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/wirtschaft/neuer-rekord-erneuerbare-decken-rund-59-prozent-des-stromverbrauchs-in-deutschland-16385833.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "15223e7f65fd"
+  },
+  {
+   "title": "Government plans cap on wind farm land lease prices",
+   "headline": "Economy Minister Reiche plans to cap land lease prices for wind turbines, facing opposition.",
+   "summary": "Wind turbine operators pay land leases that are ultimately borne by electricity customers, and these lease prices keep rising. The federal government now wants to counter this with a price cap, but it is meeting resistance.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Affects wind project costs and grid-fee-linked electricity costs.",
+   "tags": [
+    "wind power",
+    "land lease",
+    "policy"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/pachtpreisdeckel-windkraft-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "613899c8c9f1"
+  },
+  {
+   "title": "Gas storage may fall short, experts say a February supply cut is realistic",
+   "headline": "Experts consider a gas supply cut in February realistic as German storage drains faster than forecast.",
+   "summary": "Gas storage facilities are emptying faster than forecast. The risk is growing that not all customers can be supplied at the end of winter, even if gas remains in storage.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Gas storage and supply security are directly in the reader's profile.",
+   "tags": [
+    "gas storage",
+    "supply security",
+    "winter"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-experten-halten-kuerzung-bei-gasversorgung-im-februar-fuer-realistisch/100273808.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d6c163f0c4ec"
+  },
+  {
+   "title": "Why electricity in Germany is so expensive",
+   "headline": "Germany's electricity is among the most expensive in the EU, with suppliers raising prices now.",
+   "summary": "Many suppliers are raising electricity prices, and the nuclear phase-out is back in the headlines. Germany's power is only more expensive in one other EU country, for three main reasons.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Electricity price context, touching the reader's tariff interests.",
+   "tags": [
+    "electricity prices",
+    "tariffs",
+    "nuclear"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/service/strompreise-warum-strom-in-deutschland-so-teuer-ist-a-d59c44ef-4abd-483f-999f-758565a36cef#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "10ec3829f8df"
+  },
+  {
+   "title": "Vattenfall plans wind turbine on a wooden tower",
+   "headline": "Vattenfall plans to build a wind turbine on a tower made of wood to cut emissions from steel.",
+   "summary": "Producing steel for wind turbine towers emits greenhouse gases. Vattenfall plans to build a tower made of wood instead.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Wind tower materials, peripheral to the reader's listed topics.",
+   "tags": [
+    "wind power",
+    "wood construction",
+    "emissions"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Vattenfall-plant-Windkraftanlage-auf-einem-Holzturm-11554643.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4e4a0e62e3d1"
+  },
+  {
+   "title": "Tesla installs 372 Megapacks in 1.4 GWh Dutch storage site",
+   "headline": "Tesla is installing 372 Megapacks for a 1.4 GWh battery storage facility in Vlissingen, Netherlands.",
+   "summary": "A large battery storage facility is being built in Vlissingen in the Netherlands. Tesla is delivering the project for energy company Return, using 372 Megapacks.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Dutch storage project, outside Germany and only loosely in profile.",
+   "tags": [
+    "battery storage",
+    "netherlands",
+    "tesla"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Tesla-installiert-372-Megapacks-in-niederlaendischem-1-4-GWh-Energiespeicher-11554173.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "71eb8354e8bf"
+  },
+  {
+   "title": "Nuclear and climate study on AMOC and European cooling",
+   "headline": "A new study projects how a weakening AMOC could cool Europe through 2100.",
+   "summary": "A new study examines how the Atlantic current system AMOC could weaken and what consequences this could have for Europe until 2100, and risks beyond that.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Climate science, not an energy policy topic in the profile.",
+   "tags": [
+    "climate",
+    "amoc",
+    "research"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/wissen/kalter-trotz-erderwarmung-neue-studie-zeigt-wo-europa-abkuhlung-droht-16383199.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "27deeadae73c"
+  },
+  {
+   "title": "Outlook for German energy policy in 2027",
+   "headline": "An analysis outlines Germany's 2027 energy outlook, covering security, renewables and the nuclear debate.",
+   "summary": "An analysis discusses Germany's energy outlook for 2027, including energy security, renewables and the nuclear debate. It states that subsidised power plants must be hydrogen-ready to match the 2045 climate-neutrality target.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Covers nuclear debate and hydrogen-ready plant requirements in the profile.",
+   "tags": [
+    "nuclear",
+    "hydrogen",
+    "energy outlook"
+   ],
+   "published": "2026-12-06",
+   "sources": [
+    {
+     "name": "Eurasia Review",
+     "url": "https://www.eurasiareview.com/06122026-germanys-energy-outlook-for-2027-energy-security-renewables-and-the-nuclear-debate-analysis/"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "817b300dc12f"
+  },
+  {
+   "title": "Beebop raises $20 million to turn home batteries and chargers into virtual power plants",
+   "headline": "Antwerp startup Beebop raises $20 million to use home batteries and chargers as virtual power plants.",
+   "summary": "Beebop, founded by entrepreneur Jan-Willem Rombouts, has developed technology that uses home charging points and batteries as virtual power plants, profiting from price peaks and troughs. The company has raised $20 million to grow in Europe and the US. It says its model has shown it can scale internationally, and it sees rising electricity demand from data centres as a driver for its solution.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Flexibility and grid balancing relate to grid topics, but it is a funding story.",
+   "tags": [
+    "virtual power plant",
+    "batteries",
+    "startups"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708798"
+    },
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10708864"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "31d1ebc35d73"
+  },
+  {
+   "title": "Walloon government refuses building permit for Google data centre in Feluy",
+   "headline": "Walloon government refuses Google's building permit for a new data centre in Feluy.",
+   "summary": "The Walloon government has refused the building permit for a new Google data centre in Feluy, Hainaut. The US tech giant had planned to invest billions of euros in the site, its third in Wallonia.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Data centre permits are only loosely related to the energy profile.",
+   "tags": [
+    "data centres",
+    "permits",
+    "wallonia"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708878"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "2a5c45a74074"
+  },
+  {
+   "title": "Flemish municipalities join Antwerp alliance for waste incineration",
+   "headline": "Several Flemish-Brabant municipalities are joining an Antwerp initiative to process household residual waste together.",
+   "summary": "A group of municipalities in Flemish Brabant is joining an Antwerp initiative to process residual waste from their citizens jointly. The cooperation could lead to a new large waste incineration plant in the region.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Waste incineration is peripheral to the energy and climate profile.",
+   "tags": [
+    "waste incineration",
+    "flemish brabant"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708853"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "a3475f526a1b"
+  },
+  {
+   "title": "US ambassador seeks to replace Russian gas at Zeebrugge but warns of Russian counter-moves",
+   "headline": "US ambassador wants US gas to replace Russian LNG at Zeebrugge, warning Russia may try to evade sanctions.",
+   "summary": "Ahead of the upcoming ban on Russian LNG, several players are preparing to take over the freed-up import capacity at Zeebrugge. The US ambassador warns that Russia is still trying to circumvent the sanctions at the last moment.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches gas infrastructure and LNG interests closely.",
+   "tags": [
+    "lng",
+    "zeebrugge",
+    "gas supply"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708865"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "643da634747c"
+  },
+  {
+   "title": "Fluvius: 12 zones in Flanders where the grid reaches its limits",
+   "headline": "Fluvius reports 12 zones in Flanders where the electricity grid is reaching its operating limits.",
+   "summary": "Fluvius told a hearing in the Flemish Parliament that 12 zones in Flanders have grid stations of Elia, the high-voltage grid operator, exceeding operating thresholds. At some of these locations, companies' consumption may have to be limited during peak moments.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches grid expansion and grid failure interests.",
+   "tags": [
+    "grid capacity",
+    "fluvius",
+    "elia",
+    "flanders"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.oLqqy7xJq"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "b6ec72412750"
+  },
+  {
+   "title": "Zutendaal to host energy hill water battery by C-Ground",
+   "headline": "C-Ground will build a gravity-based water battery in Zutendaal, ready in two years.",
+   "summary": "Company C-Ground is building an energy hill in Zutendaal that is due to be ready in two years. It will work as a large water battery, pumping water up and letting it flow down again to store and release energy, on the same principle as the pumped-storage plant in Coo.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Energy storage is relevant, though it is a local project.",
+   "tags": [
+    "energy storage",
+    "pumped storage",
+    "limburg"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.M9mm15kvB"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "5140ee5efb92"
+  },
+  {
+   "title": "Steam tunnel under Scheldt carries Indaver waste heat to Evonik",
+   "headline": "A new tunnel under the Scheldt now carries waste heat from Indaver to chemical company Evonik.",
+   "summary": "In the port of Antwerp, steam now flows through a new tunnel under the Scheldt, carrying waste heat from waste incinerator Indaver in Doel to chemical company Evonik on the right bank. Evonik uses less natural gas as a result and emits roughly half as much CO2. The official start was given today.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Industrial heat reuse and gas reduction match high-temperature heat interest.",
+   "tags": [
+    "industrial heat",
+    "waste heat",
+    "natural gas",
+    "antwerp"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.7nXXyPRNP"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "72514ba2f5ba"
+  },
+  {
+   "title": "Flemish government permits 220-metre wind turbine in Pajottegem",
+   "headline": "Flemish government grants permit for a 220-metre wind turbine in Pajottegem; the municipality will appeal.",
+   "summary": "The Flemish government has granted a permit for a wind turbine in Sint-Pieters-Kapelle, Pajottegem. The 220-metre turbine should supply enough power for around 5,400 households. The municipality plans to appeal the decision.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Renewable generation is relevant, but this is a local permit dispute.",
+   "tags": [
+    "wind energy",
+    "permits",
+    "flanders"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.8epp7aw7G"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "cccd5f18539a"
+  },
+  {
+   "title": "Belgian nuclear restart ultimatum likely to be postponed",
+   "headline": "The December deadline for Belgian nuclear restart Heads of Terms will probably be postponed.",
+   "summary": "The government may have to postpone its target of concluding the Heads of Terms for restarting Belgian nuclear power. The target date had been set for 12 December.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches nuclear expansion and phase-out interests.",
+   "tags": [
+    "nuclear",
+    "policy",
+    "restart"
+   ],
+   "published": "2026-12-08",
+   "sources": [
+    {
+     "name": "La Libre",
+     "url": "https://www.lalibre.be/economie/conjoncture/2026/12/08/reprise-du-nucleaire-belge-le-gouvernement-pret-a-revoir-une-nouvelle-fois-son-calendrier-6WWLA7XZSNFDVCJKFBVFMEFNBQ/"
+    }
+   ],
+   "category": "be",
+   "via": "search",
+   "id": "90a3eeb7b8e3"
+  }
+ ],
+ "generated_at": "2026-12-10T05:09:11+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 41080,
+  "output_tokens": 9766,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.070844
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 4,
+   "kept": 4,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [
+  "FPS Economy news: <urlopen error [Errno 101] Network is unreachable>"
+ ],
+ "profile_set": true
+}
