@@ -1,0 +1,539 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "title": "North Seas Energy Cooperation ministers meet on regional offshore wind",
+   "headline": "Commission and North Sea ministers met to advance regional offshore wind deployment cooperation.",
+   "summary": "The European Commission and energy ministers from Denmark, Germany, the Netherlands, Belgium, France, Luxembourg, Ireland and Norway met under the North Seas Energy Cooperation format. The meeting was held under the German and Commission 2026 co-Presidency and focused on regional offshore wind deployment.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Offshore wind cooperation is only loosely related to the reader's listed topics.",
+   "tags": [
+    "offshore wind",
+    "north sea",
+    "energy cooperation"
+   ],
+   "published": "2026-12-09",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7ee49e40a371"
+  },
+  {
+   "title": "Commission announces Sirkku Juhola to climate advisory board",
+   "headline": "Sirkku Juhola has been appointed to the European Scientific Advisory Board on Climate Change.",
+   "summary": "The European Environment Agency's Management Board designated Sirkku Juhola as a member of the European Scientific Advisory Board on Climate Change. She replaces Åsa Persson and will serve for the remainder of the second mandate, 2026 to 2030.",
+   "doc_type": "other",
+   "interest": 1,
+   "interest_reason": "Appointment news on climate advisory membership is noise for this reader.",
+   "tags": [
+    "climate advisory",
+    "eea",
+    "appointments"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "European Environment Agency",
+     "url": "https://www.eea.europa.eu/en/newsroom/news/new-member-appointed-to-the-european-scientific-advisory-board-on-climate-change"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ca19cd22a4c7"
+  },
+  {
+   "title": "ACER asks for more transparency on Slovenian gas transmission tariffs",
+   "headline": "ACER says Slovenia's proposed gas transmission tariff methodology needs greater transparency.",
+   "summary": "The EU energy regulator ACER published a report assessing the proposed reference price methodology for Slovenian gas transmission tariffs. The assessment checks compliance with the EU Network Code on Harmonised Transmission Tariff Structures (NC TAR). ACER calls for greater transparency in the proposal.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Gas infrastructure tariffs match the reader's gas infrastructure and grid tariff interests.",
+   "tags": [
+    "gas tariffs",
+    "slovenia",
+    "acer"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "ACER",
+     "url": "https://www.acer.europa.eu/%3Ca%20href%3D%22/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology%22%20hreflang%3D%22en%22%3EACER%20calls%20for%20greater%20transparency%20in%20the%20proposed%20Slovenian%20gas%20transmission%20tariff%20methodology%3C/a%3E"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "d70140e94777"
+  },
+  {
+   "title": "Council agrees position on network charges",
+   "headline": "The Council has agreed its negotiating position on a regulation on electricity network charges.",
+   "summary": "The Council agreed its negotiating position on the proposed regulation on network charges. The aim is to reduce system costs and foster electrification and digitalisation. The position sets the basis for talks with the European Parliament.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Network charges directly match the reader's grid tariff and grid expansion interests.",
+   "tags": [
+    "network charges",
+    "electricity",
+    "council"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "23d34b33d392"
+  },
+  {
+   "title": "Council greenlights updated methane import rules",
+   "headline": "The Council has approved updated methane regulation import rules to safeguard supply security.",
+   "summary": "The Council gave its green light to updated import rules under the methane regulation. The stated goal is to safeguard security of supply. The source text is brief and gives no further detail.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Methane and gas supply rules match the reader's methane and gas interests.",
+   "tags": [
+    "methane",
+    "gas imports",
+    "security of supply"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "62f175d6f74c"
+  },
+  {
+   "title": "Ministers brace for carbon price endgame",
+   "headline": "EU ministers prepare for a late push on the carbon price debate.",
+   "summary": "Ministers are preparing to work as late as needed on the carbon price issue, according to one official. The report is a short preview of the closing phase of the discussions.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Carbon price talks directly match the reader's core EU ETS interest.",
+   "tags": [
+    "eu ets",
+    "carbon price",
+    "ministers"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/ministers-brace-for-carbon-price-endgame/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "dd17d885e6f2"
+  },
+  {
+   "title": "Brussels considers nuclear in new clean energy target",
+   "headline": "The Commission is considering including nuclear power in a new clean energy target.",
+   "summary": "The European Commission is considering including nuclear in a new clean energy target. The Commission insists it will still set a dedicated renewables target alongside it.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Nuclear and clean energy target policy matches the reader's nuclear interest.",
+   "tags": [
+    "nuclear",
+    "clean energy target",
+    "renewables"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-moots-including-nuclear-in-new-clean-energy-target/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "865e706d7b1d"
+  },
+  {
+   "title": "EU ministers set to reject Brussels power plan",
+   "headline": "EU ministers are expected to reject a Commission power plan over the renewables target.",
+   "summary": "A newsletter reports that EU ministers are set to reject Brussels' power plan. Topics include the renewables target, biomass rules and clean jet fuel.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Power plan and renewables target debate relates to the reader's energy policy interests.",
+   "tags": [
+    "power plan",
+    "renewables target",
+    "biomass"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/voltage-eu-ministers-to-reject-brussels-power-plan/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "78fd80d81944"
+  },
+  {
+   "title": "Environment Council preview for 11 December",
+   "headline": "The Council has published its agenda for the Environment Council meeting on 11 December.",
+   "summary": "The Council published a media advisory for the Environment Council of 11 December 2026. It lists the main agenda items, approximate timing, public sessions and press opportunities.",
+   "doc_type": "other",
+   "interest": 3,
+   "interest_reason": "Environment Council agenda is neutral, useful for tracking ETS and energy items.",
+   "tags": [
+    "environment council",
+    "agenda"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Council of the EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/media-advisory-environment-council-of-11-december-2026/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1c9aa69f8aa0"
+  },
+  {
+   "title": "Politico op-ed calls for stronger carbon market",
+   "headline": "An op-ed argues the ongoing ETS review should strengthen competitiveness and resilience.",
+   "summary": "An opinion piece argues that the ongoing ETS review is a chance to strengthen competitiveness and resilience. It says a predictable carbon market drives investment, industrial modernisation, electrification and energy security.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Opinion on the ETS review matches the reader's EU ETS revision interest.",
+   "tags": [
+    "eu ets",
+    "ets review",
+    "carbon market"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "912c7b9a9a40"
+  },
+  {
+   "title": "US gas plant with carbon capture gets final investment decision",
+   "headline": "An Illinois gas heat and power plant with carbon capture has received final investment approval.",
+   "summary": "An Illinois natural gas heat and power plant able to capture and store up to 2 million tonnes of CO2 per year has received a final investment decision. It is described as the first US gas plant with carbon capture to reach this stage.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Gas plant carbon capture is outside Europe but touches gas and carbon capture interests.",
+   "tags": [
+    "carbon capture",
+    "gas plant",
+    "usa"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/580549/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "47943c29c903"
+  },
+  {
+   "title": "California and Washington carbon allowance prices move",
+   "headline": "California allowances rose slightly to around $33 while Washington allowances dipped after the Q4 auction.",
+   "summary": "California Carbon Allowances edged up to around $33, while Washington Carbon Allowances dipped towards California-Quebec levels after the Q4 auction. Markets are anticipating a planned operational linkage in 2027.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "North American carbon prices are outside the EU ETS focus of the reader.",
+   "tags": [
+    "carbon prices",
+    "california",
+    "washington"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/580473/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "d1481397609d"
+  },
+  {
+   "title": "Bundestag passes EEG reform and grid connection package",
+   "headline": "The Bundestag has passed the renewable energy law reform and the grid package before year-end.",
+   "summary": "The Bundestag approved the revised Renewable Energy Sources Act (EEG) and the contested grid connection package with the votes of the governing coalition. Economy Minister Katherina Reiche had to make several concessions, according to reports. Federal Environment Minister Carsten Schneider welcomed the decision as good news for climate, the economy and domestic jobs.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Core renewables and grid expansion policy matching the reader's grid and energy interests",
+   "tags": [
+    "eeg",
+    "grid expansion",
+    "renewables",
+    "legislation"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/10/bundestag-stimmt-eeg-novelle-und-netzanschlusspaket-zu/"
+    },
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/bundesumweltminister-carsten-schneider-zum-energie-paket"
+    },
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-erneuerbare-energien-bundestag-beschliesst-neue-regeln-fur-wind-und-solarstrom-16392883.html"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundestag-beschliesst-eeg-so-sieht-der-kompromiss-zum-erneuerbaren-ausbau-aus-201758960.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d7444e4a4b9b"
+  },
+  {
+   "title": "Bundesnetzagentur confirms grid development plan with reservations",
+   "headline": "The regulator confirmed the transmission grid plan for 2037 to 2045 but asked for improved proposals.",
+   "summary": "The Bundesnetzagentur has confirmed the electricity grid development plan prepared by the four transmission system operators for 2037 to 2045. The regulator raised several objections and expects revised proposals. Its president said the confirmation allows lawmakers to supplement the Federal Requirements Plan.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Grid expansion is a followed topic; long-term transmission planning matters",
+   "tags": [
+    "grid expansion",
+    "transmission",
+    "bundesnetzagentur"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/10/bundesnetzagentur-bestaetigt-netzentwicklungsplan-strom-und-meldet-verbesserungsbedarf-an/"
+    },
+    {
+     "name": "Bundesnetzagentur",
+     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4fff4fd059d4"
+  },
+  {
+   "title": "Battery grid connection commitments allocated to developers",
+   "headline": "Four developers have secured large shares of 12.4 GW of grid connection commitments for batteries.",
+   "summary": "Terra One, Mirai Power, Greentech and Aukera have secured large shares of the 12.4 gigawatts of grid connection commitments for battery storage. Developers for 6.45 gigawatts of new battery storage in the transmission grid are now known.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Grid connection and storage build-out is relevant but not a core followed topic",
+   "tags": [
+    "battery storage",
+    "grid connection",
+    "transmission"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/10/terra-one-mirai-power-greentech-und-aukera-sichern-sich-grosse-anteile-an-den-124-gigawatt-netzanschlusszusagen-fuer-batteriespeicher/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9870874e8ecc"
+  },
+  {
+   "title": "Bundesnetzagentur consults on draft hydrogen network rules",
+   "headline": "The regulator has opened consultation on its draft determination for hydrogen networks.",
+   "summary": "The Bundesnetzagentur has put its draft determination on hydrogen networks out for consultation. Further details were not included in the candidate text.",
+   "doc_type": "consultation",
+   "interest": 4,
+   "interest_reason": "Hydrogen infrastructure is a followed topic, so regulatory drafts are useful",
+   "tags": [
+    "hydrogen",
+    "hydrogen networks",
+    "regulation"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "Bundesnetzagentur",
+     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "529ee7208271"
+  },
+  {
+   "title": "Stiebel Eltron launches R290 heat pump for indoor installation",
+   "headline": "Stiebel Eltron's new air-to-water heat pump with R290 refrigerant can now be installed in basements.",
+   "summary": "Stiebel Eltron has introduced new air-to-water monoblock heat pumps with 5 and 7 kilowatt output that use the refrigerant R290. A new safety concept allows the units to be placed in basements, despite the higher safety requirements for R290 systems.",
+   "doc_type": "press_release",
+   "interest": 4,
+   "interest_reason": "Heat pumps in the residential sector are a followed topic",
+   "tags": [
+    "heat pumps",
+    "r290",
+    "residential heating"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/10/neue-luft-wasser-heizungswaermepumpe-mit-r290-fuer-innenaufstellung-von-stiebel-eltron/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "bea696196641"
+  },
+  {
+   "title": "Agora Energiewende study on electrifying heating and cars",
+   "headline": "Agora Energiewende calls for expanding the heat pump and electric car trend and easing the switch for all.",
+   "summary": "Agora Energiewende has published a study recommending that the trend toward heat pumps and electric cars be expanded and that switching be made easier for everyone. A companion publication looks at how electrification pays off at home. Only the titles were available in the candidate text.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Heat pump adoption in homes matches the reader's residential heat pump interest",
+   "tags": [
+    "heat pumps",
+    "electrification",
+    "agora energiewende"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "Agora Energiewende news",
+     "url": "https://www.agora-energiewende.de/aktuelles/agora-studie-trend-zu-waermepumpen-und-e-pkw-ausbauen-und-umstieg-fuer-alle-erleichtern"
+    },
+    {
+     "name": "Agora Energiewende publications",
+     "url": "https://www.agora-energiewende.de/publikationen/wie-sich-die-elektrifizierung-zu-hause-rechnet"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "684b3cf88ee1"
+  },
+  {
+   "title": "Potsdam rooftop solar projects stalled by heritage and grid rules",
+   "headline": "Cooperatives in Potsdam report that rooftop solar projects are blocked by heritage and grid operator issues.",
+   "summary": "Cooperative representatives described their difficulties with the heritage protection authority and the municipal utility grid company during a session of the main committee in Potsdam. The mayor intends to mediate between the parties.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Local heat transition obstacles are somewhat relevant to the reader's interests",
+   "tags": [
+    "rooftop solar",
+    "heat transition",
+    "potsdam"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/potsdam/landeshauptstadt/burokratische-blockaden-bei-der-warmewende-warum-viele-dach-solaranlagen-in-potsdam-bisher-scheitern-16389859.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "60ce2ecd0108"
+  },
+  {
+   "title": "EU names inverters as priority supply chain risk",
+   "headline": "The European Commission has named solar and battery inverters as supply chains needing faster action.",
+   "summary": "Under its new DiversifyEU package, the European Commission has named inverters as one of two supply chains where faster action is needed. It cited dependence of 80 percent for photovoltaic inverters and 60 percent for battery storage inverters.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Supply chain dependence touches energy infrastructure, a moderate interest",
+   "tags": [
+    "inverters",
+    "eu policy",
+    "supply chain"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/10/eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "f29cc060707c"
+  },
+  {
+   "title": "Ground source or air source heat pumps: which is cheaper long term",
+   "headline": "An analysis weighs whether ground source or air source heat pumps are cheaper over the long term.",
+   "summary": "A heise analysis compares ground source and air source heat pumps. It concludes that ground heat is the more elegant solution while air heat is cheaper, though edge scenarios exist where ground heat can be cheaper in the long run.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Heat pump economics relate to the reader's residential heat pump interest",
+   "tags": [
+    "heat pumps",
+    "geothermal",
+    "costs"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/hintergrund/Erdwaerme-oder-Luftwaerme-Welche-Waermepumpe-langfristig-guenstiger-ist-11547567.html?wt_mc=rss.red.ho.themen.energie.beitrag_plus.beitrag_plus"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "78b236c0fee0"
+  }
+ ],
+ "generated_at": "2026-12-11T05:09:08+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 14133,
+  "output_tokens": 5514,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.00417
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
