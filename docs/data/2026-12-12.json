@@ -1,0 +1,642 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "title": "Commission Selects Eight Solar Projects for €38.2 Million Under RENEWFM",
+   "headline": "The Commission has picked eight solar projects in Finland and Bulgaria for €38.2 million in EU funding.",
+   "summary": "The European Commission has selected eight solar photovoltaic projects under the 2026 call of the EU Renewable Energy Financing Mechanism (RENEWFM). The projects are located in Finland and Bulgaria and receive a combined €38.2 million.",
+   "doc_type": "press_release",
+   "interest": 3,
+   "interest_reason": "Renewable financing, only loosely tied to the reader's listed topics",
+   "tags": [
+    "solar",
+    "renewable finance",
+    "eu funding"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "8f82b3294e82"
+  },
+  {
+   "title": "Revised Ambient Air Quality Directive Enters Into Application",
+   "headline": "Tougher EU air pollution limits and wider citizen rights to clean air now apply.",
+   "summary": "The revised Ambient Air Quality Directive has entered into application. It sets stricter limits for pollutants and expands citizens' rights to clean air.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Air quality rules fall outside the reader's energy and ETS focus",
+   "tags": [
+    "air quality",
+    "environment law"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/stricter-eu-air-quality-rules-take-effect-cut-pollution-2026-12-11_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "6d2c731e6e09"
+  },
+  {
+   "title": "EEA Finds Mixed Progress Towards 2030 Environment Goals",
+   "headline": "The EEA says the EU is progressing on some 2030 environment goals but is likely off track for most.",
+   "summary": "The European Environment Agency published its annual assessment of progress towards the 2030 objectives of the 8th Environment Action Programme. The outlook is unchanged from last year for all indicators, and the agency says faster implementation, sufficient investment and additional measures are needed.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "General environmental assessment, not a core reader topic",
+   "tags": [
+    "environment targets",
+    "eea",
+    "assessment"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/2030-environmental-goals-remain-work-progress-2026-12-11_en"
+    },
+    {
+     "name": "European Environment Agency",
+     "url": "https://www.eea.europa.eu/en/newsroom/news/eu-makes-some-progress-towards-2030-environment-goals-but-overall-outlook-remains-challenging"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "957e623dfd67"
+  },
+  {
+   "title": "Commission Opens New EUDR Repositories for Firms",
+   "headline": "The Commission has opened new repositories to help firms prepare for the EU deforestation rules.",
+   "summary": "The European Commission opened new EUDR repositories to support compliance and trade ahead of the EU Deforestation Regulation's application at the end of the year.",
+   "doc_type": "press_release",
+   "interest": 1,
+   "interest_reason": "Deforestation compliance is outside the reader's profile",
+   "tags": [
+    "deforestation",
+    "compliance"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "405026e2209b"
+  },
+  {
+   "title": "Commission Publishes Allocation Report for NGEU Green Bonds",
+   "headline": "The Commission has published questions and answers on its NGEU green bond allocation and impact report.",
+   "summary": "The European Commission published questions and answers accompanying its NGEU Green Bonds allocation and impact report. The document explains how green bonds finance climate and environmental action.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Green finance context, weakly related to the reader's profile",
+   "tags": [
+    "green bonds",
+    "eu finance"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2811"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "22c984b84a36"
+  },
+  {
+   "title": "Commission Authorises Export of Stocks of Fluorinated Heat Pumps",
+   "headline": "The Commission has authorised exports of certain stocks of stationary heat pumps containing F-gases.",
+   "summary": "Commission Implementing Decision 2026/2702 authorises the export of certain stocks of stationary heat pumps containing fluorinated greenhouse gases, under Article 22(4) of the F-gas Regulation. The decision was adopted on 10 December 2026.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Heat pumps are on the profile, though this is a narrow export decision",
+   "tags": [
+    "heat pumps",
+    "f-gases",
+    "export"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2702"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "15fa211ba2ed"
+  },
+  {
+   "title": "Carbon Prices and Free Allocation in California and the US",
+   "headline": "California cuts free allowances for utilities and US carbon market positions shift in the latest data.",
+   "summary": "California's regulator ARB released data showing electrical distribution utilities will receive 20 million fewer no-cost allowances in 2027 than the year before. The CFTC also reported that producers extended net shorts in California allowances while narrowing them in RGGI allowances.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "US carbon markets, outside the EU ETS focus",
+   "tags": [
+    "california",
+    "carbon markets",
+    "allowances"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/581085/"
+    },
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/580925/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "79ea72147b49"
+  },
+  {
+   "title": "Dublin Talks Hinge on Breakout Groups for ETS Deal",
+   "headline": "Negotiators in Dublin are relying on five regional groups to decide whether an ETS deal is possible.",
+   "summary": "According to Euractiv, officials are preparing for a long night of carbon price talks in Dublin, where five regional groups will decide whether a deal on the EU Emissions Trading System is in reach. Ministers are also pushing back on reopening ETS 2 in the carbon price endgame.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's ETS1 and ETS2 price interest",
+   "tags": [
+    "eu ets",
+    "ets2",
+    "carbon price"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/exclusive-dublin-bets-on-breakout-groups-to-clinch-carbon-price-deal/"
+    },
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/ministers-push-back-on-reopening-ets-2-in-carbon-price-endgame/"
+    },
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/voltage-carbon-market-talks-crunch-time/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "28c61510b6e3"
+  },
+  {
+   "title": "Sandbag Analysis Finds Primary Steelmakers Gain Most From ETS Changes",
+   "headline": "A Sandbag analysis says primary steelmakers stand to benefit most from proposed EU ETS amendments.",
+   "summary": "Sandbag analysed the proposed EU ETS amendments and found that primary steelmakers stand to benefit the most. The analysis focuses on who gains under the proposed changes.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Proposed ETS amendments match the reader's ETS1 revisions interest",
+   "tags": [
+    "eu ets",
+    "steel",
+    "analysis"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Sandbag",
+     "url": "https://sandbag.be/2026/12/11/eu-ets-amendments-the-winners-steel-it-all/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "b06bd6b56c18"
+  },
+  {
+   "title": "Zinc Five plans battery production in Finland",
+   "headline": "US nickel-zinc battery maker Zinc Five plans European production with contract manufacturer Hanza.",
+   "summary": "Zinc Five, a US provider of nickel-zinc battery systems, plans to set up manufacturing in Finland together with contract manufacturer Hanza. Sales, logistics and customer service for Europe will be coordinated from its European headquarters in Munich.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Battery storage is adjacent to profile topics but not core.",
+   "tags": [
+    "battery storage",
+    "manufacturing",
+    "europe"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/11/zinc-five-will-produktion-und-vertrieb-von-batteriespeichern-in-europa-staerken/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c62678e7c938"
+  },
+  {
+   "title": "Bidirectional EVs face hurdles combining arbitrage with solar",
+   "headline": "Bidirectional electric cars already earn money on power markets, but not alongside rooftop solar yet.",
+   "summary": "Trading with bidirectional vehicles on the electricity market already brings financial benefits to EV owners, but not to those who also have a photovoltaic system. Combining arbitrage with feeding in solar power requires first implementing the market integration rules for storage and charging points (MiSpeL).",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Peripheral to profile; storage and grid rules only loosely relevant.",
+   "tags": [
+    "electric vehicles",
+    "storage",
+    "market rules"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/11/e-auto-mit-stromtarif-und-handelsbonus/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "bfa2a896bc7d"
+  },
+  {
+   "title": "Countdown for battery investments with grandfathering",
+   "headline": "Large battery projects face a deadline for final investment decisions, with key questions still open.",
+   "summary": "The countdown to meet requirements for the final investment decision (FID) on large battery storage projects is running. Many questions remain open and are expected to be answered only once the new general grid fee system for electricity (AgNes) is published, according to lawyer Christof Aha of Advant Beiten.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Touches grid fees and AgNes reform, both followed closely.",
+   "tags": [
+    "battery storage",
+    "grid fees",
+    "agnes"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/11/finaler-countdown-fuer-batterie-investitionen-mit-bestandsschutz/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "30a3a73c2442"
+  },
+  {
+   "title": "BESS-as-a-Service as financing model for co-location",
+   "headline": "A service model could shift battery risk onto providers at solar and wind sites.",
+   "summary": "The bottleneck for batteries at solar and wind parks is usually who bears investment, operation and spare-parts risk over 10 to 15 years rather than the technology itself. BESS-as-a-Service moves these burdens to the provider and can make an existing grid connection valuable, provided contract quality and revenue allocation are right.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Commercial model commentary; limited relevance to core topics.",
+   "tags": [
+    "battery storage",
+    "financing",
+    "co-location"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/11/bess-as-a-service-als-finanzierungsmodell-fuer-co-location-und-repowering/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "684e0c405f7c"
+  },
+  {
+   "title": "Uniper and Flower sign virtual FPA for 96 MW storage",
+   "headline": "Uniper and Flower agree a seven-year virtual tolling deal for 96 MW of battery capacity from April 2028.",
+   "summary": "Uniper and Flower have signed a virtual FPA to use flexibility from Flower's battery storage in Germany. The contract runs for seven years and starts in April 2028.",
+   "doc_type": "press_release",
+   "interest": 3,
+   "interest_reason": "Battery flexibility deal; relevant to storage but modest in scope.",
+   "tags": [
+    "battery storage",
+    "power purchase",
+    "flexibility"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/11/uniper-und-flower-unterzeichnen-virtuellen-fpa-fuer-96-megawatt-speicherleistung/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0124e442d640"
+  },
+  {
+   "title": "Voltfang and GAIA plan co-located storage for 500 MW solar",
+   "headline": "Voltfang and GAIA plan to add batteries to 500 MW of solar capacity and wind parks.",
+   "summary": "The two companies want to equip existing and planned solar parks with battery storage. Co-location at wind farms and stand-alone storage are also planned.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Storage and co-location projects are moderately relevant.",
+   "tags": [
+    "battery storage",
+    "solar",
+    "co-location"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/11/voltfang-und-gaia-planen-co-location-batteriespeicher-fuer-500-megawatt-photovoltaik-leistung/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "ee787819a164"
+  },
+  {
+   "title": "Ziehl relays help commercial solar under grid limits",
+   "headline": "Ziehl's new energy flow relays allow more commercial solar on constrained grid connections.",
+   "summary": "Ziehl's energy flow relays monitor feed-in power at the grid connection point and can trigger rapid shutdown when an agreed limit is exceeded. The new generation also suits medium-voltage systems and needs no costly certification.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Product promotion with limited policy or market substance.",
+   "tags": [
+    "solar",
+    "grid connection",
+    "equipment"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/11/pv-magazine-highlight-top-innovation-fuer-ziehl-mehr-gewerbe-photovoltaik-am-begrenzten-netzanschluss/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "ccf1c958eff1"
+  },
+  {
+   "title": "Ifo study finds industrial decline in 108 German regions",
+   "headline": "Ifo study finds industry has permanently lost importance in 108 of roughly 400 German districts.",
+   "summary": "A Ifo study finds that industry has permanently lost significance in 108 of about 400 districts, while gaining in some southern and northern regions. Energy-intensive sectors face particular international pressure.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Energy-intensive industry pressure is somewhat relevant to industrial decarbonisation.",
+   "tags": [
+    "industry",
+    "regional economy",
+    "energy-intensive"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-strukturwandel-ifo-studie-industrie-schrumpft-in-108-regionen-dauerhaft-16396146.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7a7d3329e4ef"
+  },
+  {
+   "title": "Environment minister Schneider calls for ETS exemptions",
+   "headline": "Environment Minister Schneider wants exemptions for some companies under the emissions trading system.",
+   "summary": "Environment Minister Schneider wants to secure both climate protection and industrial jobs and is calling for exemptions from emissions trading for some companies. The report questions why such exceptions are being requested.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly on EU ETS reform, a must-follow topic in the profile.",
+   "tags": [
+    "emissions trading",
+    "ets",
+    "industry policy"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-klimaschutz-umweltminister-schneider-fur-ausnahmen-beim-emissionshandel-16394624.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7b30a6797fbe"
+  },
+  {
+   "title": "Heating and PV rules for 2027 homeowners",
+   "headline": "Homeowners face new subsidy rules, rising gas prices and lower electricity tax in 2027.",
+   "summary": "Heise outlines what 2027 brings for households, including new funding rules, rising gas prices, a lower electricity tax and more clarity for PV operators. The article covers heat pumps, PV systems and gas heating.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Heat pumps and gas prices match profile interests closely.",
+   "tags": [
+    "heat pumps",
+    "gas prices",
+    "subsidies"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/ratgeber/Waermepumpe-PV-Anlage-Gasheizung-Was-2027-auf-Hausbesitzer-zukommt-11547892.html?wt_mc=rss.red.ho.themen.energie.beitrag_plus.beitrag_plus"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "58b563dc5477"
+  },
+  {
+   "title": "Texas data centres could triple power demand by 2032",
+   "headline": "Texas could see electricity demand triple by 2032 as data centre expansion accelerates.",
+   "summary": "Data centre expansion could triple Texas's electricity demand by 2032. A review found that 18 projects failed.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Foreign market; only loosely connected to German grid topics.",
+   "tags": [
+    "data centres",
+    "electricity demand",
+    "texas"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "abe5d1245cda"
+  },
+  {
+   "title": "Electricity prices rising: consumer tips",
+   "headline": "Many suppliers are raising electricity prices, and Spiegel outlines how consumers can respond.",
+   "summary": "Many suppliers are raising their electricity prices per kilowatt hour. The article offers tips on how consumers can respond and save, and asks what has become of the electricity tax cut.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Electricity prices are relevant, but the piece is consumer advice.",
+   "tags": [
+    "electricity prices",
+    "consumers",
+    "electricity tax"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/service/strompreis-ihre-kosten-steigen-tipps-fuer-verbraucher-a-b9e8b5d0-bafc-4193-8799-a8eb6ccabf0e#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "38a8fd9cb952"
+  },
+  {
+   "title": "Germany misses EU air quality deadline",
+   "headline": "Germany let the December 11 deadline for adopting new EU air pollutant limits pass.",
+   "summary": "From 2030, new EU limits for air pollutants apply to protect health. Germany should have adopted them by 11 December but let the deadline pass, according to FAZ.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Environmental regulation with EU implementation, but outside core profile.",
+   "tags": [
+    "air quality",
+    "eu regulation",
+    "environment"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wissen/erde-klima/neue-grenzwerte-fuer-luftschadstoffe-deutschland-hinkt-hinterher-accg-201760270.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "3df3ddd31744"
+  },
+  {
+   "title": "Government pushes for quick deal with Engie on nuclear plants",
+   "headline": "Prime Minister Bart De Wever wants a decision on Engie's nuclear plant takeover before Saturday's deadline.",
+   "summary": "Prime Minister Bart De Wever is pressing for a swift agreement with Engie on taking over Electrabel's old nuclear reactors, and does not want the decision postponed again. The deadline falls on Saturday, and broad support from the business community backs a quick deal. Negotiations are also drawing attention in the wider political debate.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Core nuclear expansion topic in the reader's profile; deadline is imminent.",
+   "tags": [
+    "nuclear",
+    "engie",
+    "belgium",
+    "electrabel"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709172"
+    },
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10709204"
+    },
+    {
+     "name": "Knack",
+     "url": "https://www.knack.be/nieuws/belgie/politiek/bouchez-maakt-de-wever-belachelijk-in-de-zaak-verlinden-en-marine-le-pen-wil-eigen-stroom-eerst-beluister-de-podcast-tussen-wetstraat-en-wall-street/"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "290bf498e35d"
+  },
+  {
+   "title": "Netherlands picks Terneuzen for new nuclear plants near Belgian border",
+   "headline": "The Dutch government selects Terneuzen for two new nuclear plants, prompting Flemish municipalities to seek consultation.",
+   "summary": "The Dutch government has designated Terneuzen in Zeeuws-Vlaanderen as the site for new nuclear plants, about 10 kilometres from the Belgian border. Flemish municipalities want to be involved in further steps and see job opportunities alongside safety questions, while the North Sea Port harbour authority welcomes the plans if prosperity and liveability are considered. France, meanwhile, is moving ahead with several sites, including Dunkirk.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Nuclear expansion is a followed topic, with cross-border implications for Belgium.",
+   "tags": [
+    "nuclear",
+    "netherlands",
+    "france",
+    "cross-border"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709147"
+    },
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.11p4qBdNn"
+    },
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.vLlDkDLEN"
+    },
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.3BwW5jXQ5"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "119d1dc71b38"
+  },
+  {
+   "title": "Belgian gas storage far below recent average in winter",
+   "headline": "Belgian gas storage is only 59 percent full, well below its 15-year average during the winter period.",
+   "summary": "Gas stocks in Belgium stand at 59 percent of total capacity in the middle of winter, a level far below the average of the last 15 years. The report notes that tension remains high on gas markets.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Gas storage is a followed topic and the figures signal supply tightness.",
+   "tags": [
+    "gas storage",
+    "gas markets",
+    "winter supply"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10708754"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "a92ab70d8817"
+  }
+ ],
+ "generated_at": "2026-12-12T05:08:05+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 14632,
+  "output_tokens": 6622,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.004775
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
