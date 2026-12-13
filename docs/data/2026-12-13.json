@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "title": "New Zealand Recognises Cercarbono Under Voluntary Carbon Market Framework",
+   "headline": "New Zealand's government has recognised the Cercarbono standard under its voluntary carbon market integrity framework.",
+   "summary": "The New Zealand government has recognised the carbon certification standard Cercarbono under its voluntary market integrity framework, according to a Friday announcement. The move gives the standard formal standing within the country's domestic voluntary carbon market.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Outside EU scope; voluntary carbon markets are only loosely related to the reader's ETS interest.",
+   "tags": [
+    "voluntary carbon market",
+    "new zealand",
+    "carbon credits"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/580941/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "bc6eafcc24e4"
+  },
+  {
+   "title": "Lottery-Based Carbon Rebates Halve Costs but Lose Behavioural Impact",
+   "headline": "A study finds lottery-paid carbon pricing rebates cut expected spending by over half but weaken the effect on consumption.",
+   "summary": "Research published on Friday finds that paying carbon pricing rebates by lottery instead of guaranteeing them keeps much of their effect on consumption. Expected spending falls by more than half, but the behavioural impact does not match that of a guaranteed payment.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Relevant to carbon pricing design and ETS revenue recycling, though a general research item.",
+   "tags": [
+    "carbon pricing",
+    "rebates",
+    "consumer behaviour"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/580950/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1e0fb0184faa"
+  },
+  {
+   "title": "EU Carbon Price Reform Talks Collapse Amid Blocking Minority",
+   "headline": "Efforts to reach a compromise on the EU carbon price reform have ended in acrimony after a blocking minority held firm.",
+   "summary": "Talks on reforming the EU carbon price mechanism broke down after efforts to forge a compromise ended in acrimony. A blocking minority of member states held firm against the proposed deal.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly concerns ETS1 revisions, a core topic in the reader's profile.",
+   "tags": [
+    "eu ets",
+    "carbon price",
+    "ets reform"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/eu-carbon-price-reform-endgame-talks-break-down/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cca022f1208f"
+  },
+  {
+   "title": "Doubts grow over lasting effect of electricity tax cut",
+   "headline": "Experts doubt the planned electricity tax cut will lower power bills for consumers in the long run.",
+   "summary": "Tagesschau reports that experts question whether the planned reduction in the electricity tax (Stromsteuer) will provide lasting relief for consumers. The article argues that security of supply carries its own cost and asks whether cheaper alternatives exist. The piece is written by Jörg Hommer.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Electricity prices are relevant, but the item is a general consumer-focused piece.",
+   "tags": [
+    "electricity tax",
+    "electricity prices",
+    "consumers"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "f90a56a1e636"
+  },
+  {
+   "title": "German states want to revisit 2 percent wind area target",
+   "headline": "Several German states push to reopen the federal target of designating 2 percent of land for wind power.",
+   "summary": "Tagesspiegel reports that the federal government's goal of designating two percent of Germany's land area for wind turbines by the end of 2032 faces opposition from the federal states. The states want the target placed under review. The dispute concerns how land is allocated for onshore wind expansion.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Wind expansion policy is adjacent to the profile but not a listed core topic.",
+   "tags": [
+    "wind power",
+    "onshore wind",
+    "land use",
+    "federal states"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-flachenziel-lander-wollen-windkraft-ziel-fix-auf-den-prufstand-stellen-16400774.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4fdc19ca6311"
+  },
+  {
+   "title": "Nuclear plant takeover talks with Engie extended to June 2027",
+   "headline": "Talks on the state taking over Belgium's nuclear plants from Engie are extended to 30 June 2027.",
+   "summary": "The caretaker federal government and Engie have extended the deadline for reaching an agreement on the state's takeover of the Belgian nuclear power plants. A joint press release from the offices of caretaker prime minister Bart De Wever and Energy Minister Mathieu Bihet announced the new date. The extension follows the expiry of the previous deadline.",
+   "doc_type": "press_release",
+   "interest": 5,
+   "interest_reason": "Core nuclear expansion topic in the reader's profile, with ongoing Engie negotiations.",
+   "tags": [
+    "nuclear",
+    "engie",
+    "belgium"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.lOb4AjXBk"
+    },
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10709268"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "dde7bd36c511"
+  },
+  {
+   "title": "Nuclear talks with Engie may continue despite government collapse",
+   "headline": "Negotiations over a state takeover of Belgium's nuclear fleet could continue despite the government's fall.",
+   "summary": "L'Echo reports that talks with Engie on a possible takeover of the Belgian nuclear fleet by the state may carry on despite the collapse of the De Wever government. The talks have been postponed rather than broken off, according to the report.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Relevant to nuclear phase-out and plant-takeover topics the reader follows.",
+   "tags": [
+    "nuclear",
+    "government",
+    "engie"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10709268"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "4de1221a453d"
+  },
+  {
+   "title": "Elia replaces transformers at Oudenaarde substation after outages",
+   "headline": "Grid operator Elia has started replacing transformers at a high-voltage station in Oudenaarde.",
+   "summary": "Elia has begun replacing transformers at the high-voltage substation in Oudenaarde after several power cuts last summer. The outages affected about 10,000 households in the Flemish Ardennes, and three major failures were caused by a faulty transformer. Elia plans to replace all transformers there within one year.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the reader's interest in grid failures and outages.",
+   "tags": [
+    "grid",
+    "outages",
+    "elia"
+   ],
+   "published": "2026-12-12",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.ZWKpAX4QW"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "482ceb34633e"
+  }
+ ],
+ "generated_at": "2026-12-13T05:07:56+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 8518,
+  "output_tokens": 2016,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.00186
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
