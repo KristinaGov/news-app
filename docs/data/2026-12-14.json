@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "title": "Slovenia to Reinstate Carbon Tax on Fuels",
+   "headline": "Slovenia ends its temporary fuel carbon tax exemptions and restores the full levy from Tuesday.",
+   "summary": "Slovenia will reinstate its €30.85 per tonne carbon tax on petrol, diesel and heating oil from Tuesday. The move ends a series of temporary exemptions introduced earlier this year to shield households and businesses from soaring energy prices.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Carbon pricing on fuels is relevant to ETS interest, but a national tax.",
+   "tags": [
+    "carbon tax",
+    "fuel prices",
+    "slovenia"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/581197/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e8a109ca0321"
+  },
+  {
+   "title": "Slump in China's Coal-Chemical Industry Seen as Emissions Wildcard",
+   "headline": "An unexpected contraction in China's coal-chemical sector could shape the country's emissions trends.",
+   "summary": "New analysis points to an unexpected contraction in China's large coal-chemical industry. The authors see it as a key development to watch for the country's emissions trajectory.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Outside the core EU energy and ETS focus of the profile.",
+   "tags": [
+    "china",
+    "coal",
+    "emissions"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/580645/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cea62c9e858e"
+  },
+  {
+   "title": "Ukraine Needs €700 Million for Energy Aid Ahead of Winter",
+   "headline": "Ukraine needs €700 million in energy aid as it faces what may be its toughest winter yet.",
+   "summary": "In an interview, Artur Lorkowski said Ukraine needs €700 million for energy aid ahead of what he called its toughest winter yet. He argued that Russia is stepping up efforts to cause a humanitarian crisis.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Energy aid is loosely related, but not a profile topic.",
+   "tags": [
+    "ukraine",
+    "energy aid",
+    "winter"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/interview-ukraine-needs-e700m-for-energy-aid-ahead-of-toughest-winter-yet/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ba201bc2383c"
+  },
+  {
+   "title": "Meloni Torpedoes Deal on EU Carbon Market",
+   "headline": "Right-wing governments edge closer to weakening the EU Emissions Trading System, with Italy's Meloni blocking a deal.",
+   "summary": "Right-leaning governments are pushing for a much weaker Emissions Trading System, and a Friday vote showed them closer than ever to that goal. The reporting describes Italian Prime Minister Giorgia Meloni torpedoing a deal on the EU carbon market.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly about EU ETS reform, a core profile topic.",
+   "tags": [
+    "eu ets",
+    "carbon market",
+    "reform"
+   ],
+   "published": "2026-12-13",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/italy-giorgia-meloni-torpedoes-deal-on-eu-carbon-market-as-rights-anti-green-push-gains-momentum/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1cd933886f67"
+  },
+  {
+   "title": "Germany Passes Hydrogen and Low-Carbon Gas Law",
+   "headline": "The Bundestag has approved a law implementing the EU hydrogen and low-carbon gas package.",
+   "summary": "The Bundestag approved a bill implementing the EU hydrogen and low-carbon gas package. The law also sets provisions for hydrogen storage facilities and import terminals, including rules on access.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Matches hydrogen infrastructure and hydrogen storage interests in the profile.",
+   "tags": [
+    "hydrogen",
+    "gas infrastructure",
+    "regulation"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "FuelCellsWorks",
+     "url": "https://fuelcellsworks.com/2026/12/11/h2/german-bundestag-approves-bill-to-implement-eu-hydrogen-and-low-carbon-gas-package"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "094b917287a4"
+  },
+  {
+   "title": "Bundestag Considers Major Energy Law Amendments, Including Heat Planning",
+   "headline": "The Economy Ministry says the Bundestag is considering major energy law amendments, including the Heat Planning Act.",
+   "summary": "The Federal Ministry for Economic Affairs and Energy announced Bundestag consideration of major amendments to energy law. It says the proposed Heat Planning Act amendment aims to reduce bureaucratic burdens.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Relevant to heat planning and the heat pump interests in the profile.",
+   "tags": [
+    "energy law",
+    "heat planning",
+    "regulation"
+   ],
+   "published": "2026-12-11",
+   "sources": [
+    {
+     "name": "Federal Ministry for Economic Affairs and Energy (BMWE)",
+     "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "30bb1af2b66f"
+  },
+  {
+   "title": "Cyber Incident Forces UK Atomic Energy Authority to Disable Microsoft Services",
+   "headline": "The UK Atomic Energy Authority disabled some Microsoft services after a cyber incident, and says it is now under control.",
+   "summary": "The British Atomic Energy Authority, UKAEA, switched off some Microsoft services as a precaution after a cyber incident. Reports say the situation is now under control and a return to normal operation is underway.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "UK nuclear body cyber incident; not Germany-specific and only loosely tied to profile.",
+   "tags": [
+    "nuclear",
+    "cybersecurity",
+    "united kingdom"
+   ],
+   "published": "2026-12-13",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    },
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/sicherheit-cybervorfall-bei-britischer-atombehoerde-unter-kontrolle/100277378.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "201cadf8cbac"
+  },
+  {
+   "title": "States Seek Earlier Review of Wind Area Targets",
+   "headline": "German federal states want the wind power land-area target reviewed earlier than planned.",
+   "summary": "The Länder want the wind farm area target to be reviewed sooner than planned. Thuringia's minister-president has drawn criticism for sorting the population by its attitude to the area target.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Wind siting policy is adjacent to the profile but not a core interest.",
+   "tags": [
+    "wind power",
+    "land use",
+    "germany"
+   ],
+   "published": "2026-12-13",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Ministerpraesidenten-wollen-schnellere-Ueberpruefung-der-Windkraft-Flaechenziele-11558695.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "127aa73760f1"
+  },
+  {
+   "title": "Fluxys changes biomethane liquefaction services at Zeebrugge LNG Terminal",
+   "headline": "Fluxys has announced a modification to biomethane liquefaction services at the Zeebrugge LNG Terminal.",
+   "summary": "Gas infrastructure operator Fluxys announced a change to the biomethane liquefaction services offered at the Zeebrugge LNG Terminal. The announcement concerns the terminal's gas infrastructure, and the source gives few further details.",
+   "doc_type": "press_release",
+   "interest": 3,
+   "interest_reason": "Gas infrastructure is followed, but the item is thin on detail.",
+   "tags": [
+    "gas infrastructure",
+    "biomethane",
+    "lng",
+    "zeebrugge"
+   ],
+   "published": "2026-12-10",
+   "sources": [
+    {
+     "name": "Fluxys",
+     "url": "https://www.fluxys.com/en/reshuffle"
+    }
+   ],
+   "category": "be",
+   "via": "search",
+   "id": "6b1b2f189a84"
+  }
+ ],
+ "generated_at": "2026-12-14T05:08:44+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 22222,
+  "output_tokens": 3864,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.067249
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 2,
+   "kept": 2,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
