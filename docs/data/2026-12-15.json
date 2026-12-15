@@ -1,0 +1,544 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "title": "ETS Talks on Hold Until EU Budget Deal",
+   "headline": "EU carbon market talks stall as the incoming Lithuanian presidency prioritises the EU budget.",
+   "summary": "Incoming Lithuanian Council presidency wants to settle the €2 trillion EU budget question before dealing with the row over carbon pricing, according to Euractiv. The ETS negotiations are therefore on hold for now.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Directly matches the reader's EU ETS revision interest.",
+   "tags": [
+    "eu ets",
+    "carbon pricing",
+    "eu budget"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/ets-talks-on-hold-pending-eu-budget-agreement/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ee5d1992025c"
+  },
+  {
+   "title": "Circular Economy Act Proposes Export Limits on Critical Raw Materials",
+   "headline": "The Commission's Circular Economy Act would restrict exports of critical raw materials and change waste rules.",
+   "summary": "The European Commission has unveiled a Circular Economy Act aimed at reducing dependence on China by recycling more raw materials. It includes export restrictions on critical raw materials as part of broad changes to waste rules, according to Politico.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Peripheral to the reader's energy and climate focus, but relevant to supply security.",
+   "tags": [
+    "circular economy",
+    "critical raw materials",
+    "waste"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/eu-circular-economy-act-recycling-china-critical-raw-materials/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7cbeb2f61118"
+  },
+  {
+   "title": "Quebec Extends EV Subsidies by Five Years",
+   "headline": "Quebec will spend C$364 million over five years to keep subsidising electric vehicle purchases.",
+   "summary": "Quebec has extended its financial assistance programme for electric vehicles and plug-in hybrids for five more years. The government estimates the cost at some C$364 million, with higher rebates for buyers of cheaper vehicles.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Outside the EU focus and the reader's listed topics.",
+   "tags": [
+    "canada",
+    "electric vehicles",
+    "subsidies"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/581629/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "87d77f598f0d"
+  },
+  {
+   "title": "RGGI Allowance Prices Fall to Seven-Month Lows",
+   "headline": "RGGI allowance futures dropped below $37 as compliance demand slowed last week.",
+   "summary": "RGGI Allowance futures declined to their lowest levels since late April over the last week, falling below $37 on Monday. Market participants cited slowing compliance demand as the reason.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "US carbon market, outside the EU ETS focus.",
+   "tags": [
+    "rggi",
+    "carbon prices",
+    "us"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/581434/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "908c50ca7516"
+  },
+  {
+   "title": "ENTSO-E Sets Out Position on EU Public Procurement Act",
+   "headline": "ENTSO-E says EU procurement rules must speed up grid investment, with over €800 billion needed by 2050.",
+   "summary": "The European Network of Transmission System Operators for Electricity published its position on the Commission's proposed Public Procurement Act. It argues that over 800 billion EUR in transmission grid investment will be needed by 2050 for projects of pan-European relevance.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Matches the reader's grid expansion interest.",
+   "tags": [
+    "grids",
+    "procurement",
+    "transmission"
+   ],
+   "published": "2026-12-13",
+   "sources": [
+    {
+     "name": "ENTSO-E",
+     "url": "https://www.entsoe.eu/news/2026/12/14/europe-needs-public-procurement-rules-which-support-the-acceleration-of-the-energy-transition/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9456bb3b3cd5"
+  },
+  {
+   "title": "ACER Approves Amended Long-Term Transmission Rights Rules",
+   "headline": "ACER approved amended harmonised allocation rules for long-term electricity transmission rights.",
+   "summary": "The EU energy regulator ACER approved proposals from transmission system operators to amend the harmonised allocation rules for long-term electricity transmission rights and the single allocation platform requirements. It made some clarifications and revisions before approval.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Relevant market infrastructure rule, though technical.",
+   "tags": [
+    "acer",
+    "transmission rights",
+    "electricity markets"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "ACER",
+     "url": "https://www.acer.europa.eu/%3Ca%20href%3D%22/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform%22%20hreflang%3D%22en%22%3EACER%20amends%20the%20harmonised%20allocation%20rules%20and%20requirements%20for%20the%20single%20allocation%20platform%3C/a%3E"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "74ca68346dba"
+  },
+  {
+   "title": "Solar Feed-in Rules Under EEG 2027",
+   "headline": "EEG 2027 offers small rooftop solar owners a time-limited incentive for direct marketing.",
+   "summary": "A pv magazine article explains how direct marketing of photovoltaic systems under 20 kilowatts will work under the EEG 2027 renewable energy law. The temporary incentive for small rooftop systems is paired with a falling tariff in later years, even for plants already in operation. Operators who opt into subsidised direct marketing until the end of 2028 cannot switch back to the fixed feed-in tariff.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant to renewables policy but not a listed core topic.",
+   "tags": [
+    "solar",
+    "eeg",
+    "renewables policy"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/14/eeg-2027-wie-die-direktvermarktung-von-photovoltaik-anlagen-mit-weniger-als-20-kilowatt-funktioniert/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "11c2618b880b"
+  },
+  {
+   "title": "Customs Halts Solar Inverter Shipment",
+   "headline": "German customs stopped a truckload of solar inverters from Sigenergy over missing documents.",
+   "summary": "Customs authorities at Bielefeld reported that officers at the Arnsberg office halted a consignment worth 500,000 euros. The goods lacked conformity declarations and German-language operating instructions. Manufacturer Sigenergy says the documents exist in electronic form.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Supply chain enforcement, only loosely tied to the reader's topics.",
+   "tags": [
+    "solar",
+    "inverters",
+    "customs"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/14/zoll-stoppt-einfuhr-einer-lkw-ladung-von-photovoltaik-wechselrichtern/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9f92fc4c1678"
+  },
+  {
+   "title": "SPC Energy Plans Sodium-Ion Cell Factory in Germany",
+   "headline": "SPC Energy will build a German plant making cylindrical sodium-ion battery cells.",
+   "summary": "SPC Energy is investing about 130 million euros to set up industrial production of cylindrical sodium-ion battery cells in Germany. Production is due to start in the first quarter of 2028 with a capacity of roughly one gigawatt-hour.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Battery manufacturing, outside the reader's core energy topics.",
+   "tags": [
+    "batteries",
+    "sodium-ion",
+    "industry"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/14/spc-energy-baut-fertigung-zylindrischer-natrium-ionen-batteriezellen-in-deutschland-auf/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "a5fea9e3f548"
+  },
+  {
+   "title": "EEG 2027 and Grid Connection Package Go to Bundesrat",
+   "headline": "The Bundesrat is set to let the EEG 2027 and grid connection laws pass without mediation.",
+   "summary": "The committee recommendation for the Bundesrat is not to call the Mediation Committee, which would let the EEG 2027 and grid connection package pass. The recommendation also lists numerous requested changes that the federal government should take up promptly.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Grid connection and renewables law, touching grid expansion interests.",
+   "tags": [
+    "grid connection",
+    "eeg",
+    "legislation"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/14/eeg-2027-und-netzanschlusspaket-am-freitag-im-bundesrat/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b3c4139f427f"
+  },
+  {
+   "title": "Mittelstand Warns Against New Grid Fee System",
+   "headline": "Fourteen associations urge changes to the planned grid fee reform, which they say burdens SMEs.",
+   "summary": "Fourteen associations have joined forces to press for changes to the new grid fee system, known as AgNes. They argue that the current version merely redistributes grid costs onto medium-sized businesses. The same concern is raised in a separate Frankfurter Allgemeine report on 15 associations.",
+   "doc_type": "consultation",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's grid tariffs interest.",
+   "tags": [
+    "grid tariffs",
+    "industry",
+    "policy"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/14/aufruf-mittelstand-fuerchtet-nachteile-durch-agnes/"
+    },
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/netzentgeltreform-15-verbaende-warnen-vor-hoeheren-stromkosten-fuer-den-mittelstand-accg-201771440.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "599bc8f49cc6"
+  },
+  {
+   "title": "Smart Meter Rollout Quotas Criticised",
+   "headline": "A smart meter initiative says high mandatory rollout rates often look better than they are.",
+   "summary": "The initiative found a significant mismatch, especially in urban areas, where several large grid operators report rollout rates around 60 percent. Measured against their total metering points, many of these operators fall below the national average.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Grid operations, related to grid expansion interests.",
+   "tags": [
+    "smart meters",
+    "grid operators",
+    "rollout"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/14/smart-meter-initiative-hohe-quoten-beim-pflicht-rollout-sind-oft-scheinriesen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "07be85b95126"
+  },
+  {
+   "title": "Gas Storage Levels Near Record Low",
+   "headline": "German gas storage has the thinnest safety buffer ever, raising risk for southern Germany.",
+   "summary": "The safety margin in German gas supply is as small as it has ever been, according to a Frankfurter Allgemeine report. On very cold days this could become a problem for consumers in southern Germany.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Matches the reader's gas storage and infrastructure interest.",
+   "tags": [
+    "gas storage",
+    "security of supply",
+    "winter"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/gasversorgung-am-ende-des-winters-koennte-es-knapp-werden-201763874.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8b4e43f7806e"
+  },
+  {
+   "title": "Ifo Downgrades German Economic Outlook",
+   "headline": "Ifo experts now expect weaker economic growth and inflation, citing energy prices and dry weather.",
+   "summary": "The Ifo institute has become more sceptical about the German economy and inflation than in autumn, when it had raised its forecasts. Energy prices and dry weather are cited as the reasons.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Energy prices are relevant, though the focus is macroeconomic.",
+   "tags": [
+    "energy prices",
+    "economy",
+    "forecast"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-konjunktur-ifo-schlechtere-aussichten-fur-wirtschaft-und-inflation-16404427.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9e838fefe4c9"
+  },
+  {
+   "title": "Federal Environment Ministry Plans PFAS Consultation",
+   "headline": "The environment ministry plans broad national consultation on the EU PFAS regulation proposal.",
+   "summary": "The European Chemicals Agency has published its scientific opinion on PFAS. On this basis the European Commission is drafting a regulatory proposal, and the environment ministry plans wide national participation on it.",
+   "doc_type": "consultation",
+   "interest": 2,
+   "interest_reason": "Environmental regulation, but chemicals rather than the reader's energy focus.",
+   "tags": [
+    "pfas",
+    "chemicals",
+    "eu regulation"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/bundesumweltministerium-plant-umfassende-oeffentlichkeitsbeteiligung-zur-eu-pfas-regulierung"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "2d495b0ffc60"
+  },
+  {
+   "title": "BP Sells North Sea Assets to Serica Energy",
+   "headline": "BP is selling its four North Sea fields to Serica Energy for 3.6 billion dollars.",
+   "summary": "BP is divesting its four North Sea oil and gas fields to Serica Energy for 3.6 billion dollars. The deal includes obligations to decommission the fields.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Decommissioning of fossil assets, loosely relevant to fossil phase out.",
+   "tags": [
+    "oil",
+    "north sea",
+    "decommissioning"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/oelindustrie-bp-verkauft-nordsee-geschaeft-fuer-36-milliarden-dollar/100277513.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b58acae7128c"
+  },
+  {
+   "title": "EU Industrial Accelerator Act Draws Business Criticism",
+   "headline": "Businesses fear the EU Industrial Accelerator Act will cause more harm than good.",
+   "summary": "The European Parliament and Council are negotiating the Industrial Accelerator Act, which is meant to protect domestic industry. Many companies fear it will add new burdens.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "EU industrial policy, peripheral to the reader's topics.",
+   "tags": [
+    "eu policy",
+    "industry",
+    "made in europe"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/industriepolitik-firmen-mehr-schaden-als-nutzen-durch-das-eu-industriepaket/100275756.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "71a1447f5e63"
+  },
+  {
+   "title": "EU Emissions Trading System left unchanged for now",
+   "headline": "EU carbon pricing reform for industry is delayed as Parliament and member states fail to agree.",
+   "summary": "The European ETS, which makes industry pay for its CO2 emissions, will not be reformed for now. Neither the European Parliament nor the member states have agreed on what the revised system should look like, even though two key negotiations recently came close to a deal. Talks will continue next year.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Core profile topic: ETS1 revisions and carbon pricing.",
+   "tags": [
+    "eu ets",
+    "carbon pricing",
+    "industry",
+    "eu policy"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.oLq3BOlvq"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "b3c34e6ea167"
+  },
+  {
+   "title": "BP sells North Sea operations to Serica Energy",
+   "headline": "BP agrees to sell its North Sea oil and gas business to Serica Energy for up to $3.6 billion.",
+   "summary": "Oil major BP is selling its North Sea activities to fellow industry player Serica Energy for up to $3.6 billion. The deal still needs regulatory approval and is expected to close by the end of 2027.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Fossil fuel and gas market news, relevant but not core Belgian policy.",
+   "tags": [
+    "north sea",
+    "oil and gas",
+    "m&a",
+    "fossil fuels"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709295"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "b76bf5e5c396"
+  },
+  {
+   "title": "Gas leak in Blankenberge forces evacuation, residents return home",
+   "headline": "Fifty residents of Blankenberge can return home after a gas leak near the station was sealed.",
+   "summary": "Fifty people who were evacuated after a gas leak at the station square in Blankenberge may now return home. The leak has been closed, the area has been ventilated and all pipes have been checked. The safety perimeter has been lifted.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas infrastructure safety incident in Belgium, matches profile interest.",
+   "tags": [
+    "gas infrastructure",
+    "safety",
+    "belgium"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.DYMZQxLdN"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "6e8b6bee8919"
+  },
+  {
+   "title": "Wind park in the Netherlands sold by TINC",
+   "headline": "Antwerp-listed TINC sells its Dutch Kroningswind wind park for 60 million euros.",
+   "summary": "Listed Antwerp infrastructure investor TINC is selling its Kroningswind wind park in the Netherlands for 60 million euros, booking a capital gain of 15.5 million euros. The buyer, Limburg-based Energy Solutions Group, is expanding significantly in wind energy through the deal.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Renewable energy market deal with a Belgian company, neutral relevance.",
+   "tags": [
+    "wind energy",
+    "m&a",
+    "renewables"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709305"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "dd238671b9f1"
+  },
+  {
+   "title": "Banks lend hundreds of millions to fast-charging operators",
+   "headline": "Banks are financing fast-charging networks, with Powerdot reporting 457.5 million euros raised.",
+   "summary": "Hundreds of millions of euros are flowing into the fast-charging industry, according to L'Echo. Powerdot has disclosed that it raised 457.5 million euros, and banks are now active lenders as the sector matures.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Electric vehicle charging finance, peripheral to the profile topics.",
+   "tags": [
+    "ev charging",
+    "financing",
+    "infrastructure"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10709344"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "cc1969ff0226"
+  }
+ ],
+ "generated_at": "2026-12-15T05:09:07+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 13536,
+  "output_tokens": 5452,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.004079
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
