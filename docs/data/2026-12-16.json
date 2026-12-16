@@ -1,0 +1,812 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "title": "EU Gas Coordination Group Confirms Winter Preparedness",
+   "headline": "EU gas experts meet to review the security of supply situation ahead of winter.",
+   "summary": "Experts from EU member states and the European Commission met in the Gas Coordination Group to take stock of the security of gas supply across the EU. The meeting confirmed the bloc's preparedness for the winter period.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas storage and infrastructure are followed closely by the reader.",
+   "tags": [
+    "gas supply",
+    "security of supply",
+    "winter"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7bac4ca71a50"
+  },
+  {
+   "title": "Brussels Ordered to Prepare for Gas Shortage Over Christmas",
+   "headline": "Commission moves to prepare for possible gas shortages as EU storage levels fall rapidly.",
+   "summary": "Rapidly dwindling gas storage levels are forcing the European Commission to take action, according to officials. The move reflects concern about possible shortages over the Christmas period.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's interest in gas storage and infrastructure.",
+   "tags": [
+    "gas storage",
+    "gas shortage",
+    "security of supply"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/brussels-ordered-to-prepare-for-gas-shortage-over-christmas/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e69df2e89d51"
+  },
+  {
+   "title": "Commission Launches Consultation on Candidate PCI and PMI List",
+   "headline": "Commission opens consultation on candidate Projects of Common Interest and Mutual Interest.",
+   "summary": "The European Commission has opened a consultation on its list of candidate Projects of Common Interest (PCIs) and Projects of Mutual Interest (PMIs). The consultation invites stakeholders to comment on the candidate projects.",
+   "doc_type": "consultation",
+   "interest": 4,
+   "interest_reason": "Relevant to infrastructure and grid and gas projects the reader follows.",
+   "tags": [
+    "infrastructure",
+    "pci",
+    "energy projects"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/launch-consultation-list-candidate-pcis-and-pmis-2026-12-15_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2b68bff3fdf3"
+  },
+  {
+   "title": "EIB Backs Vilnius District Heating Upgrade With Up to €50 Million",
+   "headline": "European Investment Bank loan will fund expansion and decarbonisation of Vilnius district heating.",
+   "summary": "Municipal utility Gijos in Vilnius is receiving a loan of up to €50 million from the European Investment Bank (EIB). The funds will be used to expand and decarbonise the city's district heating system.",
+   "doc_type": "press_release",
+   "interest": 3,
+   "interest_reason": "District heating is adjacent to the reader's heat interests.",
+   "tags": [
+    "district heating",
+    "eib",
+    "decarbonisation"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://www.eib.org/en/press/all/2026-505-lithuanian-capital-vilnius-to-upgrade-and-green-district-heating-with-eib-financing-of-up-to-eur50-million"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "d858f2a0938a"
+  },
+  {
+   "title": "EIB Provides €200 Million for EAM Grid Expansion in Germany",
+   "headline": "European Investment Bank lends €200 million to German utility EAM for grid modernisation.",
+   "summary": "The European Investment Bank is providing a €200 million loan to municipally owned energy supplier EAM. The funds will support expansion and modernisation of the electricity grid in central Germany.",
+   "doc_type": "press_release",
+   "interest": 4,
+   "interest_reason": "Matches the reader's interest in grid expansion.",
+   "tags": [
+    "grid expansion",
+    "eib",
+    "electricity grid"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://www.eib.org/en/press/all/2026-504-european-investment-bank-provides-eur200-million-to-finance-eam-s-electricity-grid-expansion"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "08035150a2bf"
+  },
+  {
+   "title": "Commission Adopts Circular Economy Act Proposal",
+   "headline": "Commission adopts a Circular Economy Act package to boost circular economic opportunities.",
+   "summary": "The Commission adopted a package of measures aimed at turning Europe's circular economy ambitions into tangible economic opportunities. The proposal forms part of the EU's wider circular economy agenda.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Outside the reader's core energy and ETS topics.",
+   "tags": [
+    "circular economy",
+    "regulation"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2771"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "6054b7bdb262"
+  },
+  {
+   "title": "Commission Adopts End-of-Waste Criteria for Plastic Waste",
+   "headline": "New EU end-of-waste criteria give harmonised rules for when plastic waste stops being waste.",
+   "summary": "The Commission adopted EU end-of-waste criteria for plastic waste. The rules create legal certainty and a harmonised framework for determining when certain plastic waste ceases to be waste.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Waste policy is peripheral to the reader's profile.",
+   "tags": [
+    "plastic waste",
+    "end-of-waste",
+    "regulation"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-adopts-eu-end-waste-criteria-plastic-waste-2026-12-15_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7fd1233f758d"
+  },
+  {
+   "title": "Commission Issues Guidance on Single-Use Plastics Recycled Content Rules",
+   "headline": "Commission publishes a manual on implementing recycled content rules for single-use plastics.",
+   "summary": "The Commission has published a manual for the practical implementation of the recycled content rules under the Single-Use Plastics Directive. It is intended to guide practical application of the rules.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Outside the reader's energy and ETS focus.",
+   "tags": [
+    "single-use plastics",
+    "recycled content",
+    "guidance"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-issues-guidance-single-use-plastics-rules-2026-12-15_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "deca7d77c2da"
+  },
+  {
+   "title": "Commission Seeks Input on Circular Textile Sector Requirements",
+   "headline": "Commission consults on textile sustainability requirements under ecodesign rules.",
+   "summary": "The Commission is seeking input to build a more circular textile sector. The initiative is a step towards sustainability requirements for textiles under the Ecodesign for Sustainable Products Regulation.",
+   "doc_type": "consultation",
+   "interest": 2,
+   "interest_reason": "Textiles are outside the reader's profile.",
+   "tags": [
+    "textiles",
+    "ecodesign",
+    "consultation"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-seeks-input-build-more-circular-textile-sector-2026-12-15_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "24495de029be"
+  },
+  {
+   "title": "Commission to Add Two Indian Ship Recycling Facilities to EU List",
+   "headline": "Two Indian ship recycling yards will be added to the European list of approved facilities.",
+   "summary": "The Commission will add two ship recycling facilities in India to the European List. The decision will allow EU-flagged ships reaching end of life outside EU waters to be recycled there.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Shipbreaking is outside the reader's core topics.",
+   "tags": [
+    "shipbreaking",
+    "eu list",
+    "maritime"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "69d0c0428ffe"
+  },
+  {
+   "title": "EU Deforestation Regulation Applies From Year End",
+   "headline": "EU deforestation law will apply from the end of the year to relevant products.",
+   "summary": "Under the EU Deforestation Regulation, relevant products sold in or exported from the EU must be free from deforestation and forest degradation. The rules will apply from the end of the year.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Deforestation rules are outside the reader's energy and ETS focus.",
+   "tags": [
+    "deforestation",
+    "eudr",
+    "regulation"
+   ],
+   "published": "2026-12-14",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "fc0f0d5aced2"
+  },
+  {
+   "title": "Hoekstra Defends Automotive Package in Parliament Debate",
+   "headline": "Commissioner Hoekstra tells Parliament the automotive package sets a pragmatic climate framework.",
+   "summary": "In a speech to the European Parliament plenary, Commissioner Hoekstra marked one year since the Commission adopted the automotive package. He said it set a pragmatic policy framework to ensure 2050 climate neutrality.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Automotive CO2 policy is adjacent to the reader's interests.",
+   "tags": [
+    "automotive package",
+    "climate neutrality",
+    "parliament"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2834"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "83caf3980f2d"
+  },
+  {
+   "title": "Parliament Backs Watered-Down Combustion Engine Ban",
+   "headline": "European Parliament agrees to soften the planned combustion engine ban.",
+   "summary": "The European Parliament has agreed to water down the combustion engine ban. The vote solidifies Parliament's negotiating position on the Commission's Automotive Package.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant to CO2 standards and climate policy, though not core topics.",
+   "tags": [
+    "combustion engine",
+    "automotive",
+    "parliament"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/eu-parliament-agrees-water-down-eu-combustion-engine-ban/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cc34b2cc3fa6"
+  },
+  {
+   "title": "Weber Says No Serious Deal Possible on EU Carbon Market Reform",
+   "headline": "EPP leader Manfred Weber says no serious agreement was possible on EU carbon market reform.",
+   "summary": "European People's Party chief Manfred Weber said there was \"no serious agreement\" possible on the path to a net-zero industry. His remarks came as talks on EU carbon market reform stalled.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly about EU ETS reform, a core topic for the reader.",
+   "tags": [
+    "eu ets",
+    "carbon market",
+    "reform"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/weber-torpedoes-mep-deal-on-eu-carbon-market-reform/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "3463360af1e4"
+  },
+  {
+   "title": "Massachusetts GWSA Auctions Clear Unchanged in December",
+   "headline": "Massachusetts carbon allowance auctions settle at the same price as the September sale.",
+   "summary": "The December auctions for current and advance allowances under Massachusetts's GWSA carbon market both cleared at the same settlement price as September. The result followed a reshuffling of offered allowances between last week's sales.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "US carbon market, not EU ETS; only loosely relevant.",
+   "tags": [
+    "carbon market",
+    "massachusetts",
+    "auction"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/582097/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "b9df8540df1a"
+  },
+  {
+   "title": "Australia Opens A$1.05 Billion Cleaner Fuels Programme",
+   "headline": "Australia opens a A$1.05 billion funding scheme for low-carbon liquid fuels.",
+   "summary": "Australia officially opened its A$1.05 billion Cleaner Fuels Program to help greenlight low-carbon liquid fuel projects. The initial focus is on sustainable aviation fuel and renewable diesel.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Outside EU scope and the reader's core topics.",
+   "tags": [
+    "clean fuels",
+    "australia",
+    "sustainable aviation fuel"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/582184/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "4a4fb3fac210"
+  },
+  {
+   "title": "Parliament Weakens Industrial Pollution Safeguards",
+   "headline": "Last-minute amendments backed by the far right ease industrial emissions controls in Parliament.",
+   "summary": "Last-minute amendments backed by the far right significantly eased industrial emissions controls in the European Parliament. The changes weaken pollution safeguards for farms and factories.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Industrial emissions policy is adjacent to the reader's interests.",
+   "tags": [
+    "industrial emissions",
+    "parliament",
+    "pollution"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/parliament-weakens-farm-and-factory-pollution-safeguards/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1468c5d99280"
+  },
+  {
+   "title": "Solar Additions Hit Rooftop Peak in November",
+   "headline": "German solar additions reached a new rooftop high in November, while ground-mounted installations weakened.",
+   "summary": "Germany expects about 1,413 megawatts of new photovoltaic capacity in November, the highest monthly rooftop figure so far this year. Ground-mounted installations were weaker. After 11 months, cumulative additions total 16.1 gigawatts.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Solar capacity data is relevant background, though not a core profile topic.",
+   "tags": [
+    "solar",
+    "photovoltaics",
+    "capacity"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/15/photovoltaik-zubau-bei-1413-megawatt-im-november-erwartet/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b6ac79bbc7aa"
+  },
+  {
+   "title": "SolarPower Europe Raises 2026 EU Solar Forecast",
+   "headline": "SolarPower Europe now expects a slight new EU solar record in 2026, with Germany still the largest market.",
+   "summary": "SolarPower Europe now expects the EU to install 69.2 gigawatts of photovoltaics in 2026, slightly above last year's record, contrary to earlier forecasts. It expects Germany to add 19.1 gigawatts, keeping it the EU's largest demand market. Forecasts for 2030 point to flat or declining annual additions.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Market outlook for Germany's solar sector, useful context but not a core topic.",
+   "tags": [
+    "solar",
+    "eu market",
+    "forecast"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/15/solarpower-europe-geht-nun-doch-fuer-2026-von-photovoltaik-rekordzubau-von-692-gigawatt-in-eu-aus/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "90fc9905d3a5"
+  },
+  {
+   "title": "1Komma5° Sues Over German Power Plant Subsidy",
+   "headline": "Solar company 1Komma5° has filed a lawsuit against Germany's power plant subsidy approved by the EU.",
+   "summary": "Solar company 1Komma5° has filed a court challenge against the German state aid for power plants. It argues the European Commission should have opened an in-depth review because of competition concerns. The company asks the court to annul the approval decision, which would void contracts already awarded.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Power plant subsidies and gas capacity matter for grid and gas infrastructure interests.",
+   "tags": [
+    "power plants",
+    "state aid",
+    "eu law"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/15/1komma5-reicht-klage-gegen-deutsche-kraftwerksbeihilfe-ein/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6ccb38c052b3"
+  },
+  {
+   "title": "Renewables Sector Urged to Solve Data Centre Power Supply",
+   "headline": "Renewable energy companies must quickly offer grid connection concepts for data centres or see local gas plants fill the gap.",
+   "summary": "The renewable energy sector needs to quickly present concepts for grid connection and power supply for new data centres. Otherwise, local gas power plants will fill the gap. Governments and project developers are racing to announce AI and digital projects.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Data centre power demand links to grid connections and gas plant buildout.",
+   "tags": [
+    "data centres",
+    "grid connection",
+    "gas power"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/15/dringend-gesucht-strategien-fuer-die-versorgung-von-rechenzentren/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1518078aae90"
+  },
+  {
+   "title": "Peine Pilot Reaches 80 Percent Solar Self-Supply",
+   "headline": "Marcley and Razo Energy plan to make batteries and energy management standard in shared building supply from 2027.",
+   "summary": "In a pilot project in Peine, Marcley and Razo Energy reached a photovoltaic share of 80 percent of electricity consumption. Based on this, new projects from 2027 are to include storage and energy management as standard. Integrating wallboxes and heat pumps is being planned.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Heat pump integration is a profile topic, but storage is peripheral.",
+   "tags": [
+    "battery storage",
+    "shared supply",
+    "heat pumps"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/15/marcley-und-razo-energy-planen-batteriespeicher-und-energiemanagement-als-standard-fuer-gemeinschaftliche-gebaeudeversorgung/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "87152bcc860a"
+  },
+  {
+   "title": "Hybrid PPA Combines Solar Park and Battery Storage",
+   "headline": "A ten-year hybrid power purchase agreement links a 58-megawatt solar park with a 130-megawatt-hour battery.",
+   "summary": "A ten-year hybrid power purchase agreement covers a 58-megawatt solar park in Mecklenburg-Western Pomerania combined with a 130-megawatt-hour battery storage system. The Dillinger Group, DB Energie and Terra One are involved in the project. The four-hour battery is designed to be optimised for additional revenue on the intraday market.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Storage and PPA deals are relevant to market design, but not core profile topics.",
+   "tags": [
+    "battery storage",
+    "ppa",
+    "solar"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/15/10-jahres-hybrid-ppa-fuer-58-megawatt-solarpark-kombiniert-mit-130-megawattstunden-speicher/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0ff0148eaf5e"
+  },
+  {
+   "title": "Ten Questions for Investors in Solar Parks with Storage",
+   "headline": "An investment adviser lists ten questions investors should ask before buying into a solar park with battery storage.",
+   "summary": "Thomas Haberl, founder of Ohana Invest, sets out ten questions investors should ask before buying into a solar park with battery storage. He warns that the price per kilowatt-peak alone is not a reliable guide.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Investor advice is generic and falls near the noise line for this reader.",
+   "tags": [
+    "solar investment",
+    "battery storage"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/15/solarpark-mit-batteriespeicher-kaufen-zehn-fragen-die-anleger-vor-der-unterschrift-stellen-sollten/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "3f71a2b73fc5"
+  },
+  {
+   "title": "Schneider Opens German-Arab Recycling Forum",
+   "headline": "Environment Minister Carsten Schneider opened Germany's first German-Arab forum on circular economy in Berlin.",
+   "summary": "Federal Environment Minister Carsten Schneider opened the first German-Arab forum on circular economy and waste management in Berlin. Guests include Iraqi Environment Minister Sarwah Abdulwahid Qadir.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "International recycling event, only loosely tied to the reader's energy topics.",
+   "tags": [
+    "circular economy",
+    "waste management",
+    "international"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/recycling-in-der-golfregion-schneider-eroeffnet-erstes-retech-forum-zur-kreislaufwirtschaft"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "25e6fe74c98a"
+  },
+  {
+   "title": "Federal Network Agency Approves First Section of Fulda-Main Line",
+   "headline": "The Federal Network Agency has approved the first section of the Fulda-Main power line.",
+   "summary": "The Federal Network Agency has approved the first section of the Fulda-Main power line, a further step in grid expansion. The source provides no further details.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Grid expansion is a core topic in the reader's profile.",
+   "tags": [
+    "grid expansion",
+    "transmission",
+    "bundesnetzagentur"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "Bundesnetzagentur",
+     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261215_V17_A.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d21472d8e8ef"
+  },
+  {
+   "title": "Frankfurt Utility Replaces Coal with Gas Plant",
+   "headline": "Mainova opens a new gas power plant in Frankfurt, ending coal burning and cutting CO2 emissions, but the switch is disputed.",
+   "summary": "Frankfurt utility Mainova is opening a new gas power plant and ending coal combustion. The change significantly reduces CO2 emissions. The move nonetheless provokes dispute.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Coal-to-gas switch and gas infrastructure match core profile interests.",
+   "tags": [
+    "gas power",
+    "coal phase out",
+    "mainova"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4b5a09fc244d"
+  },
+  {
+   "title": "European Gas Price Falls Below 70 Euros",
+   "headline": "European gas prices fell below 70 euros for the first time in over two months, and crude oil also got cheaper.",
+   "summary": "The European gas price has dropped below 70 euros for the first time in more than two months. Crude oil has also become cheaper. The report examines what the lower prices mean for consumers and their heating costs.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Gas price moves matter for gas storage and heating costs.",
+   "tags": [
+    "gas prices",
+    "heating costs",
+    "markets"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "e153a8f49195"
+  },
+  {
+   "title": "German Energy Consumption Falls to Post-Reunification Low",
+   "headline": "Germany's energy consumption has fallen to its lowest level since reunification, with renewables gaining share.",
+   "summary": "Germany consumes less energy than at any time since reunification. The decline is distributed very unevenly across energy sources. Renewables are increasing their share of the total.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Energy consumption and renewable share data is relevant context.",
+   "tags": [
+    "energy consumption",
+    "renewables",
+    "statistics"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-seit-der-wiedervereinigung-deutschlands-energieverbrauch-fallt-auf-rekordtief-16413975.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1c3085909ff7"
+  },
+  {
+   "title": "EU Parliament Softens 2035 Combustion Engine Ban",
+   "headline": "The EU Parliament is considering allowing new petrol cars after 2035 with a 90 percent CO2 cut instead of zero.",
+   "summary": "According to a European Commission proposal, CO2 limits for new cars in 2035 would fall by 90 percent compared with 2021 rather than to zero. The EU Parliament is moving toward this softer rule. Whether EU member states agree remains open.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "EU car CO2 rules are adjacent to the reader's energy and climate interests.",
+   "tags": [
+    "eu policy",
+    "cars",
+    "co2 standards"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/neuer-einigungsversuch-am-donnerstag-eu-staaten-ringen-um-mogliche-lockerung-des-verbrenner-aus-16411626.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "66785b75e73a"
+  },
+  {
+   "title": "Federal Environment Agency May Lose Pesticide Veto",
+   "headline": "The Federal Environment Agency would lose its veto power over pesticide approvals, drawing criticism.",
+   "summary": "The Federal Environment Agency is set to lose its veto right in pesticide approvals. The Frankfurter Allgemeine commentary calls the change an attack on water, Germany's most important food.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Environmental policy change within German regulation, though outside core energy topics.",
+   "tags": [
+    "pesticides",
+    "environment policy",
+    "water"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wissen/erde-klima/umweltbundesamt-verliert-vetorecht-drohen-mehr-pestizide-im-trinkwasser-201777215.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "177b33c50403"
+  },
+  {
+   "title": "Flanders drops the 870-euro fee for disconnecting homes from the gas grid",
+   "headline": "Flemish households leaving the gas grid will no longer pay 870 euros themselves, as a fund is created.",
+   "summary": "Flemish Energy Minister Melissa Depraetere is pressing ahead with the phase-out of natural gas in Flanders. Households that disconnect their homes from the gas network will no longer have to pay the 870 euro cost themselves. A fund will also be set up to finance the gas exit.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas infrastructure phase-out is a followed topic in the profile.",
+   "tags": [
+    "gas infrastructure",
+    "gas phase-out",
+    "flanders"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709413"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "eface57f4084"
+  },
+  {
+   "title": "Bruges wind turbine permit annulled after local opposition",
+   "headline": "A permit for a wind turbine in Zwankendamme, Bruges, has been annulled after residents and the city objected.",
+   "summary": "The permit for a wind turbine in Zwankendamme in Bruges has been annulled. The city and local residents opposed it because the turbine would have stood too close to houses. Alderman Mathijs Goderis said, \"We are not against wind turbines, but that is simply not the right place.\"",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Wind siting is outside the profile's listed topics.",
+   "tags": [
+    "wind energy",
+    "permits",
+    "bruges"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.93pD6ZWDR"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "b625750aed5a"
+  },
+  {
+   "title": "Brussels to have regional heatwave plan by summer 2027",
+   "headline": "The Brussels government is preparing a regional heat plan to be ready by summer 2027.",
+   "summary": "The Brussels government is having a regional 'Heat Plan' drawn up to forecast extreme heatwaves better, coordinate actions by public services and protect vulnerable residents. The plan is to be ready by summer 2027. State Secretary for Environment and Climate Ans Persoons (Vooruit) and Minister for Local Authorities Ahmed Laaouej (PS) are involved in the initiative.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Climate adaptation policy is relevant but not a profile topic.",
+   "tags": [
+    "heatwaves",
+    "climate adaptation",
+    "brussels"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.DYM0nJBpD"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "60e0128bb1a7"
+  }
+ ],
+ "generated_at": "2026-12-16T05:06:00+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 14007,
+  "output_tokens": 10024,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.006413
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
