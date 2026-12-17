@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "title": "Commission Study Examines Cybersecurity of Gas, Oil and Hydrogen Sectors",
+   "headline": "The Commission has published a study on cybersecurity vulnerabilities in the gas, oil and hydrogen sectors.",
+   "summary": "The European Commission's energy directorate has released the results of a new study on cybersecurity vulnerabilities in the gas, oil and hydrogen sectors. The study is relevant to the security of energy infrastructure that is increasingly digital.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Matches gas infrastructure and hydrogen infrastructure interests in the profile.",
+   "tags": [
+    "cybersecurity",
+    "gas",
+    "hydrogen",
+    "infrastructure"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "95d9c5c77a8d"
+  },
+  {
+   "title": "Commission Opens Energy Reasoned Opinions in December Infringements Package",
+   "headline": "The Commission's December infringements package includes four energy-related reasoned opinions.",
+   "summary": "The Commission's December infringements package contains four reasoned opinions on energy matters. Reasoned opinions are the formal step in infringement procedures against member states that have not complied with EU energy law.",
+   "doc_type": "other",
+   "interest": 3,
+   "interest_reason": "Neutral; energy enforcement is relevant but the detail is thin.",
+   "tags": [
+    "infringements",
+    "energy law",
+    "enforcement"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f2b0f8a154c6"
+  },
+  {
+   "title": "Commission Adopts Social Climate Plans for Croatia and the Netherlands",
+   "headline": "The Commission has approved Social Climate Plans for Croatia and the Netherlands worth over €2.6 billion.",
+   "summary": "The European Commission adopted the Social Climate Plans of Croatia and the Netherlands. Together the plans will mobilise over €2.6 billion until 2032 from the Social Climate Fund to help cut energy and transport costs.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Relates to ETS revenue and energy cost measures, close to the reader's ETS interests.",
+   "tags": [
+    "social climate fund",
+    "ets",
+    "energy costs",
+    "croatia"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC DG Climate Action",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2844"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9f9052bab16e"
+  },
+  {
+   "title": "EU and India Sign Climate Support Partnership Platform",
+   "headline": "The EU and India have signed a memorandum to create a Partnership Platform for Climate Support.",
+   "summary": "Climate Commissioner Wopke Hoekstra and India's Minister of Commerce and Industry Piyush Goyal signed a memorandum of understanding establishing a new EU-India Partnership Platform for Climate Support.",
+   "doc_type": "press_release",
+   "interest": 2,
+   "interest_reason": "Climate cooperation, but not closely tied to the reader's specific topics.",
+   "tags": [
+    "india",
+    "climate cooperation",
+    "partnership"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC DG Climate Action",
+     "url": "https://climate.ec.europa.eu/news-other-reads/news/eu-and-india-sign-new-partnership-platform-climate-support-2026-12-16_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7ab02f823182"
+  },
+  {
+   "title": "Revised 2027 EU ETS2 Auction Calendars Published",
+   "headline": "The European Energy Exchange has published revised 2027 auction calendars for ETS2.",
+   "summary": "The European Energy Exchange (EEX) published the revised 2027 EU ETS2 auction calendars. The calendars set out when allowances for the second emissions trading system for buildings and road transport will be auctioned.",
+   "doc_type": "data",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's ETS2 rollout and auction interests.",
+   "tags": [
+    "ets2",
+    "auctions",
+    "eex",
+    "carbon market"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC DG Climate Action",
+     "url": "https://climate.ec.europa.eu/news-other-reads/news/revised-2027-eu-ets2-auction-calendars-published-2026-12-16_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "31e8f31b5925"
+  },
+  {
+   "title": "Commission Adopts First Non-OECD Non-Hazardous Waste List",
+   "headline": "Exports of non-hazardous waste to non-OECD countries will be banned from May 2027 under a new list.",
+   "summary": "The Commission has adopted the first list of non-OECD countries under the Waste Shipment Regulation. From May 2027, exports of non-hazardous waste from the EU to those countries will be prohibited.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Environmental regulation with some relevance, but outside core energy interests.",
+   "tags": [
+    "waste shipment",
+    "export ban",
+    "regulation"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ad9693332335"
+  },
+  {
+   "title": "Commission Consults on Environmental Footprint Methods",
+   "headline": "The Commission is seeking expert and industry input on two parallel Environmental Footprint consultations.",
+   "summary": "The Commission has launched two parallel consultations on the Environmental Footprint methods. Experts, businesses and organisations are invited to share their views on the methods.",
+   "doc_type": "consultation",
+   "interest": 2,
+   "interest_reason": "Environmental methodology, peripheral to the reader's energy and ETS focus.",
+   "tags": [
+    "environmental footprint",
+    "consultation",
+    "methodology"
+   ],
+   "published": "2026-12-15",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-seeks-input-environmental-footprint-methods-2026-12-16_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "5c2d7cf2ded9"
+  },
+  {
+   "title": "Commission Sets Reference CO2 Emissions for 2021 Reporting Period",
+   "headline": "A new Commission implementing regulation sets reference CO2 emissions for the 2021 reporting period.",
+   "summary": "The Commission has adopted an implementing regulation under Regulation (EU) 2019/1242 that sets the reference CO2 emissions for the 2021 reporting period and their adjustment. The regulation is a technical rule for applying the CO2 standards framework.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Technical CO2 regulation; neutral relevance to the reader's interests.",
+   "tags": [
+    "co2 emissions",
+    "regulation",
+    "reporting"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602751"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ac43044c6e00"
+  },
+  {
+   "title": "EU Registers Chinese and Singaporean Sustainable Aviation Fuel Imports",
+   "headline": "Imports of sustainable aviation fuel from China and Singapore will be subject to registration for possible anti-dumping duties.",
+   "summary": "The Commission has adopted an implementing regulation making imports of sustainable aviation fuel originating in China and Singapore subject to registration. The registration allows the levy of anti-dumping duties on the imports concerned.",
+   "doc_type": "law",
+   "interest": 4,
+   "interest_reason": "Trade measure on renewable fuels, relevant to the reader's fuel and market interests.",
+   "tags": [
+    "sustainable aviation fuel",
+    "anti-dumping",
+    "china",
+    "singapore"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602793"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "75b885e9ad76"
+  },
+  {
+   "title": "ACER Amends Electricity Market Coupling Algorithm Methodology",
+   "headline": "ACER has approved amendments to the methodology of EU day-ahead and intraday electricity market algorithms.",
+   "summary": "The EU energy regulator ACER has approved amendments to the methodology for the price coupling algorithm, continuous trading matching algorithm and intraday auction algorithm. These algorithms are used in EU day-ahead and intraday electricity markets.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Electricity market regulation; neutral relevance to the reader's profile.",
+   "tags": [
+    "acer",
+    "electricity markets",
+    "market coupling"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "ACER",
+     "url": "https://www.acer.europa.eu/%3Ca%20href%3D%22/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms%22%20hreflang%3D%22en%22%3EACER%20amends%20the%20methodology%20for%20EU%20electricity%20market%20coupling%20algorithms%3C/a%3E"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "b3c6cb66fbca"
+  },
+  {
+   "title": "MEPs Propose Book and Claim System for Green Jet Fuel",
+   "headline": "MEPs want a book and claim system to make sustainable aviation fuel available to all EU airports.",
+   "summary": "MEPs are pushing for a book and claim system for green jet fuel, arguing that equal shares of expensive sustainable aviation fuels are practically impossible to deliver to all EU airports. The approach would let airports access the fuel through certificates rather than physical deliveries.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant to fuels policy, though aviation is outside the core profile.",
+   "tags": [
+    "sustainable aviation fuel",
+    "european parliament",
+    "aviation"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/meps-want-book-and-claim-system-for-green-jet-fuel/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "fff3a5d5ffbc"
+  },
+  {
+   "title": "Italy Pushes for Biofuel-Powered Cars Amid ETS Reform Delay",
+   "headline": "France is being urged to block Italy's push for biofuel-powered cars after the carbon market reform was delayed.",
+   "summary": "Environment minister Monique Barbut has urged French President Macron to block an Italian push for biofuel-powered cars. She said Rome must not be handed another victory after it delayed the carbon market reform.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Links the ETS reform delay with car policy, matching ETS and fuel interests.",
+   "tags": [
+    "ets reform",
+    "biofuels",
+    "italy",
+    "france"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/macron-urged-to-block-italian-push-for-biofuel-powered-cars/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "5e86b9da6b69"
+  },
+  {
+   "title": "Study Warns of Renewable Fuel Demand Gap for Diesel and Kerosene Replacement",
+   "headline": "A study warns EU transport climate policy could cause a severe renewable fuel demand rollercoaster from 2030 to 2040.",
+   "summary": "A study commissioned by the European Biodiesel Board and conducted by consultancy Gear Up warns that current EU transport climate policies risk creating a severe demand rollercoaster for renewable fuels between 2030 and 2040. It concerns renewable fuels replacing diesel and kerosene.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Renewable fuels replacing diesel are relevant, though commissioned by an industry body.",
+   "tags": [
+    "renewable fuels",
+    "diesel",
+    "kerosene",
+    "transport policy"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/opinion/study-shows-gap-in-renewable-fuels-replacing-diesel-and-kerosene/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "4d86a2bd2b8a"
+  },
+  {
+   "title": "Bornholm Hydrogen Alliance Formed to Explore Project",
+   "headline": "Four companies have formed the Bornholm Hydrogen Alliance to explore a hydrogen project on the Danish island.",
+   "summary": "Northern, SEFE, GASCADE and Copenhagen Energy Islands have formed the Bornholm Hydrogen Alliance to explore a hydrogen project on Bornholm. GASCADE's press release dates the announcement to 16 December.",
+   "doc_type": "press_release",
+   "interest": 5,
+   "interest_reason": "Matches the reader's hydrogen infrastructure and storage interests directly.",
+   "tags": [
+    "hydrogen",
+    "bornholm",
+    "infrastructure",
+    "alliance"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "GASCADE",
+     "url": "https://www.gascade.de/en/press/press-releases"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "6a0ed6346dd4"
+  },
+  {
+   "title": "Energy Transition Monitoring Report Downgrades Electricity Traffic Light to Yellow",
+   "headline": "Expert commission moves Germany's energy transition traffic light to yellow, citing setbacks in renewables.",
+   "summary": "The expert commission on energy transition monitoring has handed its new report to the federal government. It identifies setbacks in renewable electricity generation and scales back optimistic expectations for grid expansion and congestion management. For the share of total energy consumption, the commission has switched the transition traffic light to yellow.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Covers grid expansion and renewables setbacks, core profile topics.",
+   "tags": [
+    "energy transition",
+    "grid expansion",
+    "monitoring"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/16/energiewende-monitoringbericht-stellt-stromampel-auf-gelb/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b3a1e9962219"
+  },
+  {
+   "title": "Government Strengthens Gas Supply Safeguards for Winter",
+   "headline": "Economy Minister Reiche tightens gas supply safeguards as storage levels sit low ahead of winter.",
+   "summary": "Germany's gas storage facilities are currently relatively low on fill levels. Economy Minister Katherina Reiche wants to add further safeguards to the gas supply for the winter. She said there is no reason for concern.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Gas storage and gas infrastructure are followed closely by the reader.",
+   "tags": [
+    "gas storage",
+    "gas supply",
+    "winter security"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-gasversorgung-reiche-gasversorgung-unter-kontrolle-neue-absicherung-16415445.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7c47be2815c9"
+  },
+  {
+   "title": "Energy Consumption in Germany Falls to Post-Reunification Low",
+   "headline": "German energy use has dropped to its lowest level since reunification, unevenly across energy carriers.",
+   "summary": "Germany's energy consumption has fallen to its lowest level since reunification. The decline is distributed very unevenly across the different energy sources.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Relevant background on energy demand, though not a core profile topic.",
+   "tags": [
+    "energy consumption",
+    "statistics"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Deutschlands-Energieverbrauch-faellt-auf-Rekordtief-11562351.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8596693c3943"
+  },
+  {
+   "title": "Grid Regulator Warns of Power Gaps from 2030 Without New Capacity",
+   "headline": "Federal Network Agency warns of electricity shortfalls from 2030 unless new capacity is built.",
+   "summary": "The Federal Network Agency warns that Germany could face electricity supply gaps from 2030 without new capacity. The government plans new gas power plants, but these must first be built. Experts caution that power supply could soon no longer be secure.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Capacity markets and gas power plants match core profile interests.",
+   "tags": [
+    "capacity",
+    "power supply",
+    "gas power plants"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesnetzagentur-warnt-ohne-neue-kapazitaeten-drohen-von-2030-an-stromluecken-201781018.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "17172902fc59"
+  },
+  {
+   "title": "Expert Commission Urges Reforms for Secure and Affordable Energy",
+   "headline": "Expert commission led by Veronika Grimm recommends spatially differentiated electricity prices.",
+   "summary": "An expert commission led by Professor Veronika Grimm recommended reforms for a secure and affordable energy supply. It said spatially differentiated electricity prices could steer investment in energy storage, data centres and industry.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Relates to grid tariffs and storage investment, core profile topics.",
+   "tags": [
+    "electricity prices",
+    "grid tariffs",
+    "energy storage"
+   ],
+   "published": "2025-12-15",
+   "sources": [
+    {
+     "name": "UTN",
+     "url": "https://www.utn.de/en/2026/12/15/expert-commission-with-prof-veronika-grimm-recommends-reforms-for-a-secure-and-affordable-energy-supply/"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "effcd5ef4eb7"
+  },
+  {
+   "title": "Fraport Seeks Partner for Five-Hour Battery Storage at Frankfurt Airport",
+   "headline": "Frankfurt airport operator Fraport seeks partners to build a large battery storage system.",
+   "summary": "Fraport has launched a market sounding and is looking for interested parties to build a battery storage system at Frankfurt Airport. The system must have at least 20 megawatts of power and 100 megawatt-hours of capacity.",
+   "doc_type": "consultation",
+   "interest": 3,
+   "interest_reason": "Storage project, but a single local tender with limited profile fit.",
+   "tags": [
+    "battery storage",
+    "airport",
+    "market sounding"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/16/fraport-sucht-partner-fuer-bau-eines-5-stunden-speichers-am-flughafen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "18d533c20748"
+  },
+  {
+   "title": "Federal Environment Ministry Reports Rise in Sewage Sludge Mono-Incineration",
+   "headline": "Sewage sludge incineration rose in 2025 as total volume fell slightly, favouring phosphorus recovery.",
+   "summary": "In 2025 more sewage sludge was incinerated while total volume fell slightly. Mono-incineration increased, which is important for phosphorus recovery and soil protection.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Waste and sludge topic, outside the reader's core energy interests.",
+   "tags": [
+    "sewage sludge",
+    "phosphorus",
+    "environment"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/weniger-klaerschlamm-mehr-monoverbrennung-fuer-die-phosphorrueckgewinnung-2025"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "2302143d4033"
+  },
+  {
+   "title": "ETS2 carbon levy could add up to 650 euros a year for fossil heating and driving",
+   "headline": "A new study says the EU's ETS2 carbon levy could raise some households' annual bills by up to 650 euros from 2028.",
+   "summary": "A new study cited by De Tijd finds that the European ETS2 carbon levy will make driving and heating with fossil fuels more expensive from 2028. For some households the yearly bill could rise by as much as 650 euros. L'Echo reports the same figure, noting that gas heating and combustion-engine cars are the most exposed.",
+   "doc_type": "study",
+   "interest": 5,
+   "interest_reason": "Directly matches the ETS2 prices and rollout interest in the profile.",
+   "tags": [
+    "ets2",
+    "carbon pricing",
+    "households"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709686"
+    },
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10709754"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "3ba4c8edfdd1"
+  },
+  {
+   "title": "Elia may prepare plan for subsea cable from Germany to Britain",
+   "headline": "Germany's energy regulator has accepted Elia's plan for the HansaLink cable linking Germany and Scotland.",
+   "summary": "The German energy regulator has approved a plan from Elia Group for HansaLink, a large subsea power cable between Germany and Scotland. Elia also has plans for further cables from Germany and Belgium to the United Kingdom.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Grid expansion is a followed topic, though this is cross-border.",
+   "tags": [
+    "grid expansion",
+    "elia",
+    "interconnection"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709727"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "6ad9d4724922"
+  },
+  {
+   "title": "EnergyVision buys Ecofix Gas & Power for 10 million euros",
+   "headline": "Listed firm EnergyVision is buying energy supplier Ecofix Gas & Power for 10 million euros.",
+   "summary": "Stock-market-listed EnergyVision is acquiring energy supplier Ecofix Gas & Power in a transaction worth 10 million euros. It is the company's second acquisition in a short period. Ecofix's founder Yassine Hasnaoui is selling the fast-growing supplier after only about a year and a half, saying he wants to grow faster and pursue other projects.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Supplier M&A is outside the profile's core energy infrastructure and policy topics.",
+   "tags": [
+    "energy supply",
+    "acquisition",
+    "market"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709715"
+    },
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709617"
+    },
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10709616"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "b133bb1dc05c"
+  },
+  {
+   "title": "Stay Close seeks host families in Antwerp and Ghent",
+   "headline": "The non-profit Stay Close is recruiting hosts in Antwerp and Ghent for relatives of hospital patients.",
+   "summary": "Stay Close is expanding its host-family service from Leuven to Antwerp and Ghent. Residents with a spare room can sign up through its platforms to host carers of relatives in hospital.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Unrelated to energy or environment topics in the profile.",
+   "tags": [
+    "social",
+    "hospitals"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.w70n63VJM"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "f1ae6a2651c8"
+  }
+ ],
+ "generated_at": "2026-12-17T05:06:09+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 28895,
+  "output_tokens": 8160,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.069844
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 2,
+   "kept": 2,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
