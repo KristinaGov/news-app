@@ -1,0 +1,1110 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "title": "Commission Seeks Feedback on Renewable Fuel Sustainability Certification Rules",
+   "headline": "The Commission has opened a call for feedback on draft rules updating sustainability certification for renewable fuels.",
+   "summary": "The European Commission has published a call for feedback on draft rules that would update the sustainability certification of renewable fuels. The consultation gives stakeholders an opportunity to comment on the proposed changes before they are finalised.",
+   "doc_type": "consultation",
+   "interest": 3,
+   "interest_reason": "Renewable fuel certification is peripheral to the profile's energy focus.",
+   "tags": [
+    "renewable fuels",
+    "certification",
+    "energy policy"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "727b022f19fa"
+  },
+  {
+   "title": "Modernisation Fund Disburses €2.7 Billion to Ten Member States",
+   "headline": "The Commission and EIB have disbursed €2.72 billion from the Modernisation Fund to ten EU Member States.",
+   "summary": "The European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU ETS revenues through the Modernisation Fund. The money goes to ten Member States to finance clean energy investments.",
+   "doc_type": "press_release",
+   "interest": 4,
+   "interest_reason": "Directly concerns EU ETS revenues and clean energy investment funding.",
+   "tags": [
+    "eu ets",
+    "modernisation fund",
+    "clean energy"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "EC DG Climate Action",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1665a5dcab15"
+  },
+  {
+   "title": "Zagreb Dialogue Looks at Speeding Up Road Transport Electrification",
+   "headline": "Stakeholders in Zagreb discussed how Croatia can accelerate the electrification of road transport.",
+   "summary": "On 15 December, the European Commission held a Policy Dialogue in Zagreb on decarbonising and electrifying road transport in Croatia. EU and Croatian stakeholders discussed how to speed up the transition.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Road transport electrification is outside the reader's listed topics.",
+   "tags": [
+    "electrification",
+    "road transport",
+    "croatia"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EC DG Climate Action",
+     "url": "https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "0263d4712eeb"
+  },
+  {
+   "title": "Commission Proposes CAP Amendments for Energy Costs and Water Scarcity",
+   "headline": "The Commission proposes targeted CAP changes to help farmers facing energy costs and water scarcity.",
+   "summary": "The European Commission is proposing targeted amendments to the Common Agricultural Policy for 2023-2027. The changes aim to ease farmers' energy costs and allow the EU to cover more of the cost of water management investments.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Energy cost relief for farmers is tangentially related to energy policy.",
+   "tags": [
+    "cap",
+    "farm energy costs",
+    "water management"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869"
+    },
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/commission-proposes-cap-tweaks-to-ease-farmers-energy-costs/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "8870aee0c473"
+  },
+  {
+   "title": "Commission Guidance Aims to Harmonise Soil Health Monitoring",
+   "headline": "The Commission has adopted guidance to make soil health data comparable across the EU.",
+   "summary": "The European Commission has adopted guidance to help Member States monitor soil health. It aims to ensure soil health data are comparable across the EU while allowing national flexibility for local circumstances.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Soil monitoring falls outside the reader's energy and ETS focus.",
+   "tags": [
+    "soil health",
+    "environment monitoring"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e37ca70f0182"
+  },
+  {
+   "title": "EU Sanctions Package Adds Russian Ports and Airports",
+   "headline": "The 22nd Russia sanctions package lists Russian ports and airports and adds further energy measures.",
+   "summary": "The Commission published questions and answers on the 22nd sanctions package against Russia. The package lists Russian ports and airports to further restrict Russia's ability to sustain its war economy, and includes energy measures.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Sanctions are only partly related to the reader's energy interests.",
+   "tags": [
+    "sanctions",
+    "russia",
+    "energy measures"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f29145b24aab"
+  },
+  {
+   "title": "Commission Sets Common Format for National Air Pollution Control Programmes",
+   "headline": "A Commission decision sets a common format for national air pollution control programmes.",
+   "summary": "The Commission adopted an implementing decision laying down the common format for national air pollution control programmes under the National Emission Ceilings Directive. The decision also repeals an earlier implementing decision.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Air pollution reporting is outside the reader's listed topics.",
+   "tags": [
+    "air pollution",
+    "reporting",
+    "environment law"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602752"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "65aadfadba92"
+  },
+  {
+   "title": "EU Postpones Certain Methane Regulation Obligations",
+   "headline": "Parliament and Council have amended the methane regulation to postpone certain obligations in the energy sector.",
+   "summary": "The European Parliament and the Council adopted a regulation amending the methane emissions regulation for the energy sector. The amendment postpones certain obligations under the rules.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Methane rules in the energy sector match the reader's methane and gas interests.",
+   "tags": [
+    "methane",
+    "energy sector",
+    "regulation"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=OJ:L_202602825"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7330162ec8f8"
+  },
+  {
+   "title": "Council Decision on EU Position in Euratom Partnership Committee",
+   "headline": "The Council has set the EU position for a Partnership Committee with the European Atomic Energy Community.",
+   "summary": "The Council adopted a decision on the position to be taken on behalf of the EU within the Partnership Committee under the Comprehensive and Enhanced Partnership Agreement with the European Atomic Energy Community. The text gives few further details.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Procedural nuclear-related decision with little substance for the reader.",
+   "tags": [
+    "euratom",
+    "nuclear",
+    "partnership"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2811"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "4ed73113f85d"
+  },
+  {
+   "title": "Commission Sets Reference CO2 Emissions for 2021 Reporting Period",
+   "headline": "The Commission has set reference CO2 emissions for the 2021 reporting period under the CO2 standards for vehicles.",
+   "summary": "The Commission adopted an implementing regulation setting the reference CO2 emissions for the reporting period of 2021 and their adjustment. The rules apply under Regulation 2019/1242.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Vehicle CO2 reference values are outside the reader's listed topics.",
+   "tags": [
+    "vehicle co2",
+    "emissions standards"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2751"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "24597efe5893"
+  },
+  {
+   "title": "Registration Required for Chinese and Singaporean Sustainable Aviation Fuel Imports",
+   "headline": "The Commission will require registration of sustainable aviation fuel imports from China and Singapore.",
+   "summary": "The Commission adopted an implementing regulation making imports of sustainable aviation fuel from China and Singapore subject to registration. The registration allows anti-dumping duties to be levied on those imports if needed.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Trade measure on fuels touches energy markets but not core interests.",
+   "tags": [
+    "sustainable aviation fuel",
+    "anti-dumping",
+    "trade"
+   ],
+   "published": "2026-12-16",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2793"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e5e6146afc3e"
+  },
+  {
+   "title": "EEA Report Examines Green Bonds for Europe's Transition",
+   "headline": "A new EEA report finds strong investor demand for green bonds but limited eligible projects.",
+   "summary": "The European Environment Agency published a report on green bonds financing Europe's green transition. It finds that investor demand is strong, but a limited supply of eligible projects, uneven participation across Member States and gaps in issuer capacity limit their potential.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Green finance is relevant to infrastructure investment but not a core topic.",
+   "tags": [
+    "green bonds",
+    "green finance",
+    "eea"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "European Environment Agency",
+     "url": "https://www.eea.europa.eu/en/newsroom/news/unlocking-the-potential-of-green-bonds-to-finance-europes-green-transition"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "724bb11c8b45"
+  },
+  {
+   "title": "South Korea Launches KRW 600 Billion Renewable Energy Fund",
+   "headline": "South Korea's energy agency and a state-backed bank have launched a KRW 600 billion renewables fund.",
+   "summary": "South Korea's national energy agency and a major state-backed bank launched a KRW 600 billion ($448 million) fund for renewable energy projects. It is meant to help domestic companies meet 100% renewable energy procurement targets.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Non-EU renewable fund, outside the reader's focus areas.",
+   "tags": [
+    "south korea",
+    "renewables",
+    "investment"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583395/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "8715f2bab41c"
+  },
+  {
+   "title": "Canada Seeks Contractor for CCS Deployment Rate Modelling",
+   "headline": "Canada is tendering for economic modelling to set a maximum CCS deployment rate for power plants.",
+   "summary": "The Canadian government is looking for a contractor to provide advanced economic modelling. The modelling will help set the maximum deployment rate of carbon capture and storage on power plants in Alberta and Saskatchewan, in light of amendments to the Clean Electricity Regulation.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Canadian power sector CCS, outside the EU focus of the category.",
+   "tags": [
+    "ccs",
+    "canada",
+    "power plants"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583375/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "5efce78ec367"
+  },
+  {
+   "title": "Scientists Call for Water Quality Assessment of Quebec Limestone Project",
+   "headline": "Canadian scientists want an environmental assessment of a limestone carbon removal project in Quebec.",
+   "summary": "Canadian scientists asked for an environmental assessment of a river alkalinity enhancement project in Quebec. The plan is to dissolve 45,000 tonnes of limestone per year, and they warn it could have adverse impacts.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Carbon removal in Quebec is outside the reader's listed topics.",
+   "tags": [
+    "carbon removal",
+    "quebec",
+    "water quality"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583306/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "50cc91d2b3b7"
+  },
+  {
+   "title": "California and Washington Carbon Allowance Prices Hold Steady",
+   "headline": "California allowances rose past $33 while Washington allowances stayed in the $35 range.",
+   "summary": "California Carbon Allowances edged above $33 over the last week, while Washington Carbon Allowances remained in the $35 range. Some traders expect relatively limited price movement for the rest of the year.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "North American carbon prices, not the EU ETS focus.",
+   "tags": [
+    "carbon prices",
+    "california",
+    "washington"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583225/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7bb85b2e5635"
+  },
+  {
+   "title": "Watchdog Rejects Verra's Defence of Auditing Procedures",
+   "headline": "A carbon market watchdog has rejected Verra's defence of its auditing procedures.",
+   "summary": "A carbon market watchdog rejected the defence of Verra, the world's largest voluntary carbon credit certifier, of its auditing procedures. The watchdog maintains that the procedures fail to adequately safeguard credit integrity.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Voluntary carbon credits are outside the EU ETS focus.",
+   "tags": [
+    "voluntary carbon",
+    "verra",
+    "auditing"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583258/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "cba9901033ff"
+  },
+  {
+   "title": "Buyers' Club Signs Offtakes With Canadian Mineralisation Project",
+   "headline": "A carbon removal buyers' coalition signed offtakes with a Canadian surficial mineralisation developer.",
+   "summary": "A carbon removal buyers' coalition announced that its members signed offtake agreements with a Canadian surficial mineralisation development. Google is providing pre-purchase capital for pre-deployment work.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Carbon removal deal outside the reader's listed topics.",
+   "tags": [
+    "carbon removal",
+    "offtake",
+    "google"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583292/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "6c4935a4e43a"
+  },
+  {
+   "title": "RGGI States Plan Fourth Program Review for 2027",
+   "headline": "RGGI states will launch their Fourth Program Review in 2027, starting stakeholder engagement next spring.",
+   "summary": "RGGI-participating states announced they plan to launch the Fourth Program Review in 2027. They will begin stakeholder engagement activities by the end of the coming spring.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "US cap-and-trade review, not part of the EU ETS focus.",
+   "tags": [
+    "rggi",
+    "carbon market",
+    "us policy"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583275/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "79faf2ee7b04"
+  },
+  {
+   "title": "Climate Action Reserve Adopts Well Plugging Protocol",
+   "headline": "The Climate Action Reserve has adopted a protocol for decommissioning oil and gas wells.",
+   "summary": "The Climate Action Reserve adopted its modular protocol for decommissioning oil and gas wells before the end of their lifecycle. It sets requirements for measuring, reporting and verifying greenhouse gas reductions.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Offset protocol for wells touches methane and gas but is US-focused.",
+   "tags": [
+    "well plugging",
+    "methane",
+    "offsets"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/583186/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "3203982acf29"
+  },
+  {
+   "title": "Circularity Seen as Way to Reduce Europe's Material Dependency",
+   "headline": "An opinion piece argues that using fewer materials is a strategic necessity for Europe.",
+   "summary": "An opinion piece argues that as Europe moves from fossil fuels to metals and minerals, using fewer materials has become a strategic necessity. It frames circularity as a way to break Europe's material dependency.",
+   "doc_type": "other",
+   "interest": 1,
+   "interest_reason": "Circular economy opinion, outside the reader's listed topics.",
+   "tags": [
+    "circular economy",
+    "raw materials"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/opinion/circularity-can-break-europes-material-dependency/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a378cfbe668b"
+  },
+  {
+   "title": "ECB Raises Interest Rates to 2.75%",
+   "headline": "The European Central Bank raised its rates to 2.75% and lifted its inflation forecast.",
+   "summary": "The European Central Bank raised interest rates to 2.75% and lifted its inflation forecast. It warned of a more persistent energy shock.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Monetary policy, only indirectly linked to energy topics.",
+   "tags": [
+    "ecb",
+    "interest rates",
+    "energy shock"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/ecb-hikes-interest-rates-to-2-75/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "fb4e0e724fb9"
+  },
+  {
+   "title": "France and Belgium Deepen Nuclear Deterrence Cooperation",
+   "headline": "France and Belgium agreed a new framework for closer strategic coordination on nuclear deterrence.",
+   "summary": "France and Belgium have adopted a new framework that opens the door to closer strategic coordination on nuclear deterrence. The source gives few further details.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Nuclear deterrence is defence, not nuclear energy policy.",
+   "tags": [
+    "nuclear deterrence",
+    "france",
+    "belgium"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/france-and-belgium-deepen-cooperation-on-nuclear-deterrence/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e795ec97d304"
+  },
+  {
+   "title": "Britain Considers New Options for EU Relationship",
+   "headline": "UK Prime Minister Andy Burnham will set out a preferred option for the EU relationship before the next election.",
+   "summary": "The UK prime minister will set out a preferred option for the relationship with the EU ahead of the next general election. An informal consultation process is due to begin in 2027.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "UK-EU political relations, off-topic for the reader.",
+   "tags": [
+    "uk",
+    "eu relations"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/britain-consider-new-options-uk-eu-relationship-andy-burnham/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2723be122ae9"
+  },
+  {
+   "title": "Palm Oil Suppliers Face Rights and Deforestation Complaints",
+   "headline": "Many palm oil buyers still source from risky producers as new EU rules approach.",
+   "summary": "Companies can no longer ignore abuses in palm oil supply chains under EU law, but many still buy from risky producers. The article covers human rights and deforestation complaints ahead of new rules.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Palm oil supply chains are outside the reader's listed topics.",
+   "tags": [
+    "palm oil",
+    "deforestation",
+    "supply chains"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Politico Europe Energy",
+     "url": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "24890460cd53"
+  },
+  {
+   "title": "E3G Says UK Plan Will Not Cut Bills Fast Enough",
+   "headline": "E3G says the UK's 10-year plan will not reduce electricity bills quickly enough.",
+   "summary": "Climate think tank E3G, a clean energy policy group, says the UK's 10-year plan will not cut electricity bills fast enough. It welcomes the commitment to ending reliance on fossil fuels but says the benefits of clean power must be felt now.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Electricity bills and fossil phase-out match the reader's energy interests.",
+   "tags": [
+    "uk energy plan",
+    "electricity bills",
+    "fossil fuel phase out"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "E3G",
+     "url": "https://www.e3g.org/news/the-uk-s-10-year-plan-won-t-cut-electricity-bills-fast-enough/?utm_source=rss&utm_medium=rss&utm_campaign=the-uk-s-10-year-plan-won-t-cut-electricity-bills-fast-enough"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "e9c612928dbf"
+  },
+  {
+   "title": "Sandbag Trains Ukrainian Industry on CBAM Simulator",
+   "headline": "Sandbag brought its CBAM Simulator to Ukrainian energy and industry professionals in a training.",
+   "summary": "On 9 December, Sandbag presented its CBAM Simulator to Ukrainian energy and industry professionals. The training was organised by H2-diplo Office Ukraine.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "CBAM training in Ukraine is only loosely connected to the reader's ETS interests.",
+   "tags": [
+    "cbam",
+    "ukraine",
+    "training"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Sandbag",
+     "url": "https://sandbag.be/2026/12/17/sandbag-at-giz-training/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "9cdeb3f5a347"
+  },
+  {
+   "title": "Scale Energy Warns Grid Fee Savings for Industrial Storage Shrink from 2029",
+   "headline": "Industrial battery storage business model changes from 2029 as grid fee savings shrink.",
+   "summary": "Scale Energy's scenario calculations show that from 2029 the savings on grid fees for industrial battery storage will be marginal. The storage systems can instead earn additional revenue by trading electricity on the power market.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Relevant to grid tariffs and storage economics in the profile.",
+   "tags": [
+    "grid tariffs",
+    "battery storage",
+    "industry"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/17/scale-energy-agnes-frisst-ersparnisse-bei-netzentgelten-fuer-industriespeicher-fast-auf-stromhandel-zur-kompensation-nutzen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "61afb3c87d02"
+  },
+  {
+   "title": "Federal Government Adopts Bundesnetzagentur Security of Supply Report",
+   "headline": "Berlin endorses supply security report, but storage industry says batteries are underweighted.",
+   "summary": "The federal government has approved the Federal Network Agency's report on electricity supply security. It underlines the importance of recent power plant tenders and calls for more capacity, while the Bundesverband Neue Energiewirtschaft argues that the boom in battery storage is not adequately reflected.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Covers capacity needs and supply security, central to the profile.",
+   "tags": [
+    "security of supply",
+    "power plants",
+    "battery storage"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/17/kraftwerke-ueberbewertet-speicher-kommen-zu-kurz-bne-kritisiert-versorgungssicherheitsmonitoring-der-bundesnetzagentur/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "86bf0f08544f"
+  },
+  {
+   "title": "Varta Realigns Battery Storage Business Under Two Strategic Investors",
+   "headline": "Varta gains two strategic investors to expand its home and commercial storage business.",
+   "summary": "Varta's battery storage business is being reorganised under two new strategic investors, who will develop systems and services. The consortium is taking over the Nördlingen site, with focus on residential photovoltaic storage and commercial and industrial storage.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Battery storage company news, only loosely within profile topics.",
+   "tags": [
+    "battery storage",
+    "business"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/17/neuausrichtung-fuer-batteriespeichergeschaeft-von-varta/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6f93aaf69b98"
+  },
+  {
+   "title": "Esforin Takes Over Marketing of Capac Zinc-Halide Storage",
+   "headline": "Esforin will market Capac's zinc-halide batteries, starting with a pilot due in early 2027.",
+   "summary": "Esforin will market the zinc-halide battery storage systems of Capac. A pilot project in Bruchsal is due to connect to the grid in early 2027. According to the company, Capac's European project pipeline already reaches up to 2 gigawatt-hours of storage.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Battery storage marketing, peripheral to the profile.",
+   "tags": [
+    "battery storage",
+    "flexibility markets"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/17/esforin-uebernimmt-vermarktung-der-zink-halogenid-batteriespeicher-von-capac/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b4d697094048"
+  },
+  {
+   "title": "Baden-Württemberg Funds Eight Green Hydrogen Projects",
+   "headline": "Baden-Württemberg awards 37.6 million euros to eight green hydrogen electrolysis projects.",
+   "summary": "The state of Baden-Württemberg has awarded 37.6 million euros to eight projects producing green hydrogen. The funding is expected to trigger investments of 90 million euros and add 46.8 megawatts of electrolysis capacity. It was the second funding round of the state's Elektrolyseure programme.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Hydrogen infrastructure and production is a followed topic.",
+   "tags": [
+    "hydrogen",
+    "electrolysis",
+    "subsidies"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/17/baden-wurttemberg-vergibt-376-millionen-euro-forderung-fur-acht-projekte-zur-erzeugung-von-grunem-wasserstoff/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "063a93f6a831"
+  },
+  {
+   "title": "EnBW Approves 535 Megawatt Battery Storage at Former Nuclear Plant Site",
+   "headline": "EnBW approves a 535 megawatt battery storage project at Neckarwestheim, due in 2029.",
+   "summary": "EnBW's board has approved a battery storage project with 535 megawatts and 2.7 gigawatt-hours on the former cooling tower area of the Neckarwestheim nuclear plant. Commissioning is planned for 2029, with the investment to be refinanced through revenues from the electricity market.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Links battery storage with the nuclear phase-out site reuse.",
+   "tags": [
+    "battery storage",
+    "nuclear phase out",
+    "enbw"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/17/enbw-baut-27-gigawattstunden-speicher-auf-ehemaliger-akw-kuehlturmflaeche/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "743e076fc4aa"
+  },
+  {
+   "title": "Enervis Battery Storage Index Shows Revenues Falling Again in November",
+   "headline": "Large battery storage revenues fell again in November despite high electricity prices.",
+   "summary": "The Enervis battery storage index shows that revenues for large battery storage fell significantly again in November, even though electricity prices remained high. The index offers an independent assessment of historical and expected future revenues.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Market data on storage revenues, relevant to power markets.",
+   "tags": [
+    "battery storage",
+    "power markets",
+    "revenues"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/17/enervis-batteriespeicher-index-erloese-sinken-im-november-trotz-weiterhin-hoher-strompreise-erneut-deutlich/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "919db4cd9eee"
+  },
+  {
+   "title": "Commercial Paper Packaging Recycling Reaches 93 Percent",
+   "headline": "Commercial paper packaging reaches a 93 percent recycling rate, meeting the industry's voluntary pledge.",
+   "summary": "Commercial paper, cardboard and board packaging is recycled at a rate of 93 percent, the industry has fulfilled its voluntary commitment to the Federal Environment Ministry. The ministry sees this as a strong signal for climate protection and the circular economy.",
+   "doc_type": "press_release",
+   "interest": 1,
+   "interest_reason": "Waste recycling is outside the profile topics.",
+   "tags": [
+    "recycling",
+    "packaging"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/gewerbliche-verpackungen-aus-papier-pappe-und-karton-werden-fast-vollstaendig-recycelt-branche-erfuellt-selbstverpflichtung-gegenueber-bundesumweltministerium"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "23e6454434c8"
+  },
+  {
+   "title": "Federal Network Agency Approves Another Elbe Cable Tunnel",
+   "headline": "Federal Network Agency approves a further cable tunnel under the Elbe.",
+   "summary": "The Federal Network Agency has approved another cable tunnel under the Elbe as part of grid expansion. The candidate contained no further details.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Grid expansion is a followed topic, though details are sparse.",
+   "tags": [
+    "grid expansion",
+    "transmission"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "Bundesnetzagentur",
+     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261217_V48.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "83ce17117a4d"
+  },
+  {
+   "title": "Reiche Expects Germany to Get Through Winter Despite Low Gas Storage",
+   "headline": "Economy minister Reiche is confident Germany will get through winter despite low gas storage.",
+   "summary": "German gas storage facilities are unusually empty, and many cold months could still lie ahead. Economy Minister Katherina Reiche nonetheless expresses confidence that the country will get through the winter.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Gas storage levels are a must-follow topic in the profile.",
+   "tags": [
+    "gas storage",
+    "security of supply",
+    "winter"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energieversorgung-reiche-zum-gas-werden-uber-den-winter-kommen-16424403.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "3b6035086683"
+  },
+  {
+   "title": "Reiche Admits Risk to Poorer Households in a Cold Winter",
+   "headline": "Economy ministry concedes poorer households may cut heating use if gas becomes expensive.",
+   "summary": "The economy ministry currently assumes a relatively mild winter. According to a report, energy could become so expensive in a cold winter that low earners would have to cut their consumption sharply. Minister Katherina Reiche acknowledged this risk.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas prices and gas storage risks directly match the profile.",
+   "tags": [
+    "gas prices",
+    "households",
+    "winter"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/heizung-aus-wegen-teurem-gasreiche-raumt-risiko-fur-armere-haushalte-bei-kaltem-winter-ein-16421184.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "2523c44e5720"
+  },
+  {
+   "title": "Ifo Business Climate Rises but Recovery Stays Modest",
+   "headline": "Ifo business climate improves, but weak investment keeps the recovery subdued.",
+   "summary": "The Ifo business climate index has risen, yet investment remains weak and the Christmas business is sluggish. Forecasts for the German economy next year point to a modest recovery.",
+   "doc_type": "data",
+   "interest": 1,
+   "interest_reason": "General economic news, outside the energy profile.",
+   "tags": [
+    "economy",
+    "business climate"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-deutsche-wirtschaft-ifo-klima-steigt-der-aufschwung-bleibt-aber-verhalten-16421870.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "23c5abca2944"
+  },
+  {
+   "title": "DUH Seeks Revocation of Nord Stream 2 Permits",
+   "headline": "Environmental group DUH asks German authorities to revoke Nord Stream 2 approvals.",
+   "summary": "The Deutsche Umwelthilfe (DUH), an environmental NGO, has applied for the revocation of approvals for Nord Stream 2. The pipelines are heavily damaged and unused, and the group argues that German authorities should also cancel the permits.",
+   "doc_type": "press_release",
+   "interest": 3,
+   "interest_reason": "Gas infrastructure is followed, but this is an NGO demand.",
+   "tags": [
+    "gas infrastructure",
+    "nord stream 2",
+    "permits"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-gas-pipeline-duh-beantragt-aufhebung-von-genehmigungen-fur-nord-stream-2-16421776.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0f6c725e23a3"
+  },
+  {
+   "title": "Capacity Market to Cushion Power Gaps from 2032",
+   "headline": "Government relies on tenders and a capacity market to cover power shortfalls from 2032.",
+   "summary": "The Federal Network Agency sees rising risks of dark doldrums and grid bottlenecks until 2037. The government is relying on tenders and a capacity market to cushion possible supply gaps from 2032.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Capacity markets are a core followed topic in the profile.",
+   "tags": [
+    "capacity market",
+    "security of supply",
+    "grid"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1b8eddf53492"
+  },
+  {
+   "title": "Green Electricity Supplier Grüüün Files for Insolvency",
+   "headline": "Green power supplier Grüüün has filed for insolvency after cancelling customer contracts.",
+   "summary": "Green electricity supplier Grüüün has filed for insolvency under self-administration. The company had advertised price guarantees but recently cancelled contracts.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Retail energy market failure, somewhat relevant to outages and tariffs.",
+   "tags": [
+    "electricity retail",
+    "insolvency"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energieversorger-stromanbieter-grueueuen-ist-insolvent-folgen-fuer-kunden/100278708.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "a5e3ea2a6410"
+  },
+  {
+   "title": "US Investor Joins Energy Trading Platform Enmacc",
+   "headline": "US investor Sixth Street takes a stake in energy trading platform Enmacc.",
+   "summary": "Enmacc offers an alternative to exchange and telephone trading for municipal utilities and energy companies, and is growing strongly. The new major investor Sixth Street wants to benefit from the company's growth and its AI offerings.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Energy trading startup news, peripheral to the profile.",
+   "tags": [
+    "energy trading",
+    "startups"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-us-investor-steigt-bei-energiehandelsplattform-enmacc-ein/100277685.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c5ef0899ffc6"
+  },
+  {
+   "title": "Early Dike Projects on the North Sea Coast",
+   "headline": "Historians examine early dike projects and old conflicts behind North Sea coastal protection.",
+   "summary": "An overview looks at how environmental historians can help improve climate adaptation on the German North Sea coast. It takes stock of the early history of dike protection.",
+   "doc_type": "other",
+   "interest": 1,
+   "interest_reason": "Coastal history, outside the profile topics.",
+   "tags": [
+    "coastal protection",
+    "climate adaptation"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wissen/erde-klima/die-umweltgeschichte-der-ersten-deichbau-konflikte-an-der-nordsee-accg-201774419.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "71620d1231b3"
+  },
+  {
+   "title": "Flanders adds fewest onshore wind turbines since 2010",
+   "headline": "Flanders added only nine onshore wind turbines this year, the smallest expansion since 2010.",
+   "summary": "Nine new onshore wind turbines were installed in Flanders this year, adding 47 megawatts of capacity, the smallest growth in both turbine count and capacity since 2010. The Flemish government's target is 2,800 MW of onshore wind by 2030, which required more than 170 MW a year, so the current pace puts that goal at risk. Maarten Dedeyne, director of the Flemish Wind Energy Association, called for faster deployment to reach the 2030 target.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant Belgian energy policy, though wind is not a followed topic.",
+   "tags": [
+    "wind energy",
+    "flanders",
+    "renewables targets"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709909"
+    },
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.qENGj73Mw"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "f40328923007"
+  },
+  {
+   "title": "Fluxys invests nearly half a billion euros in Elia capital increase",
+   "headline": "Gas grid operator Fluxys invests almost half a billion euros in Elia's capital increase.",
+   "summary": "Fluxys, the Belgian gas infrastructure operator, invested almost half a billion euros in the recent capital increase of Elia Group, helping the municipal reference shareholder NextGrid Holding take part. The deal makes Fluxys a key shareholder in the electricity transmission company Elia. The capital increase took place earlier this month.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches grid expansion and gas infrastructure interests.",
+   "tags": [
+    "grid investment",
+    "elia",
+    "fluxys",
+    "gas infrastructure"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709881"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "7094acdafe03"
+  },
+  {
+   "title": "Colruyt family's Virya Energy takes stake in French green hydrogen producer Lhyfe",
+   "headline": "Colruyt family's energy arm Virya takes over 5 percent of green hydrogen producer Lhyfe.",
+   "summary": "Virya Energy, the energy division of the Colruyt family, has acquired a stake of just over 5 percent in Lhyfe, a French producer of green hydrogen. Following the investment, Lhyfe's share price rose 5 percent on the Paris stock exchange. The move signals continued family confidence in green hydrogen.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Directly matches the hydrogen interest in the reader profile.",
+   "tags": [
+    "green hydrogen",
+    "investment",
+    "lhyfe"
+   ],
+   "published": "2026-12-17",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709778"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "e0de70cd69ad"
+  }
+ ],
+ "generated_at": "2026-12-18T05:06:00+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 14350,
+  "output_tokens": 10945,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.006907
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "feed_errors": [],
+ "profile_set": true
+}
