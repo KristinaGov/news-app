@@ -1,6 +1,6 @@
 {
  "category": "eu",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "European Parliament Legislative Observatory",
  "train_url": "https://www.europarl.europa.eu/legislative-train/",
  "files": [
@@ -31,6 +31,25 @@
    "next": null,
    "checked": "2026-12-18",
    "changed": "2026-12-18"
+  },
+  {
+   "ref": "2026/0410(COD)",
+   "added": "2026-12-19",
+   "title": "Measures responding to the severe increase in fertiliser and energy prices due to the impact of the Middle East crisis, enhancing water resilience and climate preparedness: simplification and adaptation of certain interventions to the end of the CAP programming period",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0410(COD)",
+   "committees": [],
+   "rapporteurs": [],
+   "stage": "Preparatory phase in Parliament",
+   "first_event": {
+    "date": "2026-12-17",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-17",
+    "text": "Legislative proposal published"
+   },
+   "next": null,
+   "checked": "2026-12-19"
   },
   {
    "ref": "2026/0085(COD)",
@@ -201,6 +220,82 @@
    "next": null,
    "checked": "2026-12-18",
    "changed": "2026-12-18"
+  },
+  {
+   "ref": "2026/0399(COD)",
+   "added": "2026-12-19",
+   "title": "Circular Economy Act",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0399(COD)",
+   "committees": [],
+   "rapporteurs": [],
+   "stage": "Preparatory phase in Parliament",
+   "first_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "next": null,
+   "checked": "2026-12-19"
+  },
+  {
+   "ref": "2026/0398(COD)",
+   "added": "2026-12-19",
+   "title": "Circular Economy Act: waste electrical and electronic equipment (WEEE)",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0398(COD)",
+   "committees": [],
+   "rapporteurs": [],
+   "stage": "Preparatory phase in Parliament",
+   "first_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "next": null,
+   "checked": "2026-12-19"
+  },
+  {
+   "ref": "2026/0397(COD)",
+   "added": "2026-12-19",
+   "title": "Circular Economy Act: waste management and waste from extractive industries",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0397(COD)",
+   "committees": [],
+   "rapporteurs": [],
+   "stage": "Preparatory phase in Parliament",
+   "first_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "next": null,
+   "checked": "2026-12-19"
+  },
+  {
+   "ref": "2026/0104(COD)",
+   "added": "2026-12-19",
+   "title": "Circular Economy Act: landfill of waste (recast)",
+   "link": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0104(COD)",
+   "committees": [],
+   "rapporteurs": [],
+   "stage": "Preparatory phase in Parliament",
+   "first_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "last_event": {
+    "date": "2026-12-15",
+    "text": "Legislative proposal published"
+   },
+   "next": null,
+   "checked": "2026-12-19"
   },
   {
    "ref": "2025/0419(COD)",
