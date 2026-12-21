@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-21",
+ "items": [],
+ "generated_at": "2026-12-21T05:07:04+00:00",
+ "model": "",
+ "usage": {
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "web_searches": 0,
+  "calls": 0,
+  "cost_usd": 0.0
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "error": "openai/gpt-6-luna: HTTP 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}; an"
+  },
+  {
+   "category": "de",
+   "error": "openai/gpt-6-luna: HTTP 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}; an"
+  },
+  {
+   "category": "be",
+   "error": "openai/gpt-6-luna: HTTP 401: {\"error\":{\"message\":\"API key expired.\",\"code\":401,\"metadata\":{\"headers\":{\"WWW-Authenticate\":\"Bearer error=\\\"invalid_token\\\", error_description=\\\"API key expired\\\"\"}}}}; an"
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [
+  "EU: web search failed",
+  "EU: summaries failed",
+  "Germany: web search failed",
+  "Germany: summaries failed",
+  "Belgium: web search failed",
+  "Belgium: summaries failed"
+ ],
+ "feed_errors": [],
+ "profile_set": true
+}
