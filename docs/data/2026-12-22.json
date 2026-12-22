@@ -869,16 +869,132 @@
    "category": "be",
    "via": "rss",
    "id": "65cf5f7b6083"
+  },
+  {
+   "title": "Czechia asks Brussels to delay first ETS2 auctions",
+   "headline": "Czechia asks the Commission to halt the first auctions under the new carbon market for buildings and road fuels.",
+   "summary": "Czechia has asked the European Commission to halt the first auctions of allowances under the EU's new carbon market covering buildings and road transport fuels, less than a month before sales are due to begin. The Czech prime minister warned that the market \"cannot be reversed\" once these sales start.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly covers ETS2 rollout, a core followed topic.",
+   "tags": [
+    "ets2",
+    "carbon market",
+    "auctions",
+    "czechia"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584454/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "5258adf5baba"
+  },
+  {
+   "title": "UK policies would leave emissions 30% above 2030 target",
+   "headline": "UK government projections show current policies leaving emissions about 77 million tonnes CO2e above the 2030 target.",
+   "summary": "The UK government published projections in a report to the UN showing that its existing policies would leave greenhouse gas emissions around 77 million tonnes of CO2e above its 2030 climate target. The report was published on Tuesday.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Climate target gap is outside the reader's EU energy and ETS focus.",
+   "tags": [
+    "uk",
+    "climate targets",
+    "emissions"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584327/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7fbd69518c8e"
+  },
+  {
+   "title": "Photovoltaic installers caught between exception and rule",
+   "headline": "A court ruling on which work solar installers may perform has revived debate over craft registration rules.",
+   "summary": "A ruling by the OLG Koblenz court, which also addressed entry in the Handwerksrolle craft register, has renewed debate over which tasks photovoltaic installers may carry out. Craft associations say the ruling confirms their legal position, but they struggle to set this out clearly.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Solar installer scope is peripheral to the reader's listed topics.",
+   "tags": [
+    "solar",
+    "photovoltaics",
+    "craft regulation"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/21/photovoltaik-installateure-zwischen-ausnahme-und-regel/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "a406a724dd47"
+  },
+  {
+   "title": "The Mobility House takes over Sonnen E-Services",
+   "headline": "Munich company The Mobility House is acquiring Sonnen E-Services to expand its home energy offering.",
+   "summary": "Munich-based The Mobility House is buying Sonnen E-Services. The company aims to combine its bidirectional charging expertise with networking of photovoltaics, storage and wallboxes. The deal also expands its private customer business with integrated energy solutions for cars and homes.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Company deal in home storage and charging, only loosely tied to the profile.",
+   "tags": [
+    "home storage",
+    "bidirectional charging",
+    "acquisitions"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/21/the-mobility-house-uebernimmt-sonnen-e-services/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c9f13e9a5081"
+  },
+  {
+   "title": "New grid fee rules: solar power no longer free to feed into the grid",
+   "headline": "The Federal Network Agency plans new grid fee rules that would end free feed-in of solar power.",
+   "summary": "The Bundesnetzagentur, Germany's federal network regulator, wants to change who pays for grid use with new grid fee rules. Under the current arrangement, everyone uses the grid, but some users pay little or nothing for it. The exact costs of the new approach cannot yet be calculated precisely.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Grid tariffs are a core followed topic in the reader profile.",
+   "tags": [
+    "grid tariffs",
+    "solar",
+    "bundesnetzagentur"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/solarstrom-darf-nicht-mehr-gratis-ins-netz-f-a-z-201795159.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "3d007f94a296"
   }
  ],
- "generated_at": "2026-12-22T17:14:07+00:00",
+ "generated_at": "2026-12-22T17:30:36+00:00",
  "model": "anthropic/claude-haiku-5.5",
  "usage": {
-  "input_tokens": 31058,
-  "output_tokens": 9339,
-  "web_searches": 9,
-  "calls": 6,
-  "cost_usd": 0.070653
+  "input_tokens": 4764,
+  "output_tokens": 1597,
+  "web_searches": 0,
+  "calls": 2,
+  "cost_usd": 0.001275
  },
  "search_log": [
   {
@@ -928,5 +1044,6 @@
  ],
  "errors": [],
  "feed_errors": [],
- "profile_set": true
+ "profile_set": true,
+ "ai_failed": []
 }
