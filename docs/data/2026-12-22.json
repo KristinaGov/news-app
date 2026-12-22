@@ -1,16 +1,917 @@
 {
  "date": "2026-12-22",
- "items": [],
- "generated_at": "2026-12-22T05:06:22+00:00",
- "model": "",
+ "items": [
+  {
+   "title": "Commission seeks feedback on revised hydrogen delegated regulations",
+   "headline": "The Commission has opened a six-week feedback period on two draft hydrogen delegated regulations.",
+   "summary": "The European Commission published two draft delegated regulations on renewable and low-carbon hydrogen and launched a six-week call for feedback that runs through the Christmas break. The drafts revise the existing hydrogen rules.",
+   "doc_type": "consultation",
+   "interest": 5,
+   "interest_reason": "Matches reader's hydrogen infrastructure and industry interests.",
+   "tags": [
+    "hydrogen",
+    "eu regulation",
+    "low-carbon fuels"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "0392010513c9"
+  },
+  {
+   "title": "Renewables reached 26.6% of EU final energy use in 2025",
+   "headline": "Renewables supplied 26.6% of EU final energy consumption in 2025, still well short of the 2030 target.",
+   "summary": "Eurostat data show renewables accounted for 26.6% of gross final energy consumption in the EU in 2025, up 1.4 percentage points from 2024. The share remains 15.9 points below the 2030 target of 42.5%, which would require an average annual increase of 3.2 points from 2026 to 2030.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Relevant energy context, though not a core profile topic.",
+   "tags": [
+    "renewables",
+    "eurostat",
+    "energy targets"
+   ],
+   "published": "2026-12-20",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261221-1"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "f4460a3cb6cd"
+  },
+  {
+   "title": "Commission seeks evidence for European Heatwave Plan",
+   "headline": "The Commission has opened a call for evidence on a European Heatwave Plan, open until 27 January 2027.",
+   "summary": "The European Commission launched a call for evidence to prepare a European Heatwave Plan. Stakeholders can submit feedback until 27 January 2027.",
+   "doc_type": "consultation",
+   "interest": 3,
+   "interest_reason": "Climate policy relevant, but outside the core profile topics.",
+   "tags": [
+    "climate adaptation",
+    "heatwaves",
+    "consultation"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/commission-seeks-feedback-prepare-european-heatwave-plan-2026-12-22_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "830134c74357"
+  },
+  {
+   "title": "Commission approves Czech state aid for Dukovany nuclear units",
+   "headline": "The Commission has approved Czech state aid for two new nuclear units at Dukovany.",
+   "summary": "Under EU state aid rules, the European Commission approved a Czech support package for the construction and operation of two new nuclear units at the Dukovany site. The approval clears the way for the public funding.",
+   "doc_type": "press_release",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's nuclear expansion interest.",
+   "tags": [
+    "nuclear",
+    "state aid",
+    "czechia"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "EC Press Corner",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "3703c9013b0f"
+  },
+  {
+   "title": "EUAs drift lower as holiday volumes thin",
+   "headline": "EU carbon prices eased slightly as trading volumes dwindled ahead of the holiday break.",
+   "summary": "EU carbon allowances declined marginally on Tuesday after a midday sell-off pushed prices down by as much as 1.2%. The market traded mostly sideways amid low volume and volatility, while UK allowances narrowed their discount to EUAs to the smallest since early 2023.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Core EU ETS price tracking, matching the reader's ETS price interest.",
+   "tags": [
+    "eu ets",
+    "carbon prices",
+    "euas"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584251/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2f627be704b1"
+  },
+  {
+   "title": "Netherlands and UK sign CO2 transport and storage memorandum",
+   "headline": "The Netherlands and the UK signed a memorandum enabling Dutch CO2 to be stored under the North Sea.",
+   "summary": "The Netherlands and the United Kingdom signed a memorandum of understanding under the London Protocol of the International Maritime Organization. It enables cross-border transport and storage of Dutch CO2 at UK sites under the North Sea.",
+   "doc_type": "other",
+   "interest": 4,
+   "interest_reason": "Relevant to carbon storage and gas infrastructure interests.",
+   "tags": [
+    "co2 storage",
+    "netherlands",
+    "uk"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584424/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "6376688d9e18"
+  },
+  {
+   "title": "EU Market Stability Reserve raises invalidation threshold",
+   "headline": "The MSR's invalidation threshold rises from 400 million to 700 million allowances from 24 December.",
+   "summary": "The EU Emissions Trading System's Market Stability Reserve will start invalidating allowances held above 700 million, instead of 400 million, from 24 December. The change alters how many allowances are removed from circulation.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Direct EU ETS regulatory change, central to the reader's ETS1 interest.",
+   "tags": [
+    "eu ets",
+    "market stability reserve",
+    "carbon market"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584335/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "8308450dbe3d"
+  },
+  {
+   "title": "Clean Energy Wire previews energy policy agenda for 2027",
+   "headline": "Implementation and affordability of energy plans will define Merz government's 2027 energy agenda.",
+   "summary": "Clean Energy Wire looks ahead to 2027 and says the implementation and affordability of the government's energy plans will shape the Merz administration's work. The preview focuses on how the planned measures are put into practice and what they cost consumers.",
+   "doc_type": "other",
+   "interest": 3,
+   "interest_reason": "General German energy policy outlook, broadly relevant to tracked topics",
+   "tags": [
+    "energy policy",
+    "germany",
+    "outlook"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "Clean Energy Wire",
+     "url": "https://www.cleanenergywire.org/news/preview-2027-implementation-and-affordability-energy-plans-will-shape-merz-governments-future"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "13e532dfb4ae"
+  },
+  {
+   "title": "Home storage and electric cars can now trade on the power market",
+   "headline": "Home batteries and electric vehicles may now participate in Germany's electricity market under new rules.",
+   "summary": "According to pv magazine, 23 GWh of home storage and 3.3 million electric cars can now take part in the power market. The rules have applied since 7 October, but their practical use will take considerable time to materialise.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Market participation rules touch storage topics, but not core profile areas",
+   "tags": [
+    "storage",
+    "power market",
+    "flexibility"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/22/der-rahmen-steht-jetzt-folgt-die-umsetzung/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "f3b93886f8c3"
+  },
+  {
+   "title": "Inframind aims to cut grid connection checks to minutes",
+   "headline": "Aachen start-up Inframind uses AI to speed up grid connection reviews for network operators.",
+   "summary": "Aachen start-up Inframind has developed a system that combines data from grid operators' more than 200 unconnected data systems using artificial intelligence and triggers grid calculations. According to the company, grid connection requests can be checked in minutes instead of months, which would benefit project developers.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Directly addresses grid expansion and connection bottlenecks in the profile",
+   "tags": [
+    "grid connection",
+    "grid expansion",
+    "digitalisation"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/22/start-up-des-monats-inframind-will-netzanschlusspruefungen-von-monaten-auf-minuten-verkuerzen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "24153fe8c1c6"
+  },
+  {
+   "title": "EU escalates case over Germany's building modernisation law",
+   "headline": "The European Commission moves Germany's building directive infringement case to its second stage.",
+   "summary": "The EU infringement procedure against Germany over the inadequate implementation of the EU buildings directive has moved to a second stage. The federal government has two months to respond and is confident it can resolve the concerns, and the heat pump subsidy is not acutely at risk.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Relevant to heat pump policy in the residential sector",
+   "tags": [
+    "buildings",
+    "heat pumps",
+    "eu law"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/22/eu-prueft-gebaeudemodernisierungsgesetz/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "a11469cfc2a9"
+  },
+  {
+   "title": "Latest solar ground-mounted auction lowers average bid",
+   "headline": "Germany's latest large solar auction drew about double the bids and a lower average award value.",
+   "summary": "The most recent tender round for large ground-mounted photovoltaic plants was roughly twice oversubscribed, with 247 awards and a lowest award value of 3.00 cents per kilowatt-hour. The volume-weighted average award value fell significantly from the previous round to 4.48 cents per kilowatt-hour.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Solar auction pricing is relevant to market data, though outside core profile",
+   "tags": [
+    "solar",
+    "auctions",
+    "renewables"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/22/247-zuschlaege-fuer-photovoltaik-freiflaechenanlagen-niedrigster-zuschlagswert-bei-300-cent-pro-kilowattstunde/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "e7a2e8d726fb"
+  },
+  {
+   "title": "Battery storage revenues fall as market turns wintry in November",
+   "headline": "Battery storage revenues kept falling in November as the German power market shifted to winter conditions.",
+   "summary": "The German power market moved clearly into winter conditions in November, while battery revenues continued to decline in both wholesale and balancing energy markets. Lennard Wilkening, CEO of Suena Energy, analyses the November developments and what the changed conditions mean.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Battery market economics, adjacent to grid and market interests",
+   "tags": [
+    "batteries",
+    "power market",
+    "balancing"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/22/winterliche-marktbedingungen-batterieerloese-im-november/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0ec0af3b9233"
+  },
+  {
+   "title": "Radiation protection law reduces bureaucracy from 2027",
+   "headline": "The Bundesrat has passed a law cutting red tape in radiation protection, taking effect in 2027.",
+   "summary": "The Federal Environment Ministry reports that the law on reducing bureaucracy, digitalisation and modernising radiation protection law has cleared the Bundesrat. Extensive relief in radiation protection rules will take effect in 2027.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Radiation protection rules are peripheral to the nuclear interest",
+   "tags": [
+    "radiation protection",
+    "regulation",
+    "bureaucracy"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/umfangreiche-buerokratieentlastung-im-strahlenschutz-nimmt-letzte-huerde"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "52964be8e1dd"
+  },
+  {
+   "title": "Municipal utility cooperation and grid operator costs",
+   "headline": "Cooperation and mergers between Germany's more than 850 grid operators could lower electricity costs.",
+   "summary": "More than 850 network operators supply electricity to German households, a structure that has grown historically and is often inefficient. Cooperation and mergers could cut consumer costs, though concerns have also been raised.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Grid operator structure and grid tariffs match the profile",
+   "tags": [
+    "grid tariffs",
+    "grid operators",
+    "costs"
+   ],
+   "published": "2026-12-20",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "06d9af357a44"
+  },
+  {
+   "title": "Hydrogen buses in Brandenburg: are they worth it?",
+   "headline": "A Brandenburg district is weighing hydrogen buses as high fuel prices push up local transport costs.",
+   "summary": "High fuel prices are raising costs in local public transport, and a Brandenburg district hopes new climate-friendly hydrogen buses can help. The report examines whether switching from diesel to hydrogen actually pays off.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Hydrogen use is a followed topic, though transport-focused",
+   "tags": [
+    "hydrogen",
+    "buses",
+    "transport"
+   ],
+   "published": "2026-12-19",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9086a48e9df8"
+  },
+  {
+   "title": "Lithuania introduces windfall tax on oil companies",
+   "headline": "Lithuania will tax the extra profits of oil companies as geopolitical crises push prices up.",
+   "summary": "Lithuania plans to tax the profits of oil companies, which have jumped as geopolitical crises have driven oil prices higher. The government intends to use the revenue to strengthen the country's security.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Oil windfall taxes are relevant to energy markets, outside core profile",
+   "tags": [
+    "oil",
+    "taxation",
+    "lithuania"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energiepreise-litauen-fuhrt-ubergewinnsteuer-fur-olkonzerne-ein-16444957.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7eb49cc7fbe9"
+  },
+  {
+   "title": "Czech Republic ends fuel price cap at year end",
+   "headline": "The Czech Republic will end its fuel price cap and diesel discount on 31 December, while Germany introduces one.",
+   "summary": "The Czech fuel price cap ends on 31 December, and its diesel discount also expires, which affects motorists at the border. Germany is introducing a similar regulation in the new year.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Fuel price measures are peripheral to the profile",
+   "tags": [
+    "fuel prices",
+    "czech republic",
+    "taxation"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energie-tschechien-schafft-spritpreisdeckel-zum-jahresende-ab-16444206.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "99438c18dc35"
+  },
+  {
+   "title": "Federal government extends job guarantee for PCK Schwedt refinery",
+   "headline": "The federal government extends the job guarantee for the PCK refinery in Schwedt after Russian oil stopped flowing.",
+   "summary": "Russian oil no longer flows to the PCK refinery in Schwedt, and replacement supplies are securing operations. The federal government has extended a job guarantee for employees, at least for the time being.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Refinery supply and fossil fuel transition issues match profile",
+   "tags": [
+    "refinery",
+    "oil supply",
+    "schwedt"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/potsdam/brandenburg/dpa-energieversorgung-bund-verlangert-jobgarantie-fur-pck-schwedt-16444060.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "36e7c224518f"
+  },
+  {
+   "title": "Bundesrat approves energy price cap and other laws",
+   "headline": "The Bundesrat has approved a series of laws, including a fuel price cap, on 18 December.",
+   "summary": "Alongside reviewing an AfD ban procedure, the Bundesrat approved several laws covering energy, intelligence services and care. The overview lists the decisions taken.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Includes a fuel price cap, which touches energy policy",
+   "tags": [
+    "bundesrat",
+    "energy policy",
+    "legislation"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/dpa-spritpreisdeckel-bis-zuckersteuer-diese-beschlusse-hat-der-bundesrat-schon-gefasst-16425453.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "98bf2f3903f5"
+  },
+  {
+   "title": "Nordex wins record US wind order",
+   "headline": "Turbine maker Nordex has secured its largest order yet for a US wind project.",
+   "summary": "Wind turbine manufacturer Nordex has reached an important milestone with its largest US project to date. The company cannot, however, count on support from the US president.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Wind industry business news, outside core profile",
+   "tags": [
+    "wind",
+    "nordex",
+    "united states"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/windkraft-nordex-sichert-sich-neuen-rekordauftrag-in-den-usa/100279668.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "69a154979e14"
+  },
+  {
+   "title": "Oil and gas prices fall by nearly a third from October peak",
+   "headline": "Oil and gas prices have dropped sharply from their October highs, with shipping and China playing a role.",
+   "summary": "Energy prices have fallen considerably since their October peaks. Shipowners are adopting a special strategy for the Strait of Hormuz, and China plays a key role in the price development.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas and oil market price moves are relevant to gas supply interests",
+   "tags": [
+    "oil prices",
+    "gas prices",
+    "markets"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-warum-die-oel-und-gaspreise-wieder-deutlich-gesunken-sind/100278393.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "23573621fc85"
+  },
+  {
+   "title": "Uniper exits OPAL gas pipeline stake",
+   "headline": "Uniper is selling its stake in the OPAL gas pipeline to meet a European Commission condition.",
+   "summary": "Uniper is selling its share in the roughly 470-kilometre OPAL pipeline. The gas trader is fulfilling a condition imposed by the European Commission.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly concerns gas infrastructure, a core profile topic",
+   "tags": [
+    "gas infrastructure",
+    "pipelines",
+    "uniper"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-uniper-steigt-aus-gaspipeline-opal-aus/100279541.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "13651b948df5"
+  },
+  {
+   "title": "Baden-Württemberg approves gigawatt-scale battery storage",
+   "headline": "A large battery storage project planned in Baden-Württemberg has received its construction permit.",
+   "summary": "A gigantic battery storage facility near Pulverdingen has been granted a construction permit. It is meant to hold an amount of electricity equal to the daily consumption of hundreds of thousands of single-family homes.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Large-scale storage and grid stability fit the profile's storage interest",
+   "tags": [
+    "battery storage",
+    "grid stability",
+    "baden-württemberg"
+   ],
+   "published": "2026-12-19",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    },
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-eine-der-groessten-batterien-europas-in-baden-wuerttemberg-geplant/100279035.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "64f80bb139e1"
+  },
+  {
+   "title": "Wind industry calls for smarter grids and criticises minister",
+   "headline": "Wind energy executive Bärbel Heidebroek calls for smarter grids and criticises Economy Minister Reiche.",
+   "summary": "Bärbel Heidebroek, who leads the Landwind group, says Germany's grids are not keeping pace with renewables expansion and says Germany is being laughed at across Europe. She criticises Economy Minister Katherina Reiche for implementing her ideas uncompromisingly.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid expansion criticism matches the profile's grid interests",
+   "tags": [
+    "grid expansion",
+    "wind",
+    "policy debate"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-ganz-europa-lacht-uber-deutschland-windenergie-managerin-fordert-digitalere-und-intelligentere-netze-16438033.html"
+    },
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7cbb1e0a4d67"
+  },
+  {
+   "title": "Gas supply secure, regulator says despite high prices",
+   "headline": "The Federal Network Agency sees no reason for concern over gas supply despite high prices.",
+   "summary": "High gas prices are weighing on households and industry, and the DGB union has warned that machines could be shut down. The Federal Network Agency has assessed the supply situation and says gas is available worldwide but expensive.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas supply security and costs match the gas infrastructure interest",
+   "tags": [
+    "gas supply",
+    "prices",
+    "regulator"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-teures-heizen-netzagentur-sieht-bei-gasversorgung-keinen-grund-zur-sorge-16439422.html"
+    },
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-teures-heizen-netzagentur-wegen-gasversorgung-nicht-in-sorge-16437440.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8e63aa519261"
+  },
+  {
+   "title": "Coastal cities demand tax revenue from offshore wind parks",
+   "headline": "Coastal cities are suing to receive trade tax revenue from offshore wind parks.",
+   "summary": "Wind turbines in the North and Baltic Seas generate millions in trade tax, but coastal cities benefit little. Several municipalities are now taking legal action to secure more money.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Offshore wind local finance, peripheral to profile",
+   "tags": [
+    "offshore wind",
+    "municipal finance",
+    "tax"
+   ],
+   "published": "2026-12-19",
+   "sources": [
+    {
+     "name": "Spiegel Energiewende",
+     "url": "https://www.spiegel.de/politik/deutschland/oekostrom-in-norddeutschland-kuestenstaedte-fordern-steuereinnahmen-aus-offshore-windparks-a-fa3b05df-e1c2-4475-826f-a34f0bc50423#ref=rss"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "34a05b65311f"
+  },
+  {
+   "title": "Reiche sees chance for small modular reactors",
+   "headline": "Economy Minister Reiche hopes to reverse Germany's nuclear course within this legislative term.",
+   "summary": "The last German nuclear plants went offline in 2023, and Economy Minister Katherina Reiche sees reasons to reconsider the course during this legislature. She is looking at small modular reactors as a possibility.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Nuclear expansion and phase-out reversal are core profile topics",
+   "tags": [
+    "nuclear",
+    "small modular reactors",
+    "policy"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/warum-katherina-reiche-auf-eine-baldige-atomkraft-wende-hofft-accg-201798987.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "bbe77f2ce831"
+  },
+  {
+   "title": "How to make electricity cheaper in Germany",
+   "headline": "Electricity prices have more than doubled since the start of the year, raising questions about competitiveness.",
+   "summary": "The electricity price has more than doubled since the beginning of the year. The article asks how power can become permanently competitive without the state having to inject ever larger sums.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Electricity price and energy transition affordability match profile",
+   "tags": [
+    "electricity prices",
+    "energy transition",
+    "subsidies"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/so-koennte-strom-guenstiger-werden-accg-201727586.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b6c255d98735"
+  },
+  {
+   "title": "Study questions climate damage cost estimates",
+   "headline": "Recalculations reveal serious errors in prominent estimates of climate damage costs.",
+   "summary": "Prominent studies put the damage caused by global warming in the trillions of dollars, but recalculations reveal serious errors. The article asks whether the science is overwhelmed by the task.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Climate damage economics is outside the profile's energy focus",
+   "tags": [
+    "climate damage",
+    "economics",
+    "research"
+   ],
+   "published": "2026-12-20",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/klimaschaeden-in-billionenhoehe-gravierende-fehler-in-prominenten-studien-201774072.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9894d41afcd1"
+  },
+  {
+   "title": "Chinese wind industry expansion threatens Europe",
+   "headline": "A confidential document shows how China is building a global wind industry and warns Europe.",
+   "summary": "A confidential document reportedly shows how Beijing is pursuing the wind industry, which could become the next global player. It warns of consequences for Europe's wind industry.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Wind industry competition, peripheral to profile",
+   "tags": [
+    "wind industry",
+    "china",
+    "industrial policy"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-wie-china-die-naechste-industrie-domaene-uebernimmt/100271031.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "2e86a3a40e5a"
+  },
+  {
+   "title": "Ekopak suspends trading as it works on a structural rescue",
+   "headline": "Trading in listed water treater Ekopak is suspended while it works on a comprehensive fix for its finances.",
+   "summary": "Trading in the listed water treatment company Ekopak was suspended on Monday pending a press release, with more company information expected no earlier than Tuesday. De Tijd reports that Ekopak is working on an all-encompassing structural solution to its financial problems, which underlies the suspension of the share.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Environmental services firm with financial trouble; only loosely within profile topics.",
+   "tags": [
+    "water",
+    "company finances",
+    "markets"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10710326"
+    },
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10710168"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "e5bcf501a8bb"
+  },
+  {
+   "title": "Belgium opens auction for its largest offshore wind park",
+   "headline": "Belgium launches an auction for its biggest North Sea offshore wind park, the first in six years.",
+   "summary": "An auction procedure has started for a new offshore wind park off the Belgian coast, six years after the last turbine in the Belgian North Sea was built. Energy companies have seven months to submit a bid, though some uncertainties remain.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Offshore wind is energy infrastructure, relevant to the energy and grid interests.",
+   "tags": [
+    "offshore wind",
+    "north sea",
+    "tenders"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10710213"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "09a8fc615ccf"
+  },
+  {
+   "title": "Wallonia chooses a single gas and electricity distribution operator",
+   "headline": "The Walloon government will merge gas and electricity distribution into one network operator by 2029.",
+   "summary": "The Walloon government has decided that gas and electricity distribution will be entrusted to a single distribution network manager. The transfer of activities is planned for early 2029.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid structure and distribution governance match the grid and infrastructure interests.",
+   "tags": [
+    "distribution grid",
+    "wallonia",
+    "gas",
+    "electricity"
+   ],
+   "published": "2026-12-21",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10710287"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "d119603a0a5c"
+  },
+  {
+   "title": "Chamber authorises government to negotiate nuclear takeover with Engie",
+   "headline": "The Belgian Chamber has given the government a mandate to negotiate a deal with Engie to take over nuclear activities.",
+   "summary": "The Chamber of Representatives has authorised the government to conclude an agreement with Engie on the state taking over its nuclear activities. The mandate allows the government to continue negotiations.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the nuclear expansion and phase-out interests.",
+   "tags": [
+    "nuclear",
+    "engie",
+    "belgium",
+    "policy"
+   ],
+   "published": "2026-12-18",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10710049"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "94815c7b6b3b"
+  },
+  {
+   "title": "Real household income falls 1.4% this year, National Bank says",
+   "headline": "Belgian households' real income is set to fall 1.4 percent this year, the steepest drop since 1996.",
+   "summary": "According to a National Bank estimate reported by De Tijd and L'Echo, rising energy prices and government measures will reduce households' real income by 1.4 percent this year. It is the largest fall since 1996 and exceeds the loss seen in 2022.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Energy prices driving purchasing power loss; relevant as background to energy policy.",
+   "tags": [
+    "energy prices",
+    "purchasing power",
+    "households"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Knack",
+     "url": "https://www.knack.be/financien-economie-beurzen/nationale-bank-reele-inkomen-daalde-dit-jaar-met-14-procent/"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "3d25b5bf6f57"
+  },
+  {
+   "title": "Energy purchasing power law to be fully applied from 2027",
+   "headline": "The energy purchasing power law will take full effect from 1 January 2027, according to CREG.",
+   "summary": "CREG, the Belgian energy regulator, reports that the energy purchasing power law will be fully applied from 1 January 2027. The candidate provides no further detail.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Energy regulation affecting consumer prices; neutral relevance to profile.",
+   "tags": [
+    "energy regulation",
+    "purchasing power",
+    "creg"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "CREG news",
+     "url": "https://www.creg.be/nl/nieuws/wet-koopkracht-energie-volledig-voege-vanaf-1-januari-2027"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "65cf5f7b6083"
+  }
+ ],
+ "generated_at": "2026-12-22T17:14:07+00:00",
+ "model": "anthropic/claude-haiku-5.5",
  "usage": {
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "web_searches": 0,
-  "calls": 0,
-  "cost_usd": 0.0
+  "input_tokens": 31058,
+  "output_tokens": 9339,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.070653
  },
- "search_log": [],
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 11
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
  "categories": [
   {
    "id": "eu",
@@ -25,11 +926,7 @@
    "name": "Belgium"
   }
  ],
- "errors": [
-  "EU: summaries failed",
-  "Germany: summaries failed",
-  "Belgium: summaries failed"
- ],
+ "errors": [],
  "feed_errors": [],
  "profile_set": true
 }
