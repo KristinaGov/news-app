@@ -2,7 +2,7 @@
 
 // Raise this with every change to the app. The app compares it with the copy on the
 // server and offers an update when they differ.
-const APP_VERSION = "2026.11.22-2";
+const APP_VERSION = "2026.12.22-1";
 
 const $ = (id) => document.getElementById(id);
 const DOC_TYPES = {
@@ -98,6 +98,8 @@ function renderChrome() {
     `<button data-tab="${esc(t.id)}" class="${t.id === state.tab ? "on" : ""}">${esc(t.name)}</button>`).join("");
 
   const msgs = [];
+  if (state.day?.items?.some((i) => i.raw))
+    msgs.push("AI was unavailable for this briefing. Stories marked \"Not summarised\" are the sources' own headlines and text: not summarised, translated, filtered or rated. Check the OpenRouter key and credit.");
   if (state.day?.errors?.length) msgs.push("Incomplete briefing: " + state.day.errors.join("; "));
   if (state.day && state.day.profile_set === false && state.tab !== "notes")
     msgs.push("No interest profile yet, so ratings are neutral. Fill in config/profile.md.");
@@ -122,9 +124,10 @@ function cardHtml(item, showDate) {
       ${showDate ? `<span>${esc(catName(item.category))} · ${esc(niceDate(showDate))}</span>` : ""}
       ${item.published ? `<span>Published ${esc(item.published)}</span>` : ""}
       ${item.via === "search" ? `<span>found by web search</span>` : ""}
+      ${item.raw ? `<span class="badge raw">Not summarised</span>` : ""}
     </div>
     <p>${esc(item.summary)}</p>
-    <p class="why">Rating: ${esc(item.interest_reason)}</p>
+    <p class="why">${item.raw ? "" : "Rating: "}${esc(item.interest_reason)}</p>
     <div class="tags">${(item.tags || []).map((t) => "#" + esc(t)).join(" ")}</div>
     <div class="srcs">${sourcesHtml(item)}</div>
     <div class="actions">

@@ -48,6 +48,7 @@ MAX_PER_FEED = 8
 MAX_PER_PAGE = 5
 MAX_CANDIDATES = 40
 MAX_SEARCH_FINDINGS = 8
+RAW_TEXT_LIMIT = 500  # characters of source text shown when the AI is unavailable
 TEXT_LIMIT = 350
 SEEN_KEEP_DAYS = 30
 USER_AGENT = "Mozilla/5.0 (compatible; news-briefing-bot)"
@@ -440,6 +441,16 @@ Category: {cat['name']}: {cat['description']}
     return chat(key, models, body, parse_briefing)
 
 
+def raw_items(candidates):
+    """Stand-in for summarise() when no model answers: one story per candidate, with the
+    source's own title and text, not merged, translated, filtered or rated."""
+    return [{"title": c["title"], "headline": c["title"], "summary": c["text"][:RAW_TEXT_LIMIT],
+             "doc_type": "other", "interest": 3,
+             "interest_reason": "Not rated: the AI service was unavailable.",
+             "tags": [], "published": c["date"], "refs": [n], "raw": True}
+            for n, c in enumerate(candidates, 1)]
+
+
 # ---------- reader feedback from the private notes repo ----------
 
 def github_json(repo, path, token):
@@ -609,7 +620,7 @@ def main():
 
     feedback = load_feedback(today)
     neutral = not profile and not feedback
-    errors, feed_errors, used_models, search_log = [], [], set(), []
+    errors, feed_errors, used_models, search_log, ai_failed = [], [], set(), [], []
 
     for cat in config["categories"]:
         log(f"== {cat['name']}")
@@ -633,10 +644,13 @@ def main():
             items, model = summarise(key, summary_models, cat, today, candidates, profile,
                                      feedback, recent.get(cat["id"], [])[-25:])
         except ModelError as exc:
-            errors.append(f"{cat['name']}: summaries failed")
-            log(f"  summaries failed: {exc}")
-            continue
-        used_models.add(model)
+            # No model answered: show the feed items as they are, so the day is not empty.
+            # They are marked seen below like any other, so they are shown once only.
+            ai_failed.append(cat["name"])
+            log(f"  summaries failed, using the feed text as it is: {exc}")
+            items, model = raw_items(candidates), "feeds only, no AI"
+        else:
+            used_models.add(model)
 
         added = 0
         for item in items:
@@ -651,7 +665,8 @@ def main():
                 "summary": str(item.get("summary") or ""),
                 "doc_type": item.get("doc_type") if item.get("doc_type") in DOC_TYPES else "other",
                 "interest": 3 if neutral else max(1, min(5, interest)),
-                "interest_reason": ("No interest profile yet, so every item is rated 3." if neutral
+                "interest_reason": ("No interest profile yet, so every item is rated 3."
+                                    if neutral and not item.get("raw")
                                     else str(item.get("interest_reason") or "")),
                 "tags": [str(t).lower() for t in (item.get("tags") or [])][:4],
                 "published": str(item.get("published") or ""),
@@ -659,6 +674,8 @@ def main():
                 "via": "search" if all(c["via"] == "search" for c in refs) else "rss",
                 "id": hashlib.sha1(norm_url(sources[0]["url"]).encode()).hexdigest()[:12],
             }
+            if item.get("raw"):
+                record["raw"] = True
             if any(existing["id"] == record["id"] for existing in day["items"]):
                 continue
             day["items"].append(record)
@@ -681,6 +698,8 @@ def main():
         "search_log": (day.get("search_log") or []) + search_log,
         "categories": [{"id": c["id"], "name": c["name"]} for c in config["categories"]],
         "errors": errors,
+        # Categories whose stories this run are unsummarised feed items (the app warns).
+        "ai_failed": ai_failed,
         "feed_errors": feed_errors,
         "profile_set": bool(profile),
     })
@@ -693,6 +712,10 @@ def main():
     log(f"Done: {len(day['items'])} stories for {today}, {len(errors)} errors.")
     log(f"AI use this run: {USAGE['input_tokens']} tokens in, {USAGE['output_tokens']} out, "
         f"{USAGE['web_searches']} web searches, {USAGE['calls']} calls, ${USAGE['cost_usd']:.4f}.")
+    # The day file is written and gets committed either way; a failed run is the signal
+    # on GitHub that the AI service needs a look (key, credit, model names).
+    if ai_failed:
+        sys.exit("AI unavailable, feed items shown unsummarised for: " + ", ".join(ai_failed))
     if errors and len(errors) >= len(config["categories"]):
         sys.exit("Every category failed: " + "; ".join(errors))
 
