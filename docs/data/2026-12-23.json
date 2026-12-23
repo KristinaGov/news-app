@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "title": "UK carbon regulator rules out 2027 free allowance cuts",
+   "headline": "UK regulator drops across-the-board 2027 free allowance cut for now, with industry handout at 25.2 million.",
+   "summary": "The body overseeing the UK carbon market ruled out applying an across-the-board cut to free allowances for 2027 through the cross-sectoral correction factor. A preliminary table puts next year's free allowance total for industry at 25.2 million, a figure likely to fall once recent site closures are reflected. The regulator also delayed any call on later years until the picture on linking with the EU ETS is clearer.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Relevant to ETS price and allowance dynamics, linked to EU ETS discussions.",
+   "tags": [
+    "uk ets",
+    "free allocation",
+    "carbon markets"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584461/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "a7a06153f69f"
+  },
+  {
+   "title": "Brazil sets 2027 timetable for ETS and carbon coalition",
+   "headline": "Brazil's Finance Ministry proposes month-by-month milestones for its emissions trading system in 2027.",
+   "summary": "Brazil's Finance Ministry has outlined a proposed timetable of regulatory and operational milestones for its emissions trading system, known in Portuguese as SBCE, and for the Open Coalition on Compliance Carbon Markets in 2027. The plan sets target months for several planned steps in implementing both initiatives.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Outside the EU focus; only loosely related to the reader's ETS interest.",
+   "tags": [
+    "brazil",
+    "emissions trading",
+    "carbon markets"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584478/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "90c5a624516b"
+  },
+  {
+   "title": "Europe's energy system under cyber and sabotage threat",
+   "headline": "Grid operators and intelligence services are racing to counter Kremlin-backed hackers and saboteurs.",
+   "summary": "Euractiv reports that grid operators and secret services are working to stay ahead of Kremlin-backed hackers and home-grown saboteurs targeting Europe's energy system. The article frames the threat as a new cold front for the sector.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Touches grid failures and outages, a followed topic, though the source text is brief.",
+   "tags": [
+    "grid security",
+    "sabotage",
+    "energy security"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/a-new-cold-front-europes-energy-system-under-siege/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "39d9b7dd59c3"
+  },
+  {
+   "title": "US Congress passes updated aquifer rules for CO2 storage wells",
+   "headline": "US water bill could open new opportunities for carbon removal firms injecting CO2 into aquifers.",
+   "summary": "Carbon removal industry advocates welcomed the recent US congressional passage of a bill regulating water resources development. They say the legislation could unlock significant opportunities for CO2 sequestration and mineralisation.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "US policy with little direct link to the reader's EU energy focus.",
+   "tags": [
+    "carbon removal",
+    "co2 storage",
+    "us policy"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584482/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7cdedc3a2dd4"
+  },
+  {
+   "title": "Federal environment minister wants to expand electricity-saving advice",
+   "headline": "Germany's environment minister says climate policy is on track despite setbacks this year.",
+   "summary": "In an interview with the German Press Agency (dpa), Federal Environment Minister Schneider said climate protection had suffered setbacks in 2026 but was far from over, describing Germany as being on the fast lane. He wants to expand advice services to help households save electricity, pitched as good for both the climate and household budgets.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant to efficiency and heat pump interests, but mostly a general interview.",
+   "tags": [
+    "electricity saving",
+    "climate policy",
+    "energy efficiency"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/dpa-fur-klima-und-geldbeutel-stromsparen-schneider-will-beratung-ausbauen-16447125.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c1b77c2980ff"
+  },
+  {
+   "title": "Omterra prepares spin-off from Siemens Energy steam turbine unit",
+   "headline": "Former Siemens Energy unit Omterra moves toward separating its steam turbine business.",
+   "summary": "The former Siemens Energy company is pushing ahead with the sale of its steam turbine division, according to Handelsblatt sources. CEO Bruch wants to avoid breaking up the industrial unit, and the newspaper has details of the next steps within the group.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Industrial power equipment, only loosely matches profile topics.",
+   "tags": [
+    "steam turbines",
+    "industrial companies",
+    "restructuring"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-seiner-industriesparte-vermeiden/100273440.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6843cd779287"
+  }
+ ],
+ "generated_at": "2026-12-23T05:06:23+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 7514,
+  "output_tokens": 1524,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.001514
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [],
+ "profile_set": true
+}
