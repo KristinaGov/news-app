@@ -1,0 +1,625 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "title": "Renewables supplied 51% of EU electricity in Q3 2026",
+   "headline": "Renewables generated just over half of EU electricity in the third quarter of 2026.",
+   "summary": "Eurostat data shows that 50.7% of electricity generated in the EU in Q3 2026 came from renewable sources. That is up 1.1 percentage points from 49.6% in the same quarter of 2025.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Relevant to grid and electricity mix monitoring, though not a core profile topic.",
+   "tags": [
+    "renewables",
+    "electricity",
+    "eurostat"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "EC DG Energy",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261223-3"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2d21d86d1311"
+  },
+  {
+   "title": "ENTSO-E publishes Annual Work Programme 2027",
+   "headline": "Europe's electricity transmission operators set out their priorities for 2027.",
+   "summary": "ENTSO-E, the association of European electricity transmission system operators, has published its Annual Work Programme for 2027. The document frames coordinated planning and cooperation between TSOs as essential to handling electrification, decarbonisation and energy security.",
+   "doc_type": "white_paper",
+   "interest": 4,
+   "interest_reason": "Touches grid expansion, a followed topic, at a planning level.",
+   "tags": [
+    "grid",
+    "electricity",
+    "tso"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "ENTSO-E",
+     "url": "https://www.entsoe.eu/news/2026/12/23/entso-es-annual-work-programme-2027-advancing-europe-s-electricity-system-and-bringing-its-benefit-to-european-citizens-and-our-wider-economy/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "de85ca393eee"
+  },
+  {
+   "title": "EU suspends PPWR authorised representative requirement",
+   "headline": "A regulation suspending a packaging rule for some producers is now in the Official Journal.",
+   "summary": "A regulation suspending the obligation under the Packaging and Packaging Waste Regulation for certain EU producers to appoint an authorised representative in other Member States has been published in the Official Journal. The measure applies to producers in the EU and concerns packaging rules rather than energy topics.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Packaging waste is outside the profile's energy and ETS focus.",
+   "tags": [
+    "packaging",
+    "regulation",
+    "waste"
+   ],
+   "published": "2026-12-22",
+   "sources": [
+    {
+     "name": "EC DG Environment",
+     "url": "https://environment.ec.europa.eu/news/suspension-authorised-representative-requirement-under-packaging-rules-published-official-journal-2026-12-23_en"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "4d244aa09e25"
+  },
+  {
+   "title": "Singapore's public sector set to miss 2025 emissions peak",
+   "headline": "Singapore's government expects to miss its public sector emissions peaking target for 2025.",
+   "summary": "According to a report, Singapore's public sector will likely miss its 2025 emissions peaking target. The government expects its footprint to grow as public services and infrastructure continue to expand.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Foreign climate target news, outside the profile's EU focus.",
+   "tags": [
+    "singapore",
+    "emissions",
+    "climate targets"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584769/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7009c35cb998"
+  },
+  {
+   "title": "Paraguay sets rules for Article 6 ITMO authorisations",
+   "headline": "Paraguay has set out how projects can get approval to sell carbon credits abroad.",
+   "summary": "Paraguay's Ministry of Environment and Sustainable Development (MADES) has established rules for issuing letters of no objection, approval and authorisation. The projects concerned seek to sell Internationally Transferred Mitigation Outcomes under Article 6 of the Paris Agreement.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Carbon credit trading abroad, loosely related to ETS interests.",
+   "tags": [
+    "article 6",
+    "carbon credits",
+    "paraguay"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584736/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "226b52563d20"
+  },
+  {
+   "title": "Michigan sues oil majors in state court",
+   "headline": "Michigan's attorney general has refiled an antitrust case against four oil majors.",
+   "summary": "Michigan Attorney General Dana Nessel has filed an antitrust lawsuit in state court against four oil majors. The case alleges they conspired to delay the transition away from fossil fuels, after an earlier attempt was dismissed in federal court.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Fossil fuel phase-out theme, but a US case outside the EU focus.",
+   "tags": [
+    "fossil fuels",
+    "litigation",
+    "united states"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584705/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2f428576cb6a"
+  },
+  {
+   "title": "Argentina urged to authorise ITMOs only when benefits outweigh costs",
+   "headline": "A study says Argentina should approve carbon credit transfers only when they pay off.",
+   "summary": "A study published on Monday argues that Argentina should authorise international carbon credit transfers only when their economic benefits exceed the cost of replacing the emissions reductions the country would no longer count towards its climate targets.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Article 6 carbon credit policy, outside the EU focus.",
+   "tags": [
+    "article 6",
+    "carbon credits",
+    "argentina"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584681/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "788d0827fe38"
+  },
+  {
+   "title": "EU carbon price edges up on thin year-end trading",
+   "headline": "EU carbon allowances rose 0.7% as holiday trading thinned out.",
+   "summary": "EUA prices resumed their recent gains on Wednesday as trading activity ebbed while participants wound up business for the year. Prices moved in their narrowest range since July and ended the day 0.7% higher. The UKA-EUA spread also narrowed to its smallest gap since 2023.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the reader's core interest in EU ETS prices.",
+   "tags": [
+    "eua",
+    "ets prices",
+    "carbon markets"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584586/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "8eb87541ece1"
+  },
+  {
+   "title": "Surinamese bamboo firm to sell carbon removal credits in Finland",
+   "headline": "A Surinamese bamboo company will offer carbon removal credits through a Finnish online shop.",
+   "summary": "A regenerative bamboo company from Suriname will offer carbon removal credits to customers on a Finnish online shop, according to a Wednesday announcement.",
+   "doc_type": "press_release",
+   "interest": 1,
+   "interest_reason": "Voluntary carbon removal retail, off the reader's profile.",
+   "tags": [
+    "carbon removal",
+    "voluntary credits"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584721/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "afb84dcfb848"
+  },
+  {
+   "title": "Nature credits issuer opens $2 million public sale",
+   "headline": "A nature tech company has opened up $2 million of nature certificates to retail buyers.",
+   "summary": "A nature tech company opened this week $2 million worth of certificates valuing seven environmental attributes for purchase by the public and retail users.",
+   "doc_type": "news",
+   "interest": 1,
+   "interest_reason": "Nature credit market, noise for this energy and ETS profile.",
+   "tags": [
+    "nature credits",
+    "voluntary markets"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584669/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "bb5008c9b88b"
+  },
+  {
+   "title": "Peruvian forestry developer raises $10 million",
+   "headline": "A Peruvian company has raised $10 million to expand Amazon forestry work.",
+   "summary": "A Peruvian company secured a $10 million capital increase from existing shareholders and new investors. The funds will expand conservation, restoration and sustainable forest production in the Amazon.",
+   "doc_type": "press_release",
+   "interest": 1,
+   "interest_reason": "Forestry investment, outside the reader's energy and ETS interests.",
+   "tags": [
+    "forestry",
+    "amazon",
+    "investment"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584651/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "1bd7bb33bba3"
+  },
+  {
+   "title": "Final AgNes grid fee reform published, with grandfathering for large storage ending 31 December",
+   "headline": "Regulator publishes final grid fee reform, with protection for large battery storage ending 31 December.",
+   "summary": "The Bundesnetzagentur has published its final decision on the reform of the general electricity grid fee system (AgNes), with only minor changes from the draft consulted on earlier. Community supply of buildings is placed on equal footing with tenant electricity, and 31 December remains the deadline for a final investment decision to keep grandfathering protection for stand-alone large-scale storage.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Directly matches the grid tariffs and grid expansion interests in the profile.",
+   "tags": [
+    "grid tariffs",
+    "battery storage",
+    "grid fees"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/agnes-festlegung-veroeffentlicht-bestandsschutz-fuer-grossspeicher-nur-noch-bis-31-12/"
+    },
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/co-location-wer-bis-ende-2026-handeln-muss/"
+    },
+    {
+     "name": "Bundesnetzagentur",
+     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c5ca50dc92fa"
+  },
+  {
+   "title": "RWE internal paper pushes for tougher rules on batteries and more support for gas in power plant tenders",
+   "headline": "A leaked RWE paper seeks tougher battery rules and higher price caps that would favour gas plants.",
+   "summary": "An internal RWE paper on the power plant strategy, seen by pv magazine, calls for stricter ten-hour storage criteria, local content requirements and a higher price cap for the T-5 auctions. According to the paper, these changes would shift the tenders clearly in favour of gas power plants.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Fits the capacity markets and gas infrastructure interests in the profile.",
+   "tags": [
+    "capacity markets",
+    "gas power plants",
+    "power plant strategy"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-geheimpapier-zur-kraftwerksstrategie-rwe-draengte-auf-huerden-fuer-batteriespeicher-und-privilegien-fuer-gas/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7707db241e14"
+  },
+  {
+   "title": "EU trilogue agreement on faster permitting and grid connection for renewables, storage and charging",
+   "headline": "EU institutions agree on faster permits and grid connections for renewables, storage and charging points.",
+   "summary": "Parliament, Council and Commission have agreed on rules to speed up and simplify permitting and grid connection procedures for renewable installations, battery storage and electric vehicle charging infrastructure. The deal also outlines a path to long-term legal certainty for customer installations, which matters particularly for tenant solar schemes.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Relevant to grid expansion, though it is an EU-level agreement.",
+   "tags": [
+    "permitting",
+    "grid connection",
+    "eu policy"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-einigung-im-eu-trilog-zu-kundenanlage-schnelleren-genehmigungen-und-netzanschlussverfahren/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4c2127445fd7"
+  },
+  {
+   "title": "Germany reaches 2026 interim photovoltaic target under the EEG",
+   "headline": "Germany has reached its 2026 solar interim target, with 128 gigawatts now installed.",
+   "summary": "Germany currently has 128 gigawatts of photovoltaic capacity installed, meeting the interim target under the Renewable Energy Sources Act for 2026. To reach the 2030 goal, more capacity must be added in the coming years than in recent times. The Federal Solar Industry Association warns that the planned EEG amendment and grid package will work against this.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Solar expansion is outside the profile, but policy effects on grids matter.",
+   "tags": [
+    "solar",
+    "eeg",
+    "renewable targets"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/deutschland-erreicht-beim-photovoltaik-ausbau-das-eeg-zwischenziel-fuer-2026-2/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "5b1b94818565"
+  },
+  {
+   "title": "Federal ministry specifies value-added bonus for heat pumps",
+   "headline": "The economy ministry sets out a value-added bonus for heat pumps assembled in EU and associated markets.",
+   "summary": "From July 2027, heat pumps from the EU and 85 other associated markets would receive a 15 per cent value-added bonus if final assembly takes place in one of the listed countries, according to the manufacturer. At the same time, the basic subsidy is to be cut by 15 per cent. The ministry is now seeking feedback on whether the wording and the listing work in practice.",
+   "doc_type": "white_paper",
+   "interest": 4,
+   "interest_reason": "Directly matches the heat pumps in the residential sector interest.",
+   "tags": [
+    "heat pumps",
+    "subsidies",
+    "residential heating"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-bundeswirtschaftsministerium-konkretisiert-wertschoepfungsbonus-fuer-waermepumpen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b3020df14302"
+  },
+  {
+   "title": "Field study finds crops tolerate shading under agrivoltaic systems",
+   "headline": "A University of Hohenheim field study finds barley, beans and potatoes adapt well to agrivoltaic shading.",
+   "summary": "A field study by the University of Hohenheim shows that barley, beans, potatoes, cabbage and maize adjust their photosynthesis under agrivoltaic systems and need less light. The findings are intended to help select and breed crops suited to agrivoltaic installations.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Agricultural solar research is peripheral to the profile.",
+   "tags": [
+    "agrivoltaics",
+    "research",
+    "crops"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-agri-photovoltaik-feldstudie-ackerpflanzen-vertragen-beschattung-gut/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8702c8ae78fe"
+  },
+  {
+   "title": "When certified photovoltaic modules are required for facades and overhead installations",
+   "headline": "A pv magazine podcast explains when building-approved solar modules are needed for facades and carports.",
+   "summary": "Solar facade cladding can be cheaper than wood or plastic and also generates electricity, but it requires tested and approved photovoltaic modules, which are rare. A pv magazine podcast with experts from Solarwatt and ATB-Becker discusses the rules for this niche market.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Solar building niche, low relevance to the profile.",
+   "tags": [
+    "solar facades",
+    "building approval",
+    "photovoltaics"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-fassade-carport-ueberkopf-wann-brauche-ich-bauaufsichtlich-zugelassene-photovoltaik-module-pv-magazine-podcast/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6d2f75f2f6ba"
+  },
+  {
+   "title": "Chamber of Industry and Commerce says high energy costs are driving production relocations",
+   "headline": "The DIHK says high energy costs are pushing firms to move production abroad at year end.",
+   "summary": "The German Chamber of Industry and Commerce (DIHK) reports that there is no sign of a change in business mood at the end of the year. One reason cited is that energy costs remain high, leading to production being relocated.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Energy costs affecting industry is relevant to industrial energy interests.",
+   "tags": [
+    "energy costs",
+    "industry",
+    "relocation"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energiekosten-dihk-hohe-energiekosten-sorgen-fur-produktionsverlagerungen-16450949.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "51b141eab07e"
+  },
+  {
+   "title": "Chemical industry sees better conditions but gloomy outlook, Ifo says",
+   "headline": "Ifo reports a recovering chemical sector, but high energy and raw material prices weigh on its outlook.",
+   "summary": "Demand for chemical products is recovering, according to the Ifo institute. However, expensive energy and raw materials continue to dampen the outlook for the sector.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Energy costs matter, but this is mainly an economic indicator.",
+   "tags": [
+    "chemicals",
+    "energy costs",
+    "economy"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-konjunktur-ifo-chemiebranche-sieht-bessere-lage-aber-trube-aussichten-16447550.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "fd152239e0c8"
+  },
+  {
+   "title": "What changes in 2027 for energy costs and related rules",
+   "headline": "Energy costs are set to rise in 2027 despite lower electricity tax and the fuel price cap.",
+   "summary": "Energy costs are expected to increase in 2027, despite a reduced electricity tax and the fuel price cap. The changes also include the introduction of a digital identity card and mandatory replaceable batteries in other areas.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Energy price changes for 2027 are relevant to cost-related interests.",
+   "tags": [
+    "energy prices",
+    "electricity tax",
+    "2027 changes"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/hintergrund/Was-sich-2027-bei-Energie-Zahlungsverkehr-und-digitaler-Identifikation-aendert-11551741.html?wt_mc=rss.red.ho.themen.energie.beitrag_plus.beitrag_plus"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "7397ff22a9bf"
+  },
+  {
+   "title": "Former Siemens Energy unit Omterra pushes ahead with steam turbine spin-off",
+   "headline": "Omterra is advancing the sale of its steam turbine division, according to Handelsblatt sources.",
+   "summary": "The former Siemens Energy business Omterra is pushing forward with the sale of its steam turbine division. Handelsblatt has learned details of the next steps from within the group, and CEO Bruch wants to avoid breaking up TI.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Energy equipment restructuring, peripheral to the profile.",
+   "tags": [
+    "steam turbines",
+    "industry restructuring",
+    "energy technology"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-der-industriesparte-ti-vermeiden/100273440.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1ed947e2006f"
+  },
+  {
+   "title": "Belgian electricity consumption peaks at highest level in five years",
+   "headline": "Belgian electricity demand this year reached its highest level since 2021, driven by EVs, heat pumps and data centres.",
+   "summary": "Belgian electricity consumption rose this year to its highest level since 2021, according to De Tijd Energie. The increase is mainly attributed to the growing number of electric cars, heat pumps and data centres, with the weather also playing a role.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches reader's interest in heat pumps, grid load and electrification trends.",
+   "tags": [
+    "electricity demand",
+    "grid",
+    "heat pumps",
+    "data centres"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10710533"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "079711cd9bec"
+  },
+  {
+   "title": "DEME chief on where large energy and infrastructure investment is going",
+   "headline": "DEME CEO Luc Vandenbulcke says the balance of global investment is shifting and points to DEME's mobile fleet.",
+   "summary": "In an interview with De Tijd Energie, DEME chief executive Luc Vandenbulcke discusses where billions are being invested and which plans are stalling. He argues that DEME's mobile factories give the group an advantage in this changing market.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Only loosely connected to the profile; general investment talk with little detail.",
+   "tags": [
+    "deme",
+    "offshore",
+    "investment"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10709143"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "5c0bbb03f9c7"
+  }
+ ],
+ "generated_at": "2026-12-24T05:06:23+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 25381,
+  "output_tokens": 7892,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.069539
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
