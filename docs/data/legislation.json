@@ -1,6 +1,6 @@
 {
  "category": "eu",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "European Parliament Legislative Observatory",
  "train_url": "https://www.europarl.europa.eu/legislative-train/",
  "files": [
@@ -73,7 +73,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "ref": "2026/0085(COD)",
@@ -238,7 +238,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "ref": "2026/0398(COD)",
@@ -257,7 +257,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "ref": "2026/0397(COD)",
@@ -276,7 +276,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "ref": "2026/0104(COD)",
@@ -295,7 +295,7 @@
     "text": "Legislative proposal published"
    },
    "next": null,
-   "checked": "2026-12-22"
+   "checked": "2026-12-25"
   },
   {
    "ref": "2025/0419(COD)",

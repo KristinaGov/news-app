@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "title": "Grid incident in Montenegro's power system restored within an hour",
+   "headline": "A major grid incident in Montenegro on 24 December was fully resolved within an hour by TSO CGES and neighbours.",
+   "summary": "On the morning of 24 December 2026, a major grid incident hit Montenegro's power system. The transmission system operator CGES, working with neighbouring transmission operators, restored power supply across the transmission grid in less than one hour. ENTSO-E, the European network of transmission system operators, published the report.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the reader's interest in grid failures and outages.",
+   "tags": [
+    "grid failures",
+    "outages",
+    "entso-e",
+    "montenegro"
+   ],
+   "published": "2026-12-23",
+   "sources": [
+    {
+     "name": "ENTSO-E",
+     "url": "https://www.entsoe.eu/news/2026/12/24/incident-in-the-power-system-of-montenegro/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "2b7581d7c2f0"
+  },
+  {
+   "title": "EU carbon allowances reach six-week high before holiday break",
+   "headline": "EU carbon allowances settled at a six-week high on thin pre-holiday trading, while UK allowances narrowed their discount.",
+   "summary": "EUA prices ended Thursday at a six-week high after sporadic order flow gave way to late buying, despite very thin trading as the market prepared for the seasonal break. UK allowances continued to erode their discount to the European market over the same session.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly covers EU ETS prices, a core profile topic.",
+   "tags": [
+    "eu ets",
+    "eua prices",
+    "uka prices",
+    "carbon market"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "Carbon Pulse",
+     "url": "https://carbon-pulse.com/584841/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "ac898b9c8356"
+  },
+  {
+   "title": "Federal Court rules tenants can keep plug-in balcony solar units",
+   "headline": "Federal Court of Justice rejects a housing cooperative's bid to force a tenant to remove a balcony solar unit.",
+   "summary": "The Bundesgerichtshof dismissed an appeal by a housing cooperative that wanted a tenant to dismantle a plug-in balcony photovoltaic system. The judges pointed to the obligation to allow such devices, so the cooperative cannot demand removal even though not all conditions were met.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant to German solar policy, though not a core profile topic.",
+   "tags": [
+    "solar",
+    "balcony pv",
+    "tenant rights"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-bgh-wohnungsgenossenschaft-darf-mieter-nicht-zur-demontage-einer-photovoltaik-balkonanlage-zwingen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "249c91e5736d"
+  },
+  {
+   "title": "TotalEnergies to take over Enerparc's solar portfolio and pipeline",
+   "headline": "French group TotalEnergies agrees to buy most of insolvent German solar developer Enerparc's assets.",
+   "summary": "TotalEnergies will acquire two gigawatts of operating solar capacity, five gigawatts of projects in development, and Enerparc's trading business. It also holds an exclusive right to buy the remaining three gigawatts of assets and projects of the insolvent Hamburg company.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Solar market consolidation and insolvency fit the reader's market interests.",
+   "tags": [
+    "solar",
+    "acquisition",
+    "insolvency"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-total-energies-uebernimmt-enerparc/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "728dbc83de03"
+  },
+  {
+   "title": "Leag and Sungrow plan 4 GWh battery store at Boxberg",
+   "headline": "Leag Clean Power and Sungrow plan a four-hour battery storage project of 4,000 megawatt-hours at Boxberg.",
+   "summary": "The project, called GigaBattery Boxberg 1000, is due to start construction in August 2027. Commissioning of the four-hour storage system is planned for October 2028.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Large-scale battery storage and infrastructure in Germany matches the reader's interests.",
+   "tags": [
+    "battery storage",
+    "lignite regions",
+    "grid infrastructure"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-leag-clean-power-und-sungrow-realisieren-4000-megawattstunden-speicher-in-boxberg/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "f70bf59f4d5b"
+  },
+  {
+   "title": "SMA opens 80 million euro Gigawatt Factory in Germany",
+   "headline": "Inverter maker SMA has opened an 80 million euro factory with annual capacity above 60 gigawatts.",
+   "summary": "SMA expanded its manufacturing to meet rising demand for reliable energy infrastructure. At full utilisation, the plant can produce more than 60 gigawatts a year.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "German solar manufacturing is relevant but not a core profile topic.",
+   "tags": [
+    "solar manufacturing",
+    "inverters",
+    "industry"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-sma-eroeffnet-80-millionen-euro-teure-gigawatt-factory-in-deutschland/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "5044dc6d40ee"
+  },
+  {
+   "title": "Solar and storage firms account for many large insolvencies",
+   "headline": "Solar and battery storage companies make up nearly one in ten large German insolvencies, a new report shows.",
+   "summary": "According to Falkensteg's quarterly report, almost every tenth major insolvency involving companies with over 10 million euros in annual revenue came from the photovoltaic and storage sector. Installers, traders, project developers and storage manufacturers are now all affected.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Market stress in solar and storage is relevant to the reader's market interests.",
+   "tags": [
+    "insolvencies",
+    "solar",
+    "battery storage"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-insolvenzen-in-photovoltaik-und-speicherbranche-treffen-immer-groessere-unternehmen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0c8e878079c6"
+  },
+  {
+   "title": "EU names solar and battery inverters as supply chain risk",
+   "headline": "The European Commission wants faster action on solar and battery inverter supply chains under its DiversifyEU package.",
+   "summary": "The Commission named inverters as one of two supply chains where it must move faster under the new DiversifyEU package. It cited high dependence of 80 percent for solar inverters and 60 percent for battery storage inverters.",
+   "doc_type": "white_paper",
+   "interest": 3,
+   "interest_reason": "EU supply-chain policy affects solar and storage markets relevant to the reader.",
+   "tags": [
+    "eu policy",
+    "inverters",
+    "supply chains"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/24/jahresrueckblick-2026-eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "abd23b370fae"
+  }
+ ],
+ "generated_at": "2026-12-25T05:06:19+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 9888,
+  "output_tokens": 3637,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.002807
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
