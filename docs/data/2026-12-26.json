@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "title": "Plug-in solar systems: is 10 kW worth it for households?",
+   "headline": "Households weigh 800-watt grid-feed limit systems with larger batteries for self-consumption.",
+   "summary": "pv magazine Deutschland examines the new class of small generating plants under VDE-AR-N 4105, where grid connection output is capped at 800 watts but no limit applies behind the inverter. It asks whether it makes sense for households to pair such systems with 10 kilowatts of photovoltaics and 10 kilowatt-hours of storage under a feed-in limit.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Relevant to solar and storage, but a niche household topic.",
+   "tags": [
+    "solar",
+    "storage",
+    "households",
+    "grid connection"
+   ],
+   "published": "2026-12-25",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/kleinsterzeugungsanlagen-mehr-als-steckersolar/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8f335e8160c4"
+  },
+  {
+   "title": "Grid operators award 54 new connections under first maturity procedure",
+   "headline": "Transmission operators granted 54 grid connections, mostly to large batteries and data centres.",
+   "summary": "Transmission system operators allocated 54 new grid connections in the first maturity procedure, 35 for large battery storage and 12 for data centres. The battery projects receive connection capacity totalling 12.4 gigawatts. The operators received nearly 350 connection requests and are calling on policymakers to set quotas by plant type for remaining and new capacity.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches grid expansion and connection interests.",
+   "tags": [
+    "grid connection",
+    "batteries",
+    "transmission",
+    "data centres"
+   ],
+   "published": "2025-12-25",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-54-neue-netzanschluesse-im-ersten-reifegradverfahren-der-uebertragungsnetzbetreiber-vergeben-davon-35-fuer-grosse-batteriespeicher-und-12-fuer-rechenzentren/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "1eaa55782000"
+  },
+  {
+   "title": "SolarPower Europe now expects record EU solar installations in 2026",
+   "headline": "EU solar installations set to slightly beat last year's record, with Germany still the largest market.",
+   "summary": "SolarPower Europe now expects EU photovoltaic additions of 69.2 gigawatts in 2026, slightly above the previous year's record. For Germany the association forecasts 19.1 gigawatts, keeping it the largest demand market in the EU. Forecasts up to 2030 point to generally declining figures.",
+   "doc_type": "study",
+   "interest": 2,
+   "interest_reason": "Solar market outlook, outside the core energy-policy profile.",
+   "tags": [
+    "solar",
+    "market outlook",
+    "eu"
+   ],
+   "published": "2025-12-25",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-solarpower-europe-geht-nun-doch-fuer-2026-von-photovoltaik-rekordzubau-von-692-gigawatt-in-eu-aus/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6c559c92d7a5"
+  },
+  {
+   "title": "MiSpeL rules finalised, rollout still to come",
+   "headline": "Final rules let home batteries and electric vehicles be marketed on the grid, but rollout takes a year.",
+   "summary": "The MiSpeL determination has been adopted, allowing about 23 gigawatt-hours of home storage and 3.3 million vehicles to be marketed on the electricity grid. Grid operators now need to implement the rules, and the rollout is expected to take one more year. The article was first published on 5 October 2026.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Relevant to storage and grid flexibility, though a regulatory detail.",
+   "tags": [
+    "storage",
+    "flexibility",
+    "regulation",
+    "electric vehicles"
+   ],
+   "published": "2026-10-05",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-mispel-festlegung-ist-beschlossen-die-umsetzung-dauert-noch/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d25a0b32f9a0"
+  },
+  {
+   "title": "Podcast: how AI can ease solar installers' office work",
+   "headline": "A podcast looks at cheap AI tools for quotes, documentation and grid applications for solar firms.",
+   "summary": "In a pv magazine podcast, AI Worx founder Maximilian Glas discusses how solar installers can use affordable AI tools for quotes, documentation and grid registration. The discussion focuses on reducing time-consuming office tasks.",
+   "doc_type": "other",
+   "interest": 1,
+   "interest_reason": "Office software for installers; not on the reader's topics.",
+   "tags": [
+    "solar",
+    "ai",
+    "business software"
+   ],
+   "published": "2025-12-25",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-max-glas-was-kann-ki-dem-solarteur-von-angebot-bis-netzanmeldung-abnehmen-pv-magazine-podcast/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "fb291a4203a6"
+  },
+  {
+   "title": "Battery grid connection requests reach 574 gigawatts in 2025",
+   "headline": "Grid operators received requests for 574 gigawatts of battery connections but approved about 54.",
+   "summary": "Distribution and transmission grid operators received 18,158 battery grid connection requests in 2025, totalling about 574 gigawatts and 1,583 gigawatt-hours. Over the course of the year they issued connection commitments for just over 54 gigawatts and 142 gigawatt-hours.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Strong fit with grid connection and storage interests.",
+   "tags": [
+    "batteries",
+    "grid connection",
+    "storage"
+   ],
+   "published": "2025-12-25",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-netzanschluesse-fuer-batteriespeicher-574-gigawatt-angefragt-54-gigawatt-zugesagt/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "60604e4c5857"
+  },
+  {
+   "title": "Amprion substation outage caused electricity price spikes",
+   "headline": "A substation failure at Amprion took 4.2 gigawatts of power plants offline and pushed up balancing prices.",
+   "summary": "An incident at an Amprion substation caused power plants with a combined 4.2 gigawatts of capacity to disconnect from the grid. Prices for control and balancing energy and minute reserve rose sharply. The article also mentions an earlier suspected attack on a 50Hertz substation. It was first published on 2 September.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Directly matches the grid failures and outages interest.",
+   "tags": [
+    "grid failures",
+    "outages",
+    "balancing",
+    "prices"
+   ],
+   "published": "2026-09-02",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-ausfall-des-umspannwerks-von-amprion-verursacht-preisspitzen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0591e48650c6"
+  },
+  {
+   "title": "German solar panels degrade more slowly than assumed",
+   "headline": "Analysis of over a million German solar systems finds annual degradation about half previous estimates.",
+   "summary": "Researchers analysed 16 years of data from more than one million photovoltaic systems in Germany. They found annual degradation of only 0.52 to 0.61 percent, about half the previously assumed rate. The article was first published on 19 March 2026.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Solar research, relevant to renewables but outside core topics.",
+   "tags": [
+    "solar",
+    "research",
+    "degradation"
+   ],
+   "published": "2026-03-19",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/25/jahresrueckblick-2026-photovoltaik-anlagen-in-deutschland-haben-laengere-lebensdauer-als-erwartet/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "68fcc14f55b1"
+  },
+  {
+   "title": "Energy price shock from Iran war less severe than feared",
+   "headline": "The global economy has absorbed the Iran war's oil and gas supply shock better than expected.",
+   "summary": "The Iran war threatened oil and gas supplies this year, but the global economy has coped surprisingly well. The FAZ article examines why crisis management worked and what risks remain.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Oil and gas supply security bears on gas infrastructure interests.",
+   "tags": [
+    "gas supply",
+    "oil prices",
+    "geopolitics"
+   ],
+   "published": "2025-12-25",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/irankrieg-und-energiepreise-warum-der-schock-glimpflicher-ausfiel-als-befuerchtet-accg-201791248.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "59b5a9cc7b7f"
+  },
+  {
+   "title": "Negative emissions technologies face investment hurdles in Germany",
+   "headline": "German start-ups show promise in carbon removal, but investment remains difficult.",
+   "summary": "Carbon dioxide removal technologies are needed to keep global warming manageable, according to FAZ. German start-ups have potential in the field, but investment faces obstacles. The article focuses on these barriers.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Climate tech, but not among the reader's named topics.",
+   "tags": [
+    "carbon removal",
+    "climate tech",
+    "investment"
+   ],
+   "published": "2025-12-25",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/ueber-negativemissionen-wird-zu-wenig-geredet-201781280.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "dbe18f16d108"
+  },
+  {
+   "title": "Fluvius asks municipalities for €1 billion in fresh capital",
+   "headline": "Flemish grid operator Fluvius wants €1.08 billion in new capital from municipalities to fund grid investment.",
+   "summary": "Fluvius, the Flemish electricity and gas network operator, is asking municipalities for €1.08 billion in fresh capital to finance its multi-billion-euro investments in Flemish power grids. According to De Tijd, the municipalities are reluctant to commit much, as under tight budgets they often prefer more visible local projects.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid expansion is a followed topic; relevant to Flemish grid investment financing.",
+   "tags": [
+    "grid expansion",
+    "grid tariffs",
+    "flanders",
+    "fluvius"
+   ],
+   "published": "2026-12-26",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10710552"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "9aa126beb87a"
+  }
+ ],
+ "generated_at": "2026-12-26T05:06:06+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 8576,
+  "output_tokens": 2850,
+  "web_searches": 0,
+  "calls": 2,
+  "cost_usd": 0.002283
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
