@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "title": "Rhine's record low-water year and its effects on people and environment",
+   "headline": "The Rhine's run of negative records raises questions about shipping and the river's environment.",
+   "summary": "Tagesspiegel reports that for weeks the Rhine has shown far fewer ships than usual, a sharp change from its normally busy traffic. The article asks what the record-breaking year means for people and the environment, but the candidate text is brief and offers few specifics.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Climate impact, but outside the reader's energy-focused profile.",
+   "tags": [
+    "rhine",
+    "low water",
+    "climate impact"
+   ],
+   "published": "2026-12-27",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-jahr-der-negativrekorde-rhein-im-wandel-was-kommt-auf-menschen-und-umwelt-zu-16453835.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "574d9af4e2ae"
+  },
+  {
+   "title": "Podcast: heat pumps and smart thermostats can cut heating costs",
+   "headline": "A heise podcast argues that outdated doubts about heat pumps no longer hold and assesses smart thermostats.",
+   "summary": "In its c't uplink podcast, heise Energie discusses harsh winters and high gas prices as reasons to reconsider heating choices. The episode challenges outdated reservations about heat pumps and examines whether smart heating thermostats are worth using.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches the reader's interest in residential heat pumps.",
+   "tags": [
+    "heat pumps",
+    "residential heating",
+    "smart thermostats"
+   ],
+   "published": "2026-12-26",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "615c3aed8a23"
+  },
+  {
+   "title": "Data centres can be built and run without becoming an environmental burden",
+   "headline": "A FAZ feature examines how data centres can limit their strain on electricity, water and local residents.",
+   "summary": "FAZ reports that a growing number of data centres use large amounts of electricity and water, and that resistance from local residents is sometimes strong. The article asks how such buildings can be designed and operated without placing an unacceptable burden on the environment.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant energy-demand topic, but not a core profile interest.",
+   "tags": [
+    "data centres",
+    "electricity demand",
+    "water use"
+   ],
+   "published": "2026-12-26",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rechenzentren-in-deutschland-wie-sie-nachhaltiger-und-effizienter-werden-accg-201678083.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "90643c5c76f6"
+  },
+  {
+   "title": "Crane touches 380 kV power line in Malderen, two workers injured",
+   "headline": "Two workers were injured in Malderen after a crane came too close to a 380 kilovolt power line.",
+   "summary": "Two workers were hurt while working with a crane in the Lippelostraat in Malderen. The crane reportedly came too close to the high-voltage line, causing the electricity to arc with a loud bang. One of the workers was thrown into a neighbour's garden by the impact.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Grid incident, but a local workplace accident rather than a policy story.",
+   "tags": [
+    "grid",
+    "safety",
+    "high voltage"
+   ],
+   "published": "2026-12-26",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.ew4ZGe14N"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "ad895798fa56"
+  }
+ ],
+ "generated_at": "2026-12-27T05:06:04+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 7115,
+  "output_tokens": 1660,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.001542
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
