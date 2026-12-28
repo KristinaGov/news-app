@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "title": "Germany Finalises Grid Tariff Reform, Keeps Battery Storage Deadline",
+   "headline": "Germany finalises grid tariff reform that charges grid-connected storage at the shared feed-in point.",
+   "summary": "The grid tariff reform has been finalised, and it will charge grid-connected storage and co-located storage at the shared feed-in point. The reform also keeps the existing deadline for battery storage. The source gives no further details on the charging mechanism or timing.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Matches grid tariffs and storage topics in the reader profile.",
+   "tags": [
+    "grid tariffs",
+    "battery storage",
+    "regulation"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "Energy Storage News",
+     "url": "https://www.ess-news.com/2026/12/24/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "d5ca358e83e6"
+  },
+  {
+   "title": "Germany's CHP Reform Raises Questions for Hydrogen Heat Plans",
+   "headline": "Germany's combined heat and power reform casts doubt on plans to use hydrogen for heat supply.",
+   "summary": "An article argues that Germany's CHP reform has implications for hydrogen use in heat supply. It names large heat pumps, electric boilers, industrial waste heat, geothermal energy and thermal storage as alternatives for providing heat.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Relevant to hydrogen use and heat pumps in the reader profile.",
+   "tags": [
+    "hydrogen",
+    "chp",
+    "heat pumps",
+    "district heating"
+   ],
+   "published": "2026-12-24",
+   "sources": [
+    {
+     "name": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/"
+    }
+   ],
+   "category": "de",
+   "via": "search",
+   "id": "0991801a44b5"
+  }
+ ],
+ "generated_at": "2026-12-28T05:07:00+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 19496,
+  "output_tokens": 1517,
+  "web_searches": 9,
+  "calls": 5,
+  "cost_usd": 0.065791
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 2,
+   "kept": 2,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
