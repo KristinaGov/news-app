@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "title": "Gulf states warn EU green rules could drive Arab oil majors out of the bloc",
+   "headline": "Gulf states warn that EU green requirements could push Arab majors out of the EU and affect energy supply.",
+   "summary": "Gulf states have warned the EU that its current environmental requirements could hurt the costs, security and stability of energy supplies to the bloc. They called on the EU to scrap or ease these rules, saying Arab oil majors could otherwise leave the EU market.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Touches EU energy regulation and supply security, relevant to the reader's energy interests.",
+   "tags": [
+    "eu regulation",
+    "oil and gas",
+    "energy supply"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/ditch-green-rules-or-arab-majors-could-leave-eu-gulf-countries-warn/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "092cdc290830"
+  },
+  {
+   "title": "Commission proposal on fertiliser and energy price measures under the CAP",
+   "headline": "The Commission has proposed amending the CAP regulation to respond to rising fertiliser and energy prices.",
+   "summary": "The Commission has published a proposal for a regulation amending Regulation (EU) 2021/2115, the framework for the Common Agricultural Policy. It sets out measures to respond to a severe increase in fertiliser and energy prices linked to the Middle East crisis, and also covers water resilience.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Mainly agricultural policy, with only an indirect energy price angle.",
+   "tags": [
+    "eu regulation",
+    "fertiliser prices",
+    "energy prices"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "EUR-Lex Commission proposals",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:52026PC0697"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "986737c5755a"
+  },
+  {
+   "title": "Installers Criticise Grid Connection Processes at Distribution Operators",
+   "headline": "Electrical trade firms say grid connection and commissioning procedures are bureaucratic and poorly communicated.",
+   "summary": "The ZVEH, the German electrical trades association, surveyed craft businesses about their experience with distribution system operators during grid connection and commissioning. Respondents complained of excessive bureaucracy, complicated procedures and, above all, poor communication. The article was first published on 6 November 2026.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Grid connection delays affect solar and storage rollout, a followed grid topic.",
+   "tags": [
+    "grid connection",
+    "distribution grids",
+    "solar installers"
+   ],
+   "published": "2026-11-06",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-befragung-im-elektrohandwerk-zu-netzanschlussverfahren-ergibt-reichlich-verbesserungsbedarf/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "854ff2db3ee3"
+  },
+  {
+   "title": "Singulus Wins Over 60 Million Euro SpaceX Order for HJT Solar Cell Production",
+   "headline": "Singulus will supply a turnkey heterojunction solar cell production line worth over 60 million euros to SpaceX.",
+   "summary": "Solar equipment maker Singulus will deliver a turnkey production line for heterojunction solar cells, with delivery planned for the first half of 2027. The order is part of a strategic partnership that foresees further production lines. The article was first published on 12 November 2026.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Solar manufacturing order, outside the reader's core energy topics.",
+   "tags": [
+    "solar manufacturing",
+    "heterojunction",
+    "industry"
+   ],
+   "published": "2026-11-12",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-singulus-erhaelt-spacex-auftrag-ueber-mehr-als-60-millionen-euro-fuer-hjt-solarzellenproduktion/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "0faf78aeba57"
+  },
+  {
+   "title": "First Energy Sharing Projects Realised in Germany",
+   "headline": "Three solar projects have become the first in Germany to implement energy sharing under the Energy Industry Act.",
+   "summary": "Three photovoltaic projects, one of them spanning several distribution grids, are the first to implement energy sharing under paragraph 42c of the Energy Industry Act. They use the virtual balancing area offered by Decarbon1ze instead of the service model preferred by the Federal Network Agency. The article was first published on 3 December 2026.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Local energy sharing is a neutral side topic for the grid interest.",
+   "tags": [
+    "energy sharing",
+    "solar",
+    "balancing"
+   ],
+   "published": "2026-12-03",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-erste-energy-sharing-projekte-in-deutschland-umgesetzt/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6145d4c3257b"
+  },
+  {
+   "title": "Maxsolar and Energy2market Sign Hybrid PPA With Guaranteed Minimum Revenue",
+   "headline": "Maxsolar and Energy2market have agreed a seven-year hybrid power purchase agreement with a guaranteed minimum price.",
+   "summary": "The seven-year contract covers a 45 megawatt photovoltaic plant and a 40 megawatt-hour battery store in Mecklenburg-Vorpommern. It is Maxsolar's fourth co-location project and uses its fourth marketing concept. The article was first published in October, without a year given in the text.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Renewable power market deal with storage, relevant to market interest.",
+   "tags": [
+    "ppa",
+    "battery storage",
+    "solar"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-maxsolar-und-energy2market-schliessen-hybrid-ppa-mit-garantiertem-mindesterloes-ab/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "6e1421831892"
+  },
+  {
+   "title": "Federal Network Agency Vice President on Rising Grid Costs and Prosumer Contributions",
+   "headline": "Federal Network Agency vice president Barbie Haller discusses how to cut and fairly distribute rising grid costs.",
+   "summary": "In a podcast, Barbie Haller, vice president of the Federal Network Agency, discusses how rising grid costs can be reduced and spread more fairly among grid users. The conversation also covers how flexible grid connection agreements for battery storage could be standardised.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid costs and tariffs are followed topics, though this is an interview.",
+   "tags": [
+    "grid tariffs",
+    "grid costs",
+    "battery storage"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-stimmen-der-energiewende-bundesnetzagentur-vize-barbie-haller-ueber-steigende-netzkosten-und-prosumer-beitraege/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "16b6ee49ac77"
+  },
+  {
+   "title": "Changes to EEG and Grid Connection Package Set Out in Detail",
+   "headline": "Coalition factions have proposed amendments to the Renewable Energy Act and grid connection package before a Bundestag vote.",
+   "summary": "A proposal from the governing coalition factions, amending the original bills, is now available, with Union and SPD moving slightly towards Economy Minister Katherina Reiche. The Bundestag is due to decide on Thursday. For private rooftop systems, the fixed feed-in tariff is to be temporarily changed.",
+   "doc_type": "law",
+   "interest": 5,
+   "interest_reason": "Direct change to grid connection and renewable rules, core profile topics.",
+   "tags": [
+    "eeg",
+    "grid connection",
+    "feed-in tariff",
+    "bundestag"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-aenderungen-im-eeg-und-netzanschlusspaket-im-detail/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "465b61940fea"
+  },
+  {
+   "title": "New Repairability Energy Label for Washing Dryers From 2027",
+   "headline": "Washing dryers will carry a repairability index on the energy label from 1 January 2027.",
+   "summary": "From 1 January 2027, the energy label for household washing dryers will include a repairability index. Manufacturers must rate their appliances on a scale from A to E for how easily they can be repaired.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Product labelling rule, weakly related to energy policy.",
+   "tags": [
+    "energy label",
+    "repairability",
+    "appliances"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/leichter-reparieren-laenger-nutzen-neues-energielabel-fuer-waeschetrockner"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "2c4198e479fd"
+  },
+  {
+   "title": "Germany's Nuclear Waste Repository Search Faces Delays",
+   "headline": "The search for a final repository for German radioactive waste is delayed, keeping waste at the surface longer.",
+   "summary": "The search for a final repository for Germany's radioactive waste is running late, so the waste will have to stay above ground much longer. An interview raises the question of whether this becomes a safety risk. The waste is described as carrying 1,700 times the radioactivity of Chernobyl.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Nuclear phase-out and waste issues fall within the nuclear profile.",
+   "tags": [
+    "nuclear waste",
+    "final repository",
+    "nuclear phase-out"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/wohin-mit-dem-endlager-herr-konig-atommull-wird-nicht-als-gewinnerthema-gesehen--aber-so-geht-es-nicht-16423170.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "fa5004b4819e"
+  },
+  {
+   "title": "Oil Consumption Falls 11 Percent as Solar Expansion Beats Targets",
+   "headline": "German mineral oil use fell 11 percent in 2026 while solar expansion clearly exceeded its targets.",
+   "summary": "German consumers used 11 percent less mineral oil in 2026, which Handelsblatt links to the Iran war. Solar capacity expansion clearly exceeded its targets. The article also looks at what experts expect for 2027.",
+   "doc_type": "data",
+   "interest": 3,
+   "interest_reason": "Energy transition data with fossil phase-out relevance, otherwise neutral.",
+   "tags": [
+    "oil consumption",
+    "solar expansion",
+    "energy transition"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "ee812f717bad"
+  },
+  {
+   "title": "Electricity Cheaper but Gas More Expensive at Year Start",
+   "headline": "Households on basic supply will pay less for electricity but more for gas from the new year.",
+   "summary": "Households on basic supply will on average pay less for electricity but more for gas at the turn of the year. The article explains the drivers behind the diverging price trends.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas prices and electricity markets match the gas and market interests.",
+   "tags": [
+    "energy prices",
+    "gas prices",
+    "electricity prices"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/energiepreise-zum-jahreswechsel-strom-wird-guenstiger-gas-teurer-accg-201808780.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c6f031ffa3af"
+  },
+  {
+   "title": "Water Shortages Pose Risk to German Power Plant Supply",
+   "headline": "Climate change must be factored more strongly into power supply, as water shortages threaten plant output.",
+   "summary": "Countries need to take climate change more fully into account to secure future energy supply. The article asks how power plants can be made more resilient to climate impacts such as water shortages.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Power plant resilience is relevant but the piece is general.",
+   "tags": [
+    "power plants",
+    "water shortage",
+    "climate adaptation"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wissen/erde-klima/klimawandel-bedroht-kraftwerke-wenn-wasser-fuer-strom-fehlt-accg-201795168.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "347c3a2e83df"
+  },
+  {
+   "title": "Iran war fuels growth at Belgian energy firm EnergyVision",
+   "headline": "EnergyVision has roughly doubled its share price this year, helped by high energy prices and acquisitions.",
+   "summary": "De Tijd reports that EnergyVision is among the standout performers on the Brussels stock exchange this year, with its share price more than doubling. High energy prices caused by the Iran war, together with a series of takeovers, brought in new customers and strong results.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Belgian energy market company; relevant to markets, though not a core profile topic",
+   "tags": [
+    "energy markets",
+    "belgium",
+    "stock market"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10708953"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "07de34ef99d0"
+  },
+  {
+   "title": "US attack on Cuba raises risk for European gas supply routes",
+   "headline": "A US attack on Cuba could disrupt LNG and oil shipments to Europe, which pass close to the Cuban coast.",
+   "summary": "VRT NWS reports that the US attack on Cuba could affect the European energy market. An estimated 90 percent or more of US LNG and oil exports to Europe pass just off the Cuban coast. The United States supplies more than 60 percent of European LNG imports, so gas supply is particularly exposed.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Directly touches gas infrastructure and LNG supply, both on the reader's profile",
+   "tags": [
+    "lng",
+    "gas supply",
+    "geopolitics"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.jGk6Pk1Lk"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "8b70c3d83e6d"
+  },
+  {
+   "title": "Landen and Linter oppose three wind turbines on Hespense Berg",
+   "headline": "The town of Landen and the municipality of Linter have both issued unfavourable advice on a wind turbine permit application.",
+   "summary": "The city of Landen and the municipality of Linter have both issued negative opinions on the permit application for three wind turbines on the Hespense Berg. The plan has drawn 1,200 formal objections. The permit decision now rests with the authorities handling the application.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Local Belgian wind energy permitting; relevant to energy policy but a local story",
+   "tags": [
+    "wind energy",
+    "permits",
+    "limburg"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.QAbMoGRxp"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "aa2ccba07f4d"
+  },
+  {
+   "title": "Flanders to spend €150,000 restoring the Berwijn river",
+   "headline": "Flanders will fund restoration of the Berwijn river in Moelingen, damaged in the 2024 floods, starting in 2027.",
+   "summary": "The Flemish Environment Agency (VMM) will restore the Berwijn river in Voeren in 2027, with Flanders allocating €150,000. This follows a parliamentary question from N-VA MP Andy Pieters to environment minister Jo Brouns (CD&V). The banks and riverbed in Moelingen were heavily damaged during the 2024 floods.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Flemish environmental works, a minor topic outside the reader's core profile",
+   "tags": [
+    "floods",
+    "river restoration",
+    "flanders"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.JN4A8D0pw"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "26f4de68b335"
+  },
+  {
+   "title": "Knack factchecks on heat pumps and other claims in 2026",
+   "headline": "Knack's year-end factcheck roundup includes a check on whether most Flemish homes are ready for a heat pump.",
+   "summary": "Knack has published its twelve most notable factchecks of 2026. The list includes a check on the claim that 70 percent of homes in Flanders are ready for a heat pump. The roundup also covers unrelated claims, such as paracetamol and pregnancy.",
+   "doc_type": "other",
+   "interest": 2,
+   "interest_reason": "Heat pump claim relevant to profile, but the roundup is mostly unrelated",
+   "tags": [
+    "heat pumps",
+    "factcheck",
+    "flanders"
+   ],
+   "published": "2025-12-28",
+   "sources": [
+    {
+     "name": "Knack",
+     "url": "https://www.knack.be/factcheck/van-roetpieten-tot-warmtepompen-dit-zijn-de-twaalf-opmerkelijkste-factchecks-van-2026/"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "6eeb48f5c377"
+  }
+ ],
+ "generated_at": "2026-12-29T05:09:50+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 10698,
+  "output_tokens": 6494,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.004316
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
