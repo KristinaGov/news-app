@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "title": "EU gas storage dwindles ahead of Russian import ban",
+   "headline": "Europe's gas stockpile is shrinking as a ban on Russian gas imports approaches.",
+   "summary": "Euractiv reports that the EU's gas stockpile is dwindling as the Russian import ban looms. The Kremlin is reportedly scrambling to find alternative buyers and has warned of higher prices for the EU.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches gas storage and gas infrastructure interests in the profile.",
+   "tags": [
+    "gas storage",
+    "russian gas",
+    "gas prices"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/europes-gas-stockpile-dwindles-as-russian-import-ban-looms/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "7db69ba71ce7"
+  },
+  {
+   "title": "Council decision on EU position in Partnership Council with Euratom",
+   "headline": "The Council has adopted a decision on the EU's position within a partnership council with Euratom.",
+   "summary": "The Council adopted Decision (EU) 2026/2871 of 16 December 2026 setting the European Union's position within the Partnership Council under the Trade and Cooperation Agreement with the European Atomic Energy Community. The candidate contained no further text on its content.",
+   "doc_type": "law",
+   "interest": 2,
+   "interest_reason": "Nuclear-related but procedural and only loosely tied to the profile.",
+   "tags": [
+    "nuclear",
+    "euratom",
+    "eu council"
+   ],
+   "published": "2026-12-28",
+   "sources": [
+    {
+     "name": "EUR-Lex Official Journal L",
+     "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2871"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "8a1cf50230f2"
+  },
+  {
+   "title": "Gas Storage Levels Raise Fears of Physical Shortage",
+   "headline": "Low German gas storage levels are fuelling concern about physical gas shortages and high energy prices.",
+   "summary": "Tagesspiegel published a double interview with Christian Essers of Wacker Chemie and DIW researcher Karsten Neuhoff on poorly filled gas storage facilities. The low storage levels are fuelling worries about a physical gas shortage. The two discuss the damage that high energy prices are causing.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Matches the gas storage and high-price interests in your profile.",
+   "tags": [
+    "gas storage",
+    "gas supply",
+    "energy prices"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/doppelinterview-zu-schlecht-gefullten-gas-speichern-einige-sind-blauaugig-in-die-jetzige-situation-gegangen-16457611.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "e19b17157fe2"
+  },
+  {
+   "title": "Power Price Spikes: What Lies Behind Evening Scarcity Prices",
+   "headline": "Solar feed-in pushes down daytime power prices while evening scarcity prices of several hundred euros become more frequent.",
+   "summary": "In an interview with pv magazine, Leonhard Gandhi of Energy-Charts at Fraunhofer ISE explains how the gas market, weather, storage and European power flows shape current price developments. He notes that photovoltaic output depresses daytime prices while evening scarcity prices of several hundred euros per megawatt-hour occur more often.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Relevant to your interest in markets and capacity and price dynamics.",
+   "tags": [
+    "power prices",
+    "electricity markets",
+    "solar"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-was-hinter-den-preisspitzen-an-der-stromboerse-steckt/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "ace6dd71e238"
+  },
+  {
+   "title": "Environment Minister Opposes Weakening of Pesticide Approval Review",
+   "headline": "Environment Minister Carsten Schneider rejects plans to weaken the environmental review in pesticide approvals.",
+   "summary": "Federal Environment Minister Carsten Schneider commented on a possible weakening of the environmental assessment in pesticide authorisation. He rejects weakening the Federal Environment Agency and, with it, health protection.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Environmental policy in Germany, though outside your energy-focused profile.",
+   "tags": [
+    "pesticides",
+    "environmental policy",
+    "regulation"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "Bundesumweltministerium",
+     "url": "https://www.bundesumweltministerium.de/pressemitteilung/carsten-schneider-zu-angestrebter-abschwaechung-der-pflanzenschutzzulassung"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "db999f0fa2fa"
+  },
+  {
+   "title": "Fraunhofer ISE Reports Record Efficiency for Tandem Solar Modules",
+   "headline": "Fraunhofer ISE reports a 34.2 percent record efficiency for a tandem solar module and 31.3 percent for another.",
+   "summary": "Researchers at Fraunhofer ISE in Freiburg achieved a record efficiency of 34.2 percent for a tandem module. A second tandem module with a different combination reached 31.3 percent, also a record, using the cheaper silicon technology. The original article was first published on 17 February 2026.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Solar research from a major German institute, a neutral topic for your profile.",
+   "tags": [
+    "solar",
+    "research",
+    "photovoltaics"
+   ],
+   "published": "2026-02-17",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-fraunhofer-ise-vermeldet-rekordwirkungsgrad-von-342-prozent-fuer-tandemmodul/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "e80add669ce7"
+  },
+  {
+   "title": "Flexible Grid Connections and Their Effect on Battery Storage Revenues",
+   "headline": "Flexible grid connection models could cut battery storage revenues by up to 29 percent, according to new calculations.",
+   "summary": "The platform Regelleistung Online calculated how various flexible grid connection agreements affect battery storage revenues. For 2-hour storage, revenues could fall by 15 to 29 percent, and for 4-hour storage by 11 to 20 percent at present. A pv magazine podcast discusses the same topic with Allgäu Netz and Green Flexibility, covering experience from a year of operating a large distribution-grid battery under a flexible connection agreement.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Touches grid connection and grid expansion topics in your profile.",
+   "tags": [
+    "battery storage",
+    "grid connection",
+    "flexibility"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-fca-rechner-je-nach-modell-sinken-batteriespeicher-erloese-bis-zu-29-prozent/"
+    },
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-wie-werden-flexible-netzanschlussvereinbarungen-fair-fuer-alle-pv-magazine-podcast/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "31ed53f47b95"
+  },
+  {
+   "title": "Volkswagen's Elli Launches Vehicle-to-Grid Charging Offer",
+   "headline": "Volkswagen subsidiary Elli launches a vehicle-to-grid offer with a bonus for each hour a car stays connected.",
+   "summary": "Volkswagen subsidiary Elli has launched a vehicle-to-grid offer that combines a bidirectional wallbox, electricity and feed-in tariffs, and digital services. Customers receive a bonus of 24 cents for every hour the car is connected to the wallbox. Elli works with The Mobility House on the offer.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Consumer product news with limited relevance to your listed topics.",
+   "tags": [
+    "vehicle-to-grid",
+    "electric vehicles",
+    "charging"
+   ],
+   "published": "2025-11-25",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-vw-startet-angebot-fuer-vehicle-to-grid-laden/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "a2070dd63ef4"
+  },
+  {
+   "title": "Market Overview of Home Energy Management Systems",
+   "headline": "A new pv magazine market overview compares 76 home energy management systems on six selection criteria.",
+   "summary": "pv magazine Deutschland has published a market overview of 76 home energy management systems. It assesses them on criteria including dynamic tariffs, variable grid fees, regulatory controllability, device compatibility and market integration. The overview aims to help households choose a system that goes beyond self-consumption optimisation.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Product guide, only loosely linked to grid tariffs and dynamic pricing.",
+   "tags": [
+    "home energy management",
+    "dynamic tariffs",
+    "buying guide"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/29/marktuebersicht-heimenergiemanagementsysteme-sechs-kriterien-die-bei-der-auswahl-zaehlen-2/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c74373bdcbb3"
+  },
+  {
+   "title": "Market Overview of Electric Heating Rods",
+   "headline": "A pv magazine guide covers electric heating rods and how they pair with heat pumps and solar power.",
+   "summary": "pv magazine has published a market overview of electric heating rods, which can help use photovoltaic power within a building. The guide discusses how the heating rod, power controller, storage and energy management need to fit together. It also covers use alongside heat pumps and the expected savings.",
+   "doc_type": "data",
+   "interest": 2,
+   "interest_reason": "Heat pump adjacency, but mainly a product buying guide.",
+   "tags": [
+    "heating rods",
+    "heat pumps",
+    "photovoltaics"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/29/marktuebersicht-elektrische-heizstaebe-2/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "148b77daee3f"
+  },
+  {
+   "title": "Fuel Prices Expected to Jump After New Year",
+   "headline": "Petrol stations expect a significant rise in diesel and petrol prices at the turn of the year.",
+   "summary": "The petrol station association expects diesel and petrol to become considerably more expensive around New Year's Eve. Drivers who want to save are advised to fill up quickly before the increase.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Fuel prices relate to fossil fuel and energy price interests, but are short-term.",
+   "tags": [
+    "fuel prices",
+    "petrol",
+    "oil"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "tagesschau Energie",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "01c78430a913"
+  },
+  {
+   "title": "No More Chocolate From Cocoa Grown on Cleared Land",
+   "headline": "A report examines how deforestation for cocoa, coffee and palm oil reaches German supermarket products.",
+   "summary": "Millions of hectares of forest are cleared worldwide for fields, plantations and pastures. Tagesspiegel looks at how this connects to chocolate, coffee and palm oil sold in German supermarkets. The source text does not set out the specific measures in detail.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Environmental supply chain topic, outside your energy and climate focus.",
+   "tags": [
+    "deforestation",
+    "supply chains",
+    "environment"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-umweltschutz-keine-neue-schokolade-aus-kakao-von-gerodeten-flachen-16464844.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "08cc930bb760"
+  },
+  {
+   "title": "Mild weather and US LNG keep Europe's gas crunch at bay for now",
+   "headline": "Mild weather, strong US LNG deliveries and weak Asian demand keep Europe clear of an energy crunch for now.",
+   "summary": "High temperatures, large deliveries of US liquefied natural gas and weak Asian demand have so far let Europe get through the winter without an energy crisis. L'Echo Énergie warns, however, that gas markets remain highly sensitive and that stocks are abnormally low.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches gas storage and gas infrastructure interests; relevant to European supply risk.",
+   "tags": [
+    "gas",
+    "lng",
+    "gas storage",
+    "europe"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "L'Echo Énergie",
+     "url": "https://www.lecho.be/r/t/1/id/10710855"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "690fb53f2086"
+  }
+ ],
+ "generated_at": "2026-12-30T05:06:32+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 9428,
+  "output_tokens": 4950,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.003417
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
