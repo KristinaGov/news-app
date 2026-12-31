@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "title": "Key Hydrogen Transmission Route Takes Shape Across Europe",
+   "headline": "A planned European hydrogen transmission core network is beginning to take shape.",
+   "summary": "Renewable Energy Magazine reports that a hydrogen transmission network is taking shape across Europe. The planned core network is intended to connect hydrogen producers and consumers and link them to infrastructure.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches profile interest in hydrogen infrastructure and storage.",
+   "tags": [
+    "hydrogen",
+    "infrastructure",
+    "europe"
+   ],
+   "published": "2026-12-29",
+   "sources": [
+    {
+     "name": "Renewable Energy Magazine",
+     "url": "https://www.renewableenergymagazine.com/hydrogen/key-hydrogen-transmission-route-is-taking-shape-20261229"
+    }
+   ],
+   "category": "eu",
+   "via": "search",
+   "id": "26d34f70da5f"
+  },
+  {
+   "title": "Agora Energiewende Comments on Government's Distribution Grid Package",
+   "headline": "Agora Energiewende has submitted written comments on the federal government's planned distribution grid package.",
+   "summary": "Energy think tank Agora Energiewende has published written comments on the federal government's planned distribution grid package. The source provided no further text, so the content of the comments remains unclear.",
+   "doc_type": "consultation",
+   "interest": 3,
+   "interest_reason": "Grid expansion is a followed topic, but the item has little detail.",
+   "tags": [
+    "grid expansion",
+    "distribution grid",
+    "policy"
+   ],
+   "published": "",
+   "sources": [
+    {
+     "name": "Agora Energiewende publications",
+     "url": "https://www.agora-energiewende.de/publikationen/schriftliche-anmerkungen-zum-geplanten-verteilnetzpaket-der-bundesregierung"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "8c51c82dfd1e"
+  },
+  {
+   "title": "Redispatch Rules Could Bring Payment Obligations for Plant Operators",
+   "headline": "New redispatch rules could require plant operators to pay grid operators for lost feed-in, not only receive credits.",
+   "summary": "Under a new provision in the Energy Industry Act (EnWG), plant operators may receive bills from grid operators for non-delivered energy instead of only credits. From 2027 the Federal Network Agency may make negative BDEW mixed prices the binding benchmark, according to lawyer Sebastian Schnu writing in pv magazine.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid costs and grid management match the reader's grid interests.",
+   "tags": [
+    "redispatch",
+    "grid tariffs",
+    "federal network agency"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/ein-mindestanspruch-kann-nicht-in-eine-zahlungspflicht-umschlagen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "031dff69ce56"
+  },
+  {
+   "title": "Energy Transition Monitoring Report Downgrades Power Traffic Light to Yellow",
+   "headline": "The expert commission's monitoring report puts Germany's power traffic light on yellow, citing setbacks in renewables.",
+   "summary": "The expert commission on energy transition monitoring has handed its new report to the federal government. It identifies setbacks in renewable power generation and scales back optimistic expectations for grid expansion and congestion management. The report also assesses the renewable share of total energy consumption.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Grid expansion and renewable progress are closely followed topics.",
+   "tags": [
+    "energy transition",
+    "grid expansion",
+    "monitoring"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-energiewende-monitoringbericht-stellt-stromampel-auf-gelb/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "47a97bae7595"
+  },
+  {
+   "title": "Long-Duration Batteries Could Cost Less Than Gas Plants for Security of Supply",
+   "headline": "A study by LCP Delta finds long-duration batteries could contribute to security of supply more cheaply than gas plants.",
+   "summary": "A study by consultancy LCP Delta examines how long-duration battery storage can contribute to security of supply within capacity auctions. It compares the economics with gas power plants and the resulting costs for consumers. The authors explicitly do not aim to favour either technology.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Capacity markets and storage are both on the reader's follow list.",
+   "tags": [
+    "capacity markets",
+    "battery storage",
+    "security of supply"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-langzeit-batteriespeicher-koennen-guenstiger-als-gaskraftwerke-zur-versorgungssicherheit-beitragen/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d5a874711aaf"
+  },
+  {
+   "title": "Solar Industry Prepares for Direct Marketing Under New Rules",
+   "headline": "Solar industry speakers expect a good year ahead despite uncertainty over the renewable energy act amendment.",
+   "summary": "A live pv magazine podcast recorded at Sustainable Solutions Düsseldorf discussed market prospects, direct marketing of small photovoltaic systems and the economics of commercial storage. Guests remained optimistic about the coming year despite back-and-forth over the EEG amendment.",
+   "doc_type": "news",
+   "interest": 2,
+   "interest_reason": "Solar direct marketing is peripheral to the reader's listed topics.",
+   "tags": [
+    "solar",
+    "direct marketing",
+    "eeg"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblich-2026-wie-sich-die-solarbranche-auf-die-direktvermarktung-einstellt-pv-magazine-podcast/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "070d40a56ea3"
+  },
+  {
+   "title": "EU Commission Approves Up to 35.2 Billion Euro for German Capacity Mechanism",
+   "headline": "Brussels has approved German state aid for a capacity mechanism worth between 15.6 and 35.2 billion euros.",
+   "summary": "The European Commission approved state aid allowing the federal government to spend between 15.6 and 35.2 billion euros to secure electricity supply. The approval came shortly before the first planned capacity auction. The original article was published on 2 September 2026.",
+   "doc_type": "news",
+   "interest": 5,
+   "interest_reason": "Capacity markets are a core followed topic with major financial scale.",
+   "tags": [
+    "capacity markets",
+    "state aid",
+    "security of supply"
+   ],
+   "published": "2026-09-02",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-eu-kommission-genehmigt-bis-zu-352-milliarden-euro-fuer-deutschen-kapazitaetsmechanismus/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "c2e3f3fab403"
+  },
+  {
+   "title": "Experts Oppose Mandatory Direct Marketing for Small Solar Systems From 2027",
+   "headline": "Experts at a pv magazine forum warned against making direct marketing mandatory for small solar systems in 2027.",
+   "summary": "Participants at the pv magazine Focus event said direct marketing is a sensible next step for small photovoltaic systems. They warned against a compulsory start as early as 2027, arguing that the legislator would mainly put pressure on plant operators.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Relevant to renewables policy, though not a core followed topic.",
+   "tags": [
+    "solar",
+    "direct marketing",
+    "eeg"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-experten-auf-dem-pv-magazine-focus-direktvermarktung-ja-pflicht-ab-2027-nein/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "daa8f508ce27"
+  },
+  {
+   "title": "Fraunhofer Simulation Shows Batteries Could Sharply Cut Solar Subsidy Needs",
+   "headline": "A Fraunhofer ISE simulation suggests 20 gigawatts of extra storage could halve negative-price hours and cut subsidy needs.",
+   "summary": "A Fraunhofer ISE simulation finds that an additional 20 gigawatts of storage capacity would more than halve the number of hours with negative electricity prices compared with 2025. The solar market value would rise by over a third, reducing the EEG subsidy requirement by up to 1.2 billion euros a year.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Storage and negative price hours tie into grid and market interests.",
+   "tags": [
+    "battery storage",
+    "negative prices",
+    "eeg"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-fraunhofer-simulation-zeigt-batteriespeicher-koennten-eeg-foerderbedarf-stark-senken/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "315c4afa4179"
+  },
+  {
+   "title": "Heat Pumps Lead Growth in German Heating Market",
+   "headline": "Heat pumps are the main growth driver in Germany's heating market, though sales remain below previous years.",
+   "summary": "According to the German Heat Pump Association BDH, 352,000 heat generators were sold in Germany in the first half of the year, more than half of them heat pumps. Demand is rising, but sales figures still remain below the levels of previous years. The original article was published on 11 August 2026.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Heat pumps in the residential sector are a followed topic.",
+   "tags": [
+    "heat pumps",
+    "heating market",
+    "residential"
+   ],
+   "published": "2026-08-11",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/30/jahresrueckblick-2026-waermepumpen-sind-aktuell-wichtigster-wachstumstreiber-im-heizungsmarkt/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "525542e8e79c"
+  },
+  {
+   "title": "Solar Systems Risk Missing Feed-in Support Under New EEG Without EU Approval",
+   "headline": "Newly commissioned solar systems from January could lack support because EU approval for the new EEG is still pending.",
+   "summary": "Owners who commission a new solar system from January may initially receive no subsidy, as the EU approval required under the new renewable energy act is still outstanding. The article notes that 2026 was a boom year for the sector.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "EEG subsidy uncertainty affects renewables market and policy interests.",
+   "tags": [
+    "eeg",
+    "solar",
+    "state aid"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-neues-eeg-gilt-ab-januar-eu-genehmigung-fur-forderung-neuer-solaranlagen-fehlt-noch-16468296.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "4068f6ea7be3"
+  },
+  {
+   "title": "Government Says Cuba Crisis Has No Impact on Gas Supply So Far",
+   "headline": "The German government says a crisis around Cuba has not yet affected gas supply, despite unusually low storage levels.",
+   "summary": "German gas storage facilities are unusually empty, and uncertainty has arisen over supply routes around Cuba. The economics ministry says it is monitoring the situation closely, and so far the crisis has had no effect on gas supply.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas storage levels and supply security are followed topics.",
+   "tags": [
+    "gas storage",
+    "gas supply",
+    "security of supply"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energie-regierung-kuba-krise-bisher-ohne-folgen-fur-gasversorgung-16468805.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "92be2866aa25"
+  },
+  {
+   "title": "Hundreds of Thousands of Solar Systems Lose Feed-in Support",
+   "headline": "The oldest and most expensive solar systems exit the EEG support scheme at the end of 2026, relieving the federal budget.",
+   "summary": "At the end of 2026, the most expensive solar installations reach the end of their 20-year EEG support period. The change gives the federal budget a relief of billions of euros, while owners face separate decisions on what to do next.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Solar subsidy expiry is relevant but outside the core followed topics.",
+   "tags": [
+    "solar",
+    "eeg",
+    "subsidies"
+   ],
+   "published": "2026-12-30",
+   "sources": [
+    {
+     "name": "Handelsblatt Energie",
+     "url": "https://www.handelsblatt.com/unternehmen/energie/energie-viele-solaranlagen-verlieren-die-foerderung-was-jetzt-zu-tun-ist/100280657.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "d34896c69fce"
+  }
+ ],
+ "generated_at": "2026-12-31T05:06:28+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 22805,
+  "output_tokens": 3819,
+  "web_searches": 9,
+  "calls": 6,
+  "cost_usd": 0.06718
+ },
+ "search_log": [
+  {
+   "category": "eu",
+   "searches_allowed": 5,
+   "lines": 1,
+   "kept": 1,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 5,
+   "results_cited": 30
+  },
+  {
+   "category": "de",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  },
+  {
+   "category": "be",
+   "searches_allowed": 2,
+   "lines": 0,
+   "kept": 0,
+   "dropped": [],
+   "model": "openai/gpt-6-luna",
+   "searches_run": 2,
+   "results_cited": 12
+  }
+ ],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
