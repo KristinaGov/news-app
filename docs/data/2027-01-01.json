@@ -1,0 +1,206 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "title": "EU Russian LNG Ban Amid Rising Tension with US and Qatar",
+   "headline": "EU moves to ban Russian LNG as winter gas stocks sit at multi-year lows.",
+   "summary": "According to Euractiv, the EU has moved to ban Russian liquefied natural gas while tensions with the United States and Qatar are rising. The bloc's winter gas stocks are at their lowest levels in years. The candidate text gives no further detail on the timing or terms of the ban.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Matches gas infrastructure and gas storage interests, though details are thin.",
+   "tags": [
+    "lng",
+    "gas storage",
+    "russia",
+    "eu energy policy"
+   ],
+   "published": "2027-01-01",
+   "sources": [
+    {
+     "name": "Euractiv",
+     "url": "https://www.rapporteur.com/news/eu-bans-russian-lng-as-tension-with-us-qatar-rises/"
+    }
+   ],
+   "category": "eu",
+   "via": "rss",
+   "id": "aaf85afb7aa2"
+  },
+  {
+   "title": "EU Bans Russian LNG Imports",
+   "headline": "The EU has fully banned imports of liquefied natural gas from Russia, nearly five years after the invasion of Ukraine.",
+   "summary": "A regulation now prohibits all LNG imports from Russia into the EU, extending the bloc's sanctions imposed since Moscow began its war against Ukraine. The article, published on New Year's Day, frames the ban as the latest step in a series of EU measures against Russian energy.",
+   "doc_type": "law",
+   "interest": 3,
+   "interest_reason": "Gas infrastructure is followed, but this is EU-wide rather than German.",
+   "tags": [
+    "lng",
+    "gas imports",
+    "russia",
+    "sanctions"
+   ],
+   "published": "2027-01-01",
+   "sources": [
+    {
+     "name": "Tagesspiegel Wirtschaft",
+     "url": "https://www.tagesspiegel.de/wirtschaft/dpa-energie-flussigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen-16472239.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "f73c784064d2"
+  },
+  {
+   "title": "Gas Storage Dispute Reaches Coalition Leadership",
+   "headline": "The SPD parliamentary leader has attacked Economy Minister Reiche over low gas storage levels and rising gas prices.",
+   "summary": "SPD parliamentary group leader Miersch blames CDU minister Katherina Reiche for low gas storage filling levels, arguing she long refused to intervene in the market. According to the report, gas customers now face higher prices, and Miersch is calling for lessons to be drawn for the future.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Gas storage is a followed topic, and this adds a political dimension.",
+   "tags": [
+    "gas storage",
+    "gas prices",
+    "policy",
+    "germany"
+   ],
+   "published": "2026-12-31",
+   "sources": [
+    {
+     "name": "Tagesspiegel Politik",
+     "url": "https://www.tagesspiegel.de/politik/streit-erreicht-koalitionsspitze-spd-fraktionschef-greift-reiche-wegen-niedriger-fullstande-der-gasspeicher-an-16471061.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "be338efd59ec"
+  },
+  {
+   "title": "Hydrogen Garbage Trucks Out of Service in German Cities",
+   "headline": "Hydrogen-powered refuse collection vehicles are sidelined in Berlin, Leipzig and Heidelberg as federal funding is withdrawn.",
+   "summary": "All 14 fuel-cell refuse trucks operated by Berlin's cleaning service BSR are currently out of action, and breakdowns have also been reported in Leipzig and Heidelberg. The federal government is cutting its subsidies, and cities are turning to battery-electric vehicles instead.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Hydrogen use is a followed topic, and this shows setbacks in hydrogen mobility.",
+   "tags": [
+    "hydrogen",
+    "fuel cells",
+    "municipal fleets",
+    "subsidies"
+   ],
+   "published": "2026-12-31",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Wasserstoff-Muellwagen-Teurer-Flop-statt-klimafreundliche-Zukunft-11573799.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "199b9c3dc348"
+  },
+  {
+   "title": "Heat Pumps in Apartment Buildings Face Tighter Timelines",
+   "headline": "Switching multi-family homes to heat pumps is more complex than for single-family houses, and funding is falling.",
+   "summary": "Converting apartment buildings to heat pumps is often more complicated and slower than converting single-family homes, the article notes. It warns that time is pressing because heating subsidies are declining and the planned EEG amendment threatens tenant electricity concepts. It adds that many solutions can nevertheless be implemented quickly.",
+   "doc_type": "study",
+   "interest": 4,
+   "interest_reason": "Heat pumps in the residential sector are a followed topic.",
+   "tags": [
+    "heat pumps",
+    "residential buildings",
+    "subsidies",
+    "tenant electricity"
+   ],
+   "published": "2026-12-31",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/31/effizienzklasse-a-durch-waermepumpen-im-mehrfamilienhaus/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "ca1f3ebb95b8"
+  },
+  {
+   "title": "Federal Network Agency Opens 77 Proceedings Over Smart Meter Rollout",
+   "headline": "The Federal Network Agency has started 77 enforcement proceedings against companies lagging on smart meter installation.",
+   "summary": "The Bundesnetzagentur has initiated 77 proceedings against companies that have not yet begun installing intelligent metering systems, and those firms face compulsory fines. The regulator has also announced further proceedings against companies that have not reached 20 percent of their mandatory installation cases.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Grid infrastructure is followed, but smart meters are a secondary topic.",
+   "tags": [
+    "smart meters",
+    "grid",
+    "enforcement",
+    "bundesnetzagentur"
+   ],
+   "published": "2026-12-31",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-bundesnetzagentur-leitet-77-verfahren-wegen-versaeumnissen-beim-smart-meter-rollout-ein/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "ebc10659bae8"
+  },
+  {
+   "title": "Gas Demand Cut Across EU by Renewables and Heat Pumps",
+   "headline": "Renewables and heat pumps could reduce EU natural gas demand by a quarter by 2030, according to IEEFA.",
+   "summary": "The Institute for Energy Economics and Financial Analysis calculates that the EU cut its gas demand by 20 percent between 2021 and 2024, mainly through renewables and heat pump expansion plus savings. If the EU's 2030 expansion targets are met, dependence on LNG imports, including from Qatar, would fall further.",
+   "doc_type": "study",
+   "interest": 3,
+   "interest_reason": "Gas demand and heat pumps are followed, though the analysis is EU-wide.",
+   "tags": [
+    "gas demand",
+    "heat pumps",
+    "lng",
+    "eu"
+   ],
+   "published": "2026-12-31",
+   "sources": [
+    {
+     "name": "pv magazine Deutschland",
+     "url": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-neue-photovoltaik-anlagen-windraeder-und-waermepumpen-koennten-eu-erdgasbedarf-bis-2030-um-ein-viertel-senken/"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "b5a63a46e4ac"
+  }
+ ],
+ "generated_at": "2027-01-01T05:06:35+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 9552,
+  "output_tokens": 2719,
+  "web_searches": 0,
+  "calls": 3,
+  "cost_usd": 0.002315
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "ACER: <urlopen error timed out>",
+  "Politico Europe Energy: HTTP Error 403: Forbidden",
+  "De Tijd Energie: HTTP Error 403: Forbidden",
+  "L'Echo Énergie: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
