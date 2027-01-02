@@ -1,0 +1,135 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "title": "Solar Output Exceeds Lignite and Hard Coal Combined in Germany in 2026",
+   "headline": "Photovoltaics generated slightly more electricity than lignite and hard coal plants combined in Germany in 2026.",
+   "summary": "Solar installations produced somewhat more power in Germany in 2026 than brown and hard coal plants together, according to an annual review of the country's electricity generation. Expensive gas pushed the electricity price upward over the year.",
+   "doc_type": "data",
+   "interest": 4,
+   "interest_reason": "Relevant to energy market and fossil fuel phase-out interests.",
+   "tags": [
+    "solar power",
+    "electricity generation",
+    "gas prices",
+    "germany"
+   ],
+   "published": "2027-01-01",
+   "sources": [
+    {
+     "name": "heise Energie",
+     "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.themen.energie.beitrag.beitrag"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "9a54f2ec6498"
+  },
+  {
+   "title": "EU Renewable Electricity Record in 2026, but Germany Misses Targets",
+   "headline": "Sun and wind produced a record amount of EU electricity in 2026, while Germany missed its expansion targets.",
+   "summary": "Solar and wind generated more electricity across the EU in 2026 than in any previous year. Germany did not reach a peak of its own, and its renewable expansion targets were missed, even as power prices still rose.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Broad EU context on renewables and prices, with a German angle.",
+   "tags": [
+    "renewables",
+    "eu",
+    "power prices",
+    "expansion targets"
+   ],
+   "published": "2027-01-01",
+   "sources": [
+    {
+     "name": "FAZ Klima, Energie und Umwelt",
+     "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rekordanteil-erneuerbarer-energien-in-der-eu-aber-deutschland-verfehlt-ausbauziele-accg-201819526.html"
+    }
+   ],
+   "category": "de",
+   "via": "rss",
+   "id": "248e68ad03e2"
+  },
+  {
+   "title": "Belgians cut heating oil use as Iran war drives up prices",
+   "headline": "Belgian households are turning down thermostats and buying far less heating oil as energy prices climb.",
+   "summary": "De Tijd reports that heating oil sales in Belgium fell by almost a fifth in 2026, reaching a historic low as the Iran war pushed oil prices up. Gas consumption also dropped, and one expert expects households to cut usage further now that energy bills are set to double.",
+   "doc_type": "news",
+   "interest": 3,
+   "interest_reason": "Consumption shifts affect gas and heat demand, a moderate fit with the profile.",
+   "tags": [
+    "heating oil",
+    "energy prices",
+    "household consumption",
+    "belgium"
+   ],
+   "published": "2027-01-02",
+   "sources": [
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10711075"
+    },
+    {
+     "name": "De Tijd Energie",
+     "url": "https://www.tijd.be/r/t/1/id/10711067"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "e6c49d6153a7"
+  },
+  {
+   "title": "Power outage in Kortemark and Handzame after cable fault",
+   "headline": "About 1,875 households in Kortemark and Handzame lost power briefly on New Year's morning due to a cable fault.",
+   "summary": "Around 1,875 households in Kortemark and the district of Handzame lost electricity for a short time on New Year's Day, with the outage starting just before 7 a.m. Grid operator Fluvius, the Flemish distribution network company, says a spontaneous cable fault caused the problem, which has since been fixed.",
+   "doc_type": "news",
+   "interest": 4,
+   "interest_reason": "Grid failures and outages are core profile topics, though this one was brief.",
+   "tags": [
+    "grid failures",
+    "outages",
+    "fluvius",
+    "flanders"
+   ],
+   "published": "2027-01-01",
+   "sources": [
+    {
+     "name": "VRT NWS (Dutch)",
+     "url": "https://vrtnws.be/p.7nXaBedDR"
+    }
+   ],
+   "category": "be",
+   "via": "rss",
+   "id": "686b708a2e14"
+  }
+ ],
+ "generated_at": "2027-01-02T05:05:53+00:00",
+ "model": "anthropic/claude-haiku-5.5",
+ "usage": {
+  "input_tokens": 5491,
+  "output_tokens": 1782,
+  "web_searches": 0,
+  "calls": 2,
+  "cost_usd": 0.00144
+ },
+ "search_log": [],
+ "categories": [
+  {
+   "id": "eu",
+   "name": "EU"
+  },
+  {
+   "id": "de",
+   "name": "Germany"
+  },
+  {
+   "id": "be",
+   "name": "Belgium"
+  }
+ ],
+ "errors": [],
+ "ai_failed": [],
+ "feed_errors": [
+  "Politico Europe Energy: HTTP Error 403: Forbidden"
+ ],
+ "profile_set": true
+}
